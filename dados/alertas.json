@@ -1,5 +1,38 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=586614",
+  "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
+  "link": "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Miami (MIA) a partir de 75.100 milhas Smiles + taxas por trecho, com voos operados pela American Airlines.",
+  "categorias": [
+   "Promoções",
+   "Passagens Aéreas"
+  ],
+  "data": "2026-11-28T20:40:23+00:00",
+  "nacional": false,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "Smiles"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem|Smiles|75",
+  "escopo": "internacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-28T21:18:58.836645+00:00",
+  "trechos_total": 1,
+  "resgates": [],
+  "link_oficial": "https://www.smiles.com.br/home",
+  "codigo": "RT-0349"
+ },
+ {
   "id": "https://pontospravoar.com/?p=152573",
   "titulo": "Alerta PPV! Passagens internacionais a partir de 21 mil milhas Smiles + taxas",
   "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-21-mil-milhas-smiles-taxas/",
@@ -13182,33 +13215,6 @@
   "prioridade": "normal",
   "motivos": [],
   "visto_em": "2026-11-14T21:04:06.393390+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=580923",
-  "titulo": "American Airlines volta a oferecer o Flagship Dining no Aeroporto de Los Angeles",
-  "link": "https://passageirodeprimeira.com/american-airlines-volta-oferecer-flagship-dining-aeroporto-los-angeles/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A American Airlines voltou a oferecer o Flagship Dining no Aeroporto Internacional de Los Angeles (LAX), retomando o serviço de refeições à la carte, com atendimento de mesa, após ficar mais de seis anos fechado. Localizado no Terminal 4, em frente ao portão 40, o espaço conta com o cardápio renovado e acesso ampliado para passageiros elegíveis da Classe Executiva.",
-  "categorias": [
-   "Notícias",
-   "Salas VIP"
-  ],
-  "data": "2026-11-14T20:00:36+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": true,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-14T20:26:33.308175+00:00",
   "fora_vitrine": "sem critério de vitrine"
  }
 ]
