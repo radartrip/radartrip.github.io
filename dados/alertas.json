@@ -1,5 +1,41 @@
 [
  {
+  "id": "https://pontospravoar.com/?p=152573",
+  "titulo": "Alerta PPV! Passagens internacionais a partir de 21 mil milhas Smiles + taxas",
+  "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-21-mil-milhas-smiles-taxas/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Na última edição do alerta de passagens PPV deste sábado, reunimos sugestões de trechos ao redor do mundo para viajar gastando a partir de 21 mil milhas Smiles + taxas. Abaixo, veja as datas disponíveis e planeje sua próxima viagem! Passagens internacionais com milhas Smiles Atenção: A busca dessas emissões foi realizada no momento da…",
+  "categorias": [
+   "Emissões com Pontos",
+   "Programas de Fidelidade",
+   "Publicidade",
+   "Smiles",
+   "PUBLICIDADE"
+  ],
+  "data": "2026-11-28T20:00:42+00:00",
+  "nacional": false,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "Smiles"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem|Smiles|21",
+  "escopo": "internacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-28T20:28:56.952812+00:00",
+  "trechos_total": 10,
+  "resgates": [],
+  "link_oficial": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ALL&children=0&departureDate=1798124400000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=FLN&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=AEP&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true",
+  "codigo": "RT-0348"
+ },
+ {
   "id": "https://pontospravoar.com/?p=152519",
   "titulo": "Alerta PPV: Emissões internacionais a partir de 20 mil milhas LATAM Pass",
   "link": "https://pontospravoar.com/alerta-ppv-emissoes-internacionais-20-mil-milhas-latam-pass/",
@@ -13174,42 +13210,5 @@
   "motivos": [],
   "visto_em": "2026-11-14T20:26:33.308175+00:00",
   "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=150050",
-  "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.500 pontos + taxas",
-  "link": "https://pontospravoar.com/alerta-ppv-passagens-pelo-brasil-a-partir-de-3-500-pontos-taxas/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Em mais uma edição do alerta de passagens PPV, nossa equipe reuniu 15 sugestões de trechos pelo Brasil a partir de 3.500 pontos + taxas para voar nos próximos meses. Veja as disponibilidades a seguir e prepare as malas. Passagens nacionais com pontos e milhas Na tabela a seguir, mesclamos algumas emissões dos três programas…",
-  "categorias": [
-   "Azul Fidelidade",
-   "Emissões com Pontos",
-   "LATAM Pass",
-   "Programas de Fidelidade",
-   "Publicidade",
-   "Smiles",
-   "azul fidelidade",
-   "PUBLICIDADE"
-  ],
-  "data": "2026-11-14T20:00:43+00:00",
-  "nacional": true,
-  "categoria": "passagem",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "passagem||3.500",
-  "escopo": "nacional",
-  "tipo": "Passagem com milhas",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-14T20:26:33.500661+00:00",
-  "trechos_total": 15,
-  "resgates": [],
-  "link_oficial": "https://www.voeazul.com.br/br/pt/home/selecao-voo?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo&c%5B0%5D.ds=PET&c%5B0%5D.as=POA&c%5B0%5D.std=04%2F13%2F2027&p%5B0%5D.t=ADT&p%5B0%5D.c=1&p%5B0%5D.cp=false&cc=PTS&f.dl=3&f.dr=3&s_kwcid=buscapaga_brv_azf_ppv_conteudo_uf_aon-marca_insti_afiliado_cpc_rspnsv_lp_pontospravoar_responsivo",
-  "codigo": "RT-0146"
  }
 ]

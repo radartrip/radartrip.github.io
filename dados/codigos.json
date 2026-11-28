@@ -1,5 +1,5 @@
 {
- "ultimo": 347,
+ "ultimo": 348,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5245,6 +5245,22 @@
     "categoria": "passagem",
     "programas": [
      "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0348",
+   "enviado_em": "2026-11-28T20:28:57.928814+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Passagens internacionais a partir de 21 mil milhas Smiles + taxas",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-21-mil-milhas-smiles-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
     ],
     "trechos": []
    }
