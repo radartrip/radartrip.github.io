@@ -1,5 +1,36 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=586620",
+  "titulo": "Ótimo preço! Voe para Madri a partir 53 mil pontos Azul + taxas",
+  "link": "https://passageirodeprimeira.com/otimo-preco-voe-para-madri-a-partir-53-mil-pontos-azul-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes ida e volta entre São Paulo - Campinas (VCP) e Madri (MAD) a partir de 53.550 pontos Azul Fidelidade + taxas por trecho com a Azul. Não perca essa oportunidade de explorar a capital espanhola!",
+  "categorias": [
+   "Promoções",
+   "Passagens Aéreas"
+  ],
+  "data": "2026-11-28T17:40:34+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [],
+  "programas_destino": [
+   "Azul Fidelidade"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Passagem com milhas",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-28T17:57:49.799484+00:00",
+  "trechos_total": 1,
+  "resgates": [],
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=586565",
   "titulo": "Voe para Barcelona em Executiva por R$ 3.874 + taxas com a Livelo – confira o passo a passo",
   "link": "https://passageirodeprimeira.com/voe-para-barcelona-em-executiva-por-r-3-874-taxas-com-a-livelo/",
@@ -13167,33 +13198,6 @@
   "prioridade": "normal",
   "motivos": [],
   "visto_em": "2026-11-14T18:17:26.949755+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=581084",
-  "titulo": "United inaugura novo terminal no Aeroporto de Washington Dulles com novo United Club",
-  "link": "https://passageirodeprimeira.com/united-inaugura-novo-terminal-no-aeroporto-de-washington-dulles-com-novo-united-club/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A United Airlines inaugurou nesta terça-feira (10) o Concourse E, novo terminal do Aeroporto Internacional de Washington Dulles, que conta com 14 novos portões e um United Club para mais de 600 passageiros. O espaço moderno foi projetado para aumentar a capacidade de operações da companhia, permitindo até 300 partidas diárias no verão de 2027. Além disso, o terminal oferece diversas opções de alim",
-  "categorias": [
-   "Notícias",
-   "Companhias Aéreas"
-  ],
-  "data": "2026-11-14T17:00:41+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-14T17:09:28.791414+00:00",
   "fora_vitrine": "sem critério de vitrine"
  }
 ]
