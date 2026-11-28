@@ -1,5 +1,5 @@
 {
- "ultimo": 346,
+ "ultimo": 347,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5229,6 +5229,22 @@
     "categoria": "passagem",
     "programas": [
      "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0347",
+   "enviado_em": "2026-11-28T18:40:32.760512+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV: Emissões internacionais a partir de 20 mil milhas LATAM Pass",
+   "link": "https://pontospravoar.com/alerta-ppv-emissoes-internacionais-20-mil-milhas-latam-pass/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
     ],
     "trechos": []
    }

@@ -1,5 +1,75 @@
 [
  {
+  "id": "https://pontospravoar.com/?p=152519",
+  "titulo": "Alerta PPV: Emissões internacionais a partir de 20 mil milhas LATAM Pass",
+  "link": "https://pontospravoar.com/alerta-ppv-emissoes-internacionais-20-mil-milhas-latam-pass/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Que tal aproveitar este sábado para planejar sua próxima viagem internacional usando milhas LATAM Pass? O alerta de passagens PPV traz novas oportunidades pelo programa, com passagens para diferentes destinos na América do Sul a partir de 20 mil milhas + taxas. Confira as opções selecionadas e aproveite para pesquisar sua próxima viagem! Passagens internacionais…",
+  "categorias": [
+   "Emissões com Pontos",
+   "LATAM Pass",
+   "Programas de Fidelidade",
+   "Publicidade",
+   "ALERTAS DE EMISSÕES",
+   "Emissão com Milhas",
+   "PUBLICIDADE"
+  ],
+  "data": "2026-11-28T18:00:30+00:00",
+  "nacional": false,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem|LATAM Pass|20",
+  "escopo": "internacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-28T18:40:27.550651+00:00",
+  "trechos_total": 10,
+  "resgates": [],
+  "link_oficial": "https://www.latamairlines.com/br/pt/ofertas/promocoes-latam?origin=all&city=all",
+  "codigo": "RT-0347"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=586533",
+  "titulo": "Black Friday ALL Signature XP: planos oferecem até 90 mil pontos Reward e até 27% off",
+  "link": "https://passageirodeprimeira.com/black-friday-all-signature-xp-planos-oferecem-ate-90-mil-pontos-reward-e-ate-27-off/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "A Black Friday chegou ao ALL Signature XP com uma oferta imperdível! O plano Legacy garante 90 mil pontos Reward e 27% de desconto na assinatura, válida até quarta-feira (2). Não perca a chance de acumular pontos e desfrutar de benefícios exclusivos no programa ALL Accor.",
+  "categorias": [
+   "Promoções",
+   "Publicidade"
+  ],
+  "data": "2026-11-28T18:40:12+00:00",
+  "pontos_por_real": 0,
+  "parceiro": "",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [
+   "XP"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 27,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo|XP||27|",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-28T18:40:27.468666+00:00",
+  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=586620",
   "titulo": "Ótimo preço! Voe para Madri a partir 53 mil pontos Azul + taxas",
   "link": "https://passageirodeprimeira.com/otimo-preco-voe-para-madri-a-partir-53-mil-pontos-azul-taxas/",
@@ -13141,63 +13211,5 @@
   "resgates": [],
   "link_oficial": "https://www.voeazul.com.br/br/pt/home/selecao-voo?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo&c%5B0%5D.ds=PET&c%5B0%5D.as=POA&c%5B0%5D.std=04%2F13%2F2027&p%5B0%5D.t=ADT&p%5B0%5D.c=1&p%5B0%5D.cp=false&cc=PTS&f.dl=3&f.dr=3&s_kwcid=buscapaga_brv_azf_ppv_conteudo_uf_aon-marca_insti_afiliado_cpc_rspnsv_lp_pontospravoar_responsivo",
   "codigo": "RT-0146"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=580876",
-  "titulo": "Lufthansa lança coleção limitada de loungewear para passageiros da Primeira Classe",
-  "link": "https://passageirodeprimeira.com/lufthansa-lanca-colecao-limitada-de-loungewear-para-passageiros-da-primeira-classe/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A Lufthansa lançou uma coleção limitada de loungewear para passageiros da Primeira Classe, desenvolvida em parceria com a CDLP e a artista Jorinde Voigt. A coleção, que traz uma estampa inspirada na obra Interkontinental II, será oferecida gratuitamente em voos selecionados a partir de 15 de novembro. As peças têm como objetivo ampliar a experiência de viagem, permitindo que os passageiros levem u",
-  "categorias": [
-   "Notícias",
-   "Companhias Aéreas"
-  ],
-  "data": "2026-11-14T19:00:04+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Passagem em dinheiro",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-14T19:14:04.341354+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=150026",
-  "titulo": "Oferta de voos da LATAM no Rio Grande do Sul cresce 25% e ganha rota para Viracopos em 2027",
-  "link": "https://pontospravoar.com/oferta-de-voos-da-latam-no-rio-grande-do-sul-cresce-25-e-ganha-rota-para-viracopos-em-2027/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "A oferta de voos da LATAM no Rio Grande do Sul registrou crescimento de 25,2% entre janeiro e setembro de 2026, na comparação ao período do ano passado, movimentando mais de 2,4 milhões de passageiros nos terminais de Porto Alegre, Caxias do Sul, Passo Fundo e Pelotas. Durante o Festuris 2026, em Gramado (RS), a…",
-  "categorias": [
-   "Empresas Aéreas",
-   "LATAM",
-   "Notícias",
-   "notícias"
-  ],
-  "data": "2026-11-14T18:04:08+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [
-   "LATAM Pass"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Passagem em dinheiro",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-14T18:17:26.949755+00:00",
-  "fora_vitrine": "sem critério de vitrine"
  }
 ]
