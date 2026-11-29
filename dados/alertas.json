@@ -1,5 +1,36 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=586170",
+  "titulo": "Último dia para ganhar até 100.000 milhas bônus ao pedir o cartão LATAM Pass Itaú",
+  "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-100-000-milhas-bonus-ao-pedir-o-cartao-latam-pass-itau/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "[Oferta] Último dia! O cartão LATAM Pass Itaú está oferecendo até 100.000 milhas bônus para quem atingir as metas de gastos nas três primeiras faturas. A promoção é válida até hoje (29) e é exclusiva para os cartões Mastercard Black e Platinum.",
+  "categorias": [
+   "Promoções",
+   "Bancos e Cartões"
+  ],
+  "data": "2026-11-29T17:43:22+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [
+   "Itaú"
+  ],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-11-29",
+  "repostagem": true,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-29T17:59:34.015176+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
   "id": "https://pontospravoar.com/?p=152611",
   "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
   "link": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
@@ -13232,39 +13263,5 @@
   "motivos": [],
   "visto_em": "2026-11-15T19:34:59.939056+00:00",
   "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=150111",
-  "titulo": "Livelo vende pontos com até 57% de desconto",
-  "link": "https://pontospravoar.com/livelo-vende-pontos-ate-57-porcento-desconto/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Precisando de uns pontinhos? A Livelo está oferecendo aos assinantes do seu clube a possibilidade de comprar pontos com até 57% de desconto, conforme o tempo de assinatura. Abaixo, confira os detalhes desta promoção, que acaba hoje, dia 15 de novembro. Pontos Livelo com até 57% de desconto A Livelo está oferecendo até 57% OFF…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Livelo",
-   "Programas de Fidelidade",
-   "Promoções",
-   "COMPRA DE PONTOS COM DESCONTO",
-   "livelo"
-  ],
-  "data": "2026-11-15T15:00:36+00:00",
-  "nacional": false,
-  "categoria": "compra",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 57,
-  "milheiro_citado": null,
-  "prazo": "2026-11-15",
-  "repostagem": true,
-  "assinatura": "compra|Livelo||57|",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-15T15:29:19.203287+00:00",
-  "link_oficial": "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos?skuId=LIVSKUCompraDePontos",
-  "fora_vitrine": "repetição de promoção já enviada"
  }
 ]
