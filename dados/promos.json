@@ -1,19 +1,6 @@
 {
  "ativas": [
   {
-   "assinatura": "compra|||100|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-31",
-   "visto_em": "2026-11-16",
-   "titulo": "Wyndham Rewards oferece até 100% de bônus na compra de pontos",
-   "link": ""
-  },
-  {
    "assinatura": "transferencia|Livelo|Smiles|80|",
    "categoria": "transferencia",
    "origens": [
@@ -151,6 +138,19 @@
    "visto_em": "2026-11-29",
    "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
    "link": "https://latampass.latam.com/br/pt/promocoes/bancos-milhas-extras"
+  },
+  {
+   "assinatura": "compra|||100|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-11",
+   "visto_em": "2026-11-29",
+   "titulo": "IHG Rewards oferece até 100% de bônus na compra de pontos",
+   "link": ""
   }
  ],
  "vitrine": {

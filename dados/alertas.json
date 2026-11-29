@@ -1,5 +1,33 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=584980",
+  "titulo": "IHG Rewards oferece até 100% de bônus na compra de pontos",
+  "link": "https://passageirodeprimeira.com/ihg-rewards-oferece-ate-100-de-bonus-na-compra-de-pontos-18/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "O IHG Rewards, programa de fidelidade da rede de hotéis IHG, está oferecendo até 100% de bônus na compra de pontos para clientes selecionados. O bônus é válido para compras a partir de 5.000 pontos, com limite de até 300.000 pontos. A oferta é válida até 11 de dezembro.",
+  "categorias": [
+   "Promoções",
+   "Compra de pontos"
+  ],
+  "data": "2026-11-29T12:39:20+00:00",
+  "nacional": false,
+  "categoria": "compra",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 100,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-11",
+  "repostagem": false,
+  "assinatura": "compra|||100|",
+  "tipo": "Clube / compra de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-29T13:49:08.208904+00:00",
+  "link_oficial": "",
+  "fora_vitrine": "compra sem desconto/milheiro forte"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=586141",
   "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
   "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
@@ -13188,38 +13216,5 @@
   "resgates": [],
   "link_oficial": "https://www.voeazul.com.br",
   "codigo": "RT-0149"
- },
- {
-  "id": "https://pontospravoar.com/?p=150064",
-  "titulo": "Azul freta 10 aviões e lança pacote bate e volta para levar palmeirenses à final no Uruguai",
-  "link": "https://pontospravoar.com/azul-freta-10-avioes-pacote-palmeiras-final-uruguai/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "A Azul freta 10 aviões Airbus A320 para transportar torcedores do Palmeiras que acompanharão a final da Libertadores no dia 28 de novembro, no Estádio Centenário, em Montevidéu (Uruguai). Negociada com agências de viagens e parceiros comerciais, a operação utiliza aeronaves para 174 passageiros e oferece mais de 1,7 mil assentos dedicados. Pacote bate e…",
-  "categorias": [
-   "Azul",
-   "Empresas Aéreas",
-   "Notícias",
-   "azul",
-   "AZUL VIAGENS",
-   "notícias"
-  ],
-  "data": "2026-11-15T11:00:58+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-15T11:30:19.563893+00:00",
-  "fora_vitrine": "sem critério de vitrine"
  }
 ]
