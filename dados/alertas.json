@@ -1,5 +1,65 @@
 [
  {
+  "id": "https://pontospravoar.com/?p=152657",
+  "titulo": "Alerta PPV! Passagens internacionais a partir de 14.435 milhas LATAM Pass + taxas",
+  "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-14435-milhas-latam-pass-taxas/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Que tal aproveitar as últimas horas da LATAM Friday para garantir próxima viagem internacional usando milhas LATAM Pass? Na edição do alerta de passagens PPV deste domingo, trouxemos sugestões de passagens para diferentes destinos a partir de 14 mil milhas + taxas. Vamos aos detalhes! Passagens internacionais com milhas LATAM Pass Para garantir as suas passagens…",
+  "categorias": [
+   "Emissões com Pontos",
+   "LATAM Pass",
+   "Programas de Fidelidade",
+   "Publicidade",
+   "Black Friday",
+   "PUBLICIDADE"
+  ],
+  "data": "2026-11-29T20:00:43+00:00",
+  "nacional": false,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-11-29",
+  "repostagem": true,
+  "assinatura": "passagem|LATAM Pass|14.435",
+  "escopo": "internacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "alta",
+  "motivos": [
+   "LATAM Pass de GYN/BSB",
+   "resgate de GYN/BSB"
+  ],
+  "visto_em": "2026-11-29T20:31:46.886761+00:00",
+  "trechos_total": 13,
+  "resgates": [
+   {
+    "origem": "BSB",
+    "destino": "MVD",
+    "origem_nome": "Brasília",
+    "destino_nome": "Montevidéu",
+    "milhas": 25020,
+    "milhas_clube": null,
+    "data": "2027-01-23",
+    "datas_texto": "23 de janeiro",
+    "cia": "",
+    "reserva": "https://www.latamairlines.com/br/pt/oferta-voos/?origin=BSB&outbound=2027-01-23&destination=MVD&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=true&sort=RECOMMENDED&utm_source=pontos-para-voar&utm_medium=affiliate&utm_campaign=br_ltm_pontos-para-voar_affiliate_tkt_aon_conv_lower&utm_content=aberta_articulo_20261126_latam-friday",
+    "datas_mes": [
+     "Janeiro/2027: 23"
+    ],
+    "programa": "LATAM Pass",
+    "preco_dinheiro": 854,
+    "preco_origem": "LATAM ao vivo",
+    "milheiro": 34.13,
+    "veredito": "milhas"
+   }
+  ],
+  "codigo": "RT-0355"
+ },
+ {
   "id": "https://pontospravoar.com/?p=152615",
   "titulo": "Últimas horas! Ganhe 25% de bônus na transferência de parceiros selecionados para o LATAM Pass",
   "link": "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/",
@@ -13241,32 +13301,5 @@
   "visto_em": "2026-11-16T11:55:49.530961+00:00",
   "link_oficial": "",
   "fora_vitrine": "compra sem desconto/milheiro forte"
- },
- {
-  "id": "https://pontospravoar.com/?p=150128",
-  "titulo": "Haja coração! Semana do Milheiro – 09 a 15 de novembro",
-  "link": "https://pontospravoar.com/haja-coracao-semana-milheiro-09-a-15-novembro/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "É com esse gosto de guarda-chuva na boca por termos um feriado caindo no final de semana que chegamos mais uma vez para uma nova edição da Semana do Milheiro, agora já quase no final da disputa. Dessa vez tivemos notícias pouco usuais, se é que podemos dizer isso de alguma maneira. Será que vamos…",
-  "categorias": [
-   "Semana do Milheiro",
-   "semana do milheiro"
-  ],
-  "data": "2026-11-15T21:00:09+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-15T21:45:53.914559+00:00",
-  "fora_vitrine": "sem critério de vitrine"
  }
 ]

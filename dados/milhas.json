@@ -160,7 +160,8 @@
   "https://pontospravoar.com/?p=152519",
   "https://pontospravoar.com/?p=152573",
   "https://passageirodeprimeira.com/?p=586614",
-  "https://pontospravoar.com/?p=152611"
+  "https://pontospravoar.com/?p=152611",
+  "https://pontospravoar.com/?p=152657"
  ],
  "resgates": [
   {
@@ -943,6 +944,29 @@
    "post": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
    "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
    "visto_em": "2026-11-29T16:15:15.822768+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "MVD",
+   "origem_nome": "Brasília",
+   "destino_nome": "Montevidéu",
+   "milhas": 25020,
+   "milhas_clube": null,
+   "data": "2027-01-23",
+   "datas_texto": "23 de janeiro",
+   "cia": "",
+   "reserva": "https://www.latamairlines.com/br/pt/oferta-voos/?origin=BSB&outbound=2027-01-23&destination=MVD&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=true&sort=RECOMMENDED&utm_source=pontos-para-voar&utm_medium=affiliate&utm_campaign=br_ltm_pontos-para-voar_affiliate_tkt_aon_conv_lower&utm_content=aberta_articulo_20261126_latam-friday",
+   "datas_mes": [
+    "Janeiro/2027: 23"
+   ],
+   "programa": "LATAM Pass",
+   "preco_dinheiro": 854,
+   "preco_origem": "LATAM ao vivo",
+   "milheiro": 34.13,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-14435-milhas-latam-pass-taxas/",
+   "titulo": "Alerta PPV! Passagens internacionais a partir de 14.435 milhas LATAM Pass + taxas",
+   "visto_em": "2026-11-29T20:31:47.632016+00:00"
   }
  ]
 }
