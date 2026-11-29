@@ -1,5 +1,5 @@
 {
- "ultimo": 357,
+ "ultimo": 358,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5389,6 +5389,18 @@
    "ida": "2027-03-12",
    "volta": "2027-03-18",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20SCL%20on%202027-03-12%20through%202027-03-18"
+  },
+  {
+   "codigo": "RT-0358",
+   "enviado_em": "2026-11-29T23:13:32.581985+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-JPA",
+   "preco": 956,
+   "media": 1393,
+   "ida": "2027-02-17",
+   "volta": "2027-02-24",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20JPA%20on%202027-02-17%20through%202027-02-24"
   }
  ]
 }
