@@ -1,5 +1,37 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=586141",
+  "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
+  "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "O LATAM Pass está oferecendo 25% de bônus nas transferências de diversos bancos. A oferta também traz um bônus adicional de 1.000 milhas caso essa seja a sua primeira transferência. Para receber a bonificação, é necessário o cadastro prévio na campanha. A oferta é válida até hoje (29).",
+  "categorias": [
+   "Promoções",
+   "Transferência de pontos"
+  ],
+  "data": "2026-11-29T12:00:01+00:00",
+  "nacional": false,
+  "categoria": "transferencia",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 25,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-11-29",
+  "repostagem": true,
+  "assinatura": "transferencia||LATAM Pass|25|",
+  "tipo": "Transferência bonificada",
+  "prioridade": "alta",
+  "motivos": [
+   "bônus de 25%"
+  ],
+  "visto_em": "2026-11-29T12:37:05.411487+00:00",
+  "link_oficial": "https://latampass.latam.com/br/pt/promocoes/bancos-milhas-extras",
+  "fora_vitrine": "repetição de promoção já enviada"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=586614",
   "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
   "link": "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
@@ -13188,33 +13220,6 @@
   "prioridade": "normal",
   "motivos": [],
   "visto_em": "2026-11-15T11:30:19.563893+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=580951",
-  "titulo": "Qatar Airways amplia pré-seleção de refeições para Primeira Classe e Executiva",
-  "link": "https://passageirodeprimeira.com/qatar-airways-amplia-pre-selecao-de-refeicoes-para-primeira-classe-e-executiva/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A Qatar Airways anunciou a expansão do seu serviço de pré-seleção de refeições (Pre-Order Meal Service) para voos de média distância. Agora, passageiros viajando em Primeira Classe ou Classe Executiva em rotas com duração a partir de 2 horas já podem escolher suas refeições principais antes do embarque.",
-  "categorias": [
-   "Notícias",
-   "Companhias Aéreas"
-  ],
-  "data": "2026-11-14T21:00:04+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-14T21:04:06.393390+00:00",
   "fora_vitrine": "sem critério de vitrine"
  }
 ]
