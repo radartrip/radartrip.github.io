@@ -159,7 +159,8 @@
   "https://passageirodeprimeira.com/?p=586620",
   "https://pontospravoar.com/?p=152519",
   "https://pontospravoar.com/?p=152573",
-  "https://passageirodeprimeira.com/?p=586614"
+  "https://passageirodeprimeira.com/?p=586614",
+  "https://pontospravoar.com/?p=152611"
  ],
  "resgates": [
   {
@@ -873,6 +874,75 @@
    "post": "https://pontospravoar.com/alerta-ppv-resgate-passagens-smiles-apenas-3400-milhas-taxas/",
    "titulo": "Alerta PPV! Resgate passagens na Smiles a partir de apenas 3.400 milhas + taxas",
    "visto_em": "2026-11-28T16:17:42.542451+00:00"
+  },
+  {
+   "origem": "GYN",
+   "destino": "BSB",
+   "origem_nome": "Goiânia",
+   "destino_nome": "Brasília",
+   "milhas": 8600,
+   "milhas_clube": 8000,
+   "data": "2027-01-05",
+   "datas_texto": "5 de janeiro",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1799161200000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=GYN&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=BSB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Janeiro/2027: 5"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
+   "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
+   "visto_em": "2026-11-29T16:15:15.822750+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "VIX",
+   "origem_nome": "Brasília",
+   "destino_nome": "Vitória",
+   "milhas": 7300,
+   "milhas_clube": 7100,
+   "data": "2027-03-11",
+   "datas_texto": "11 de março",
+   "cia": "",
+   "reserva": "http://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ALL&children=0&departureDate=1804734000000&infants=0&isElegible=false&isFlexibleDateChecked=true&returnDate=1805425199000&searchType=g3&segments=1&tripType=1&originAirport=BSB&destinationAirport=VIX&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Março/2027: 11"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
+   "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
+   "visto_em": "2026-11-29T16:15:15.822764+00:00"
+  },
+  {
+   "origem": "VIX",
+   "destino": "BSB",
+   "origem_nome": "Vitória",
+   "destino_nome": "Brasília",
+   "milhas": 10100,
+   "milhas_clube": 9300,
+   "data": "2026-12-11",
+   "datas_texto": "11 de dezembro",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1797001200000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=VIX&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=BSB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Dezembro/2026: 11"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": 500,
+   "preco_origem": "mesmo mês",
+   "milheiro": 49.5,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
+   "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
+   "visto_em": "2026-11-29T16:15:15.822768+00:00"
   }
  ]
 }
