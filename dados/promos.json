@@ -125,21 +125,6 @@
    "link": "https://www.esfera.com.vc/p/compra-de-pontos/e000100033"
   },
   {
-   "assinatura": "transferencia||LATAM Pass|25|",
-   "categoria": "transferencia",
-   "origens": [],
-   "destinos": [
-    "LATAM Pass"
-   ],
-   "bonus": 25,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-11-29",
-   "visto_em": "2026-11-29",
-   "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
-   "link": "https://latampass.latam.com/br/pt/promocoes/bancos-milhas-extras"
-  },
-  {
    "assinatura": "compra|||100|",
    "categoria": "compra",
    "origens": [],
@@ -151,6 +136,21 @@
    "visto_em": "2026-11-29",
    "titulo": "IHG Rewards oferece até 100% de bônus na compra de pontos",
    "link": ""
+  },
+  {
+   "assinatura": "transferencia||LATAM Pass|25|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "LATAM Pass"
+   ],
+   "bonus": 25,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-11-29",
+   "visto_em": "2026-11-29",
+   "titulo": "Últimas horas! Ganhe 25% de bônus na transferência de parceiros selecionados para o LATAM Pass",
+   "link": "https://latampass.latam.com/br/pt/promocoes/bancos-milhas-extras"
   }
  ],
  "vitrine": {
