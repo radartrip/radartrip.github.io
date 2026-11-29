@@ -1,5 +1,5 @@
 {
- "ultimo": 352,
+ "ultimo": 354,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5315,6 +5315,37 @@
     "categoria": "resumo_diario",
     "programas": [],
     "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0353",
+   "enviado_em": "2026-11-29T15:27:47.868049+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-RIO",
+   "preco": 767,
+   "media": 914,
+   "ida": "2027-03-05",
+   "volta": "2027-03-07",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20RIO%20on%202027-03-05%20through%202027-03-07"
+  },
+  {
+   "codigo": "RT-0354",
+   "enviado_em": "2026-11-29T15:27:48.396559+00:00",
+   "canal": true,
+   "tipo": "Praia no fim de semana",
+   "rota": "GYN-RIO",
+   "preco": 767,
+   "normal": 1109,
+   "ida": "2027-03-05",
+   "volta": "2027-03-07",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20RIO%20on%202027-03-05%20through%202027-03-07",
+   "etiquetas": {
+    "categoria": "praia_fim_de_semana",
+    "programas": [],
+    "trechos": [
+     "GYN-RIO"
+    ]
    }
   }
  ]
