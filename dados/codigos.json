@@ -1,5 +1,5 @@
 {
- "ultimo": 387,
+ "ultimo": 389,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5817,6 +5817,38 @@
     "categoria": "Passagem com milhas",
     "programas": [
      "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0388",
+   "enviado_em": "2026-11-30T21:36:12.540549+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Último dia da LATAM Friday: passagens a partir de R$ 119 ou 2.066 milhas LATAM Pass",
+   "link": "https://pontospravoar.com/ultimo-dia-latam-friday-passagens-119-reais-2066-milhas-latam-pass/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0389",
+   "enviado_em": "2026-11-30T21:36:14.100408+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Nova Zelândia chamando: voe para Auckland a partir de 96 mil milhas LATAM Pass + taxas",
+   "link": "https://passageirodeprimeira.com/nova-zelandia-chamando-voe-auckland-a-partir-96-mil-milhas-latam-pass-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
     ],
     "trechos": []
    }
