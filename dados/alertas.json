@@ -1,5 +1,147 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=587148",
+  "titulo": "Últimas horas! ALL Accor oferece até 25% de bônus nas transferências de milhas do LATAM Pass",
+  "link": "https://passageirodeprimeira.com/ultimas-horas-all-accor-oferece-ate-25-de-bonus-nas-transferencias-de-milhas-do-latam-pass/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Últimas horas! Quem transferir milhas do LATAM Pass para o ALL Accor até hoje (30) ganha 15% de bônus em pontos Reward, com mais 10% para assinantes do ALL Signature. A paridade de transferência está em 4:1, garantindo um ótimo retorno. Não é necessário reservar nenhum hotel para garantir o bônus.",
+  "categorias": [
+   "Promoções",
+   "Hotéis"
+  ],
+  "data": "2026-11-30T15:00:02+00:00",
+  "nacional": false,
+  "categoria": "transferencia",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 25,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-11-30",
+  "repostagem": true,
+  "assinatura": "transferencia||LATAM Pass|25|",
+  "tipo": "Transferência bonificada",
+  "prioridade": "alta",
+  "motivos": [
+   "bônus de 25%"
+  ],
+  "visto_em": "2026-11-30T15:16:40.908485+00:00",
+  "link_oficial": "https://latampass.latam.com",
+  "fora_vitrine": "repetição de promoção já enviada"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=152744",
+  "titulo": "Cyber Monday! Acumule até 27 milhas por real gasto no Shopping Smiles",
+  "link": "https://pontospravoar.com/cyber-monday-acumule-ate-27-milhas-real-gasto-shopping-smiles/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Cyber Monday! O Shopping Smiles está com uma nova rodada de ofertas em parceiros selecionados, como Magalu, Portal das Malas e Polishop, permitindo que os clientes acumulem até 27 milhas por real gasto em compras online. A campanha é válida somente hoje, 30 de novembro. Confira as condições e aproveite essa oportunidade para turbinar seu…",
+  "categorias": [
+   "Acumulando Milhas",
+   "Programas de Fidelidade",
+   "Promoções",
+   "Publicidade",
+   "Smiles",
+   "ACÚMULO DE MILHAS",
+   "PUBLICIDADE",
+   "Shopping Smiles"
+  ],
+  "data": "2026-11-30T14:00:37+00:00",
+  "pontos_por_real": 27.0,
+  "parceiro": "Magalu",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [],
+  "programas_destino": [
+   "Smiles"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo||Smiles|27.0|Magalu",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-30T15:16:41.043612+00:00",
+  "link_oficial": "https://shoppingsmiles.com.br/hotsite?b=cyber2026",
+  "codigo": "RT-0376"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=587116",
+  "titulo": "Oferta de Cyber Monday: Ganhe até 12 pontos por real gasto na Under Armour, Renner e mais parceiros",
+  "link": "https://passageirodeprimeira.com/oferta-de-cyber-monday-ganhe-ate-12-pontos-por-real-gasto-na-under-armour-renner-e-mais-parceiros/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "A Livelo está oferecendo até 12 pontos por real gasto na na Under Armour, Renner e mais parceiros para assinantes do Clube Livelo. As ofertas são válidas somente hoje (30).",
+  "categorias": [
+   "Promoções",
+   "Compre e pontue"
+  ],
+  "data": "2026-11-30T14:41:20+00:00",
+  "pontos_por_real": 12.0,
+  "parceiro": "Renner",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [
+   "Livelo"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo|Livelo||12.0|Renner",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-30T15:16:40.911231+00:00",
+  "link_oficial": "https://www.livelo.com.br/juntar-pontos/todos-os-parceiros",
+  "codigo": "RT-0377"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=152747",
+  "titulo": "Pink Friday! Livelo oferece até 16 pontos por real gasto em mais de 80 lojas parceiras",
+  "link": "https://pontospravoar.com/pink-friday-livelo-oferece-ate-16-pontos-real-gasto-mais-80-parceiras/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "A Cyber Monday da Livelo traz uma nova rodada de ofertas para quem quer turbinar o saldo de pontos. Os clientes podem acumular até 16 pontos por real gasto em compras realizadas em mais de 80 parceiros. Confira a lista completa de ofertas abaixo e aproveite as oportunidades! Promoções Livelo Confira na tabela abaixo as…",
+  "categorias": [
+   "Acumulando Milhas",
+   "Livelo",
+   "Programas de Fidelidade",
+   "Promoções",
+   "ACÚMULO DE PONTOS",
+   "CYBER MONDAY",
+   "livelo",
+   "Pink Friday"
+  ],
+  "data": "2026-11-30T15:00:26+00:00",
+  "pontos_por_real": 16.0,
+  "parceiro": "",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [
+   "Livelo"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo|Livelo||16.0|",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-30T15:16:41.042935+00:00",
+  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
+ },
+ {
   "id": "https://pontospravoar.com/?p=152724",
   "titulo": "Oferta relâmpago! Assine o Clube Azul com 65% de desconto + 10% extra com o cartão Azul Itaú",
   "link": "https://pontospravoar.com/oferta-relampago-assine-clube-azul-65-porcento-desconto-10-porcento-extra-cartao-azul-itau/",
@@ -13107,160 +13249,5 @@
   "resgates": [],
   "link_oficial": "https://www.latamairlines.com/br/pt/ofertas/promocoes-latam?origin=all&destination=all&activetab=flight",
   "codigo": "RT-0167"
- },
- {
-  "id": "https://pontospravoar.com/?p=150263",
-  "titulo": "Blackíssima! Ganhe até 14 pontos por real em lojas parceiras da Esfera",
-  "link": "https://pontospravoar.com/blackissima-ganhe-ate-14-pontos-real-lojas-parceiras-esfera/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "A semana começa com boas oportunidades na Blackíssima da Esfera para quem deseja acumular mais pontos! O programa reúne ofertas de compra bonificada em diferentes lojas parceiras, com condições que chegam a 14 pontos por real gasto. Confira as promoções disponíveis e veja onde vale a pena aproveitar. Promoções Esfera Confira na tabela abaixo as…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Esfera",
-   "Programas de Fidelidade",
-   "Promoções",
-   "ACÚMULO DE PONTOS"
-  ],
-  "data": "2026-11-16T19:00:03+00:00",
-  "pontos_por_real": 14.0,
-  "parceiro": "",
-  "acumulo_forte_texto": false,
-  "nacional": false,
-  "categoria": "acumulo",
-  "programas_origem": [
-   "Esfera"
-  ],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "acumulo|Esfera||14.0|",
-  "tipo": "Acúmulo de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-16T19:39:11.422820+00:00",
-  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=582342",
-  "titulo": "Conheça os indicados ao Prêmio de Melhor Influenciador de milhas e pontos do Brasil (com até 100k seguidores)",
-  "link": "https://passageirodeprimeira.com/conheca-os-indicados-ao-premio-de-melhor-influenciador-de-milhas-e-pontos-do-brasil-com-ate-100k-seguidores/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "[Notícia] Estão abertas as votações do Prêmio Passageiro de Primeira 2026, que reconhece os melhores influenciadores de milhas e pontos do Brasil com menos de 100 mil seguidores. Você pode votar nos seus favoritos até a próxima sexta-feira (20) e ajudar a transformar milhas em doações para instituições de caridade. Conheça os indicados e participe dessa celebração do universo das viagens!",
-  "categorias": [
-   "Notícias",
-   "Outros"
-  ],
-  "data": "2026-11-16T19:00:17+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-16T19:39:11.340053+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=150280",
-  "titulo": "Alerta PPV! Confira passagens na Smiles a partir de 6.900 milhas + taxas",
-  "link": "https://pontospravoar.com/alerta-ppv-confira-passagens-smiles-6900-milhas-taxas/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "De olho no seu próximo destino? No alerta de passagens PPV desta segunda-feira, trouxemos algumas sugestões de diferentes destinos pelo Brasil a partir de 6.900 milhas Smiles + taxas. Veja os detalhes a seguir. Passagens com milhas Smiles Atenção: A busca dessas emissões foi realizada no momento da produção do artigo, podendo haver alteração no…",
-  "categorias": [
-   "Emissões com Pontos",
-   "Programas de Fidelidade",
-   "Publicidade",
-   "Smiles",
-   "PUBLICIDADE"
-  ],
-  "data": "2026-11-16T18:04:36+00:00",
-  "nacional": true,
-  "categoria": "passagem",
-  "programas_origem": [],
-  "programas_destino": [
-   "Smiles"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "passagem|Smiles|6.900",
-  "escopo": "nacional",
-  "tipo": "Passagem com milhas",
-  "prioridade": "alta",
-  "motivos": [
-   "resgate de GYN/BSB"
-  ],
-  "visto_em": "2026-11-16T18:34:35.864836+00:00",
-  "trechos_total": 8,
-  "resgates": [
-   {
-    "origem": "GIG",
-    "destino": "BSB",
-    "origem_nome": "Rio de Janeiro",
-    "destino_nome": "Brasília",
-    "milhas": 12500,
-    "milhas_clube": 11800,
-    "data": "2027-03-20",
-    "datas_texto": "20 de março",
-    "cia": "",
-    "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ALL&children=0&departureDate=1805511600000&infants=0&isElegible=false&isFlexibleDateChecked=true&returnDate=1806202799000&searchType=g3&segments=1&tripType=1&originAirport=GIG&destinationAirport=BSB&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
-    "datas_mes": [
-     "Março/2027: 20"
-    ],
-    "programa": "Smiles",
-    "preco_dinheiro": 352,
-    "preco_origem": "mesmo mês",
-    "milheiro": 28.16,
-    "veredito": "milhas"
-   }
-  ],
-  "fora_vitrine": "repetição de promoção já enviada"
- },
- {
-  "id": "https://pontospravoar.com/?p=150249",
-  "titulo": "Campanha de incentivo da Azul premia agentes de viagens com bilhetes e pontos",
-  "link": "https://pontospravoar.com/campanha-de-incentivo-da-azul-premia-agentes/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "A nova campanha de incentivo da Azul foi oficialmente apresentada pela companhia durante a realização do Festuris, em Gramado (RS), com o objetivo de reconhecer o desempenho de parceiros comerciais de todo o país. A iniciativa, integrada ao ecossistema HUB Azul, vai premiar até 15 profissionais da cadeia turística com passagens aéreas nacionais e internacionais…",
-  "categorias": [
-   "Azul",
-   "Empresas Aéreas",
-   "Notícias",
-   "azul",
-   "notícias"
-  ],
-  "data": "2026-11-16T16:35:58+00:00",
-  "nacional": true,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Passagem com milhas",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-16T17:44:25.925669+00:00",
-  "trechos_total": 0,
-  "resgates": [],
-  "link_oficial": "https://www.voeazul.com.br",
-  "codigo": "RT-0164"
  }
 ]

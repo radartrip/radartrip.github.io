@@ -1,5 +1,5 @@
 {
- "ultimo": 375,
+ "ultimo": 377,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5631,6 +5631,38 @@
    "ida": "2027-05-04",
    "volta": "2027-05-12",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20JPA%20on%202027-05-04%20through%202027-05-12"
+  },
+  {
+   "codigo": "RT-0376",
+   "enviado_em": "2026-11-30T15:16:45.048565+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Cyber Monday! Acumule até 27 milhas por real gasto no Shopping Smiles",
+   "link": "https://pontospravoar.com/cyber-monday-acumule-ate-27-milhas-real-gasto-shopping-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0377",
+   "enviado_em": "2026-11-30T15:16:46.135103+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Oferta de Cyber Monday: Ganhe até 12 pontos por real gasto na Under Armour, Renner e mais parceiros",
+   "link": "https://passageirodeprimeira.com/oferta-de-cyber-monday-ganhe-ate-12-pontos-por-real-gasto-na-under-armour-renner-e-mais-parceiros/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Livelo"
+    ],
+    "trechos": []
+   }
   }
  ]
 }
