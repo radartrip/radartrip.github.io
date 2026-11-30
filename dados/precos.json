@@ -1,5 +1,5 @@
 {
- "ultima_consulta": "2026-11-30T02:23:03.015518+00:00",
+ "ultima_consulta": "2026-11-30T03:33:25.484998+00:00",
  "historico": {
   "GYN-SSA": [
    {
@@ -10387,6 +10387,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20FOR%20on%202027-01-19%20through%202027-01-26",
     "fonte": "datas",
     "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 1299,
+    "ida": "2027-01-19",
+    "volta": "2027-01-26",
+    "cia": "Azul",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20FOR%20on%202027-01-19%20through%202027-01-26",
+    "fonte": "datas",
+    "origem": "GYN"
    }
   ],
   "GYN-NAT": [
@@ -15694,6 +15705,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 1427,
+    "ida": "2027-06-01",
+    "volta": "2027-06-03",
+    "cia": "LATAM",
+    "escalas": 2,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20NAT%20on%202027-06-01%20through%202027-06-03",
+    "fonte": "datas",
+    "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 1427,
     "ida": "2027-06-01",
     "volta": "2027-06-03",
@@ -21017,6 +21039,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20SAO%20on%202027-01-04%20through%202027-01-09",
     "fonte": "datas",
     "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 530,
+    "ida": "2027-02-11",
+    "volta": "2027-02-23",
+    "cia": "Gol",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20SAO%20on%202027-02-11%20through%202027-02-23",
+    "fonte": "datas",
+    "origem": "GYN"
    }
   ],
   "GYN-RIO": [
@@ -26332,6 +26365,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20RIO%20on%202027-03-05%20through%202027-03-07",
     "fonte": "datas",
     "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 767,
+    "ida": "2027-03-05",
+    "volta": "2027-03-07",
+    "cia": "Gol",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20RIO%20on%202027-03-05%20through%202027-03-07",
+    "fonte": "datas",
+    "origem": "GYN"
    }
   ],
   "GYN-FLN": [
@@ -28812,6 +28856,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 999,
+    "ida": "2027-01-23",
+    "volta": "2027-01-30",
+    "cia": "Gol",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20FLN%20on%202027-01-23%20through%202027-01-30",
+    "fonte": "datas",
+    "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 999,
     "ida": "2027-01-23",
     "volta": "2027-01-30",
@@ -34313,6 +34368,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20LIS%20on%202027-09-01%20through%202027-09-29",
     "fonte": "datas",
     "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 6455,
+    "ida": "2027-09-01",
+    "volta": "2027-09-29",
+    "cia": "Azul",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20LIS%20on%202027-09-01%20through%202027-09-29",
+    "fonte": "datas",
+    "origem": "GYN"
    }
   ],
   "GYN-MCO": [
@@ -38168,6 +38234,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 6888,
+    "ida": "2026-12-29",
+    "volta": "2027-01-12",
+    "cia": "LATAM",
+    "escalas": 2,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20MCO%20on%202026-12-29%20through%202027-01-12",
+    "fonte": "datas",
+    "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 6888,
     "ida": "2026-12-29",
     "volta": "2027-01-12",
@@ -43458,6 +43535,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20REC%20on%202027-05-14%20through%202027-05-19",
     "fonte": "datas",
     "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 521,
+    "ida": "2027-05-14",
+    "volta": "2027-05-19",
+    "cia": "LATAM",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20REC%20on%202027-05-14%20through%202027-05-19",
+    "fonte": "datas",
+    "origem": "BSB"
    }
   ],
   "BSB-MCZ": [
@@ -48740,6 +48828,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20MCZ%20on%202027-05-07%20through%202027-05-12",
     "fonte": "datas",
     "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 652,
+    "ida": "2027-05-07",
+    "volta": "2027-05-12",
+    "cia": "Gol",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20MCZ%20on%202027-05-07%20through%202027-05-12",
+    "fonte": "datas",
+    "origem": "BSB"
    }
   ],
   "BSB-BPS": [
@@ -52815,6 +52914,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 582,
+    "ida": "2027-04-16",
+    "volta": "2027-04-21",
+    "cia": "Gol",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BPS%20on%202027-04-16%20through%202027-04-21",
+    "fonte": "datas",
+    "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 582,
     "ida": "2027-04-16",
     "volta": "2027-04-21",
@@ -57566,6 +57676,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BUE%20on%202027-02-19%20through%202027-02-24",
     "fonte": "datas",
     "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 1861,
+    "ida": "2027-02-19",
+    "volta": "2027-02-24",
+    "cia": "LATAM",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BUE%20on%202027-02-19%20through%202027-02-24",
+    "fonte": "datas",
+    "origem": "BSB"
    }
   ],
   "BSB-SCL": [
@@ -61806,6 +61927,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 1795,
+    "ida": "2027-03-12",
+    "volta": "2027-03-18",
+    "cia": "LATAM",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20SCL%20on%202027-03-12%20through%202027-03-18",
+    "fonte": "datas",
+    "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 1795,
     "ida": "2027-03-12",
     "volta": "2027-03-18",
@@ -67085,6 +67217,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20SSA%20on%202027-03-05%20through%202027-03-10",
     "fonte": "datas",
     "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 391,
+    "ida": "2027-03-05",
+    "volta": "2027-03-10",
+    "cia": "Gol",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20SSA%20on%202027-03-05%20through%202027-03-10",
+    "fonte": "datas",
+    "origem": "BSB"
    }
   ],
   "BSB-FOR": [
@@ -72348,6 +72491,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 535,
+    "ida": "2027-03-05",
+    "volta": "2027-03-10",
+    "cia": "LATAM",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20FOR%20on%202027-03-05%20through%202027-03-10",
+    "fonte": "datas",
+    "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 535,
     "ida": "2027-03-05",
     "volta": "2027-03-10",
@@ -77627,6 +77781,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20NAT%20on%202027-05-21%20through%202027-05-26",
     "fonte": "datas",
     "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 695,
+    "ida": "2027-05-21",
+    "volta": "2027-05-26",
+    "cia": "LATAM",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20NAT%20on%202027-05-21%20through%202027-05-26",
+    "fonte": "datas",
+    "origem": "BSB"
    }
   ],
   "BSB-SAO": [
@@ -82890,6 +83055,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 357,
+    "ida": "2027-03-12",
+    "volta": "2027-03-17",
+    "cia": "Azul",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20SAO%20on%202027-03-12%20through%202027-03-17",
+    "fonte": "datas",
+    "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 357,
     "ida": "2027-03-12",
     "volta": "2027-03-17",
@@ -88169,6 +88345,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20RIO%20on%202027-05-05%20through%202027-05-12",
     "fonte": "datas",
     "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 469,
+    "ida": "2027-05-05",
+    "volta": "2027-05-12",
+    "cia": "LATAM",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20RIO%20on%202027-05-05%20through%202027-05-12",
+    "fonte": "datas",
+    "origem": "BSB"
    }
   ],
   "BSB-FLN": [
@@ -93440,6 +93627,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20FLN%20on%202026-12-22%20through%202026-12-22",
     "fonte": "datas",
     "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 1424,
+    "ida": "2026-12-22",
+    "volta": "2026-12-22",
+    "cia": "Gol",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20FLN%20on%202026-12-22%20through%202026-12-22",
+    "fonte": "datas",
+    "origem": "BSB"
    }
   ],
   "BSB-POA": [
@@ -96558,6 +96756,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 555,
+    "ida": "2027-04-24",
+    "volta": "2027-04-30",
+    "cia": "LATAM",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20POA%20on%202027-04-24%20through%202027-04-30",
+    "fonte": "datas",
+    "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 555,
     "ida": "2027-04-24",
     "volta": "2027-04-30",
@@ -100993,6 +101202,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 4152,
+    "ida": "2027-02-19",
+    "volta": "2027-02-24",
+    "cia": "Azul",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20LIS%20on%202027-02-19%20through%202027-02-24",
+    "fonte": "datas",
+    "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 4152,
     "ida": "2027-02-19",
     "volta": "2027-02-24",
@@ -106264,6 +106484,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 3825,
+    "ida": "2027-03-02",
+    "volta": "2027-03-16",
+    "cia": "Azul",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20MCO%20on%202027-03-02%20through%202027-03-16",
+    "fonte": "datas",
+    "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 3825,
     "ida": "2027-03-02",
     "volta": "2027-03-16",
@@ -114427,6 +114658,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20JPA%20on%202027-02-17%20through%202027-02-24",
     "fonte": "datas",
     "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 956,
+    "ida": "2027-02-17",
+    "volta": "2027-02-24",
+    "cia": "LATAM",
+    "escalas": 2,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20JPA%20on%202027-02-17%20through%202027-02-24",
+    "fonte": "datas",
+    "origem": "GYN"
    }
   ],
   "BSB-JPA": [
@@ -119676,6 +119918,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20JPA%20on%202027-05-04%20through%202027-05-12",
     "fonte": "datas",
     "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 950,
+    "ida": "2027-05-04",
+    "volta": "2027-05-12",
+    "cia": "LATAM",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20JPA%20on%202027-05-04%20through%202027-05-12",
+    "fonte": "datas",
+    "origem": "BSB"
    }
   ],
   "BSB-IOS": [
@@ -124037,6 +124290,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 1897,
+    "ida": "2026-12-11",
+    "volta": "2026-12-21",
+    "cia": "Azul",
+    "escalas": 2,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20IOS%20on%202026-12-11%20through%202026-12-21",
+    "fonte": "datas",
+    "origem": "BSB"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 1897,
     "ida": "2026-12-11",
     "volta": "2026-12-21",
@@ -128439,6 +128703,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 1021,
+    "ida": "2027-04-15",
+    "volta": "2027-04-22",
+    "cia": "Gol",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20MCZ%20on%202027-04-15%20through%202027-04-22",
+    "fonte": "datas",
+    "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 1021,
     "ida": "2027-04-15",
     "volta": "2027-04-22",
@@ -134457,6 +134732,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20BPS%20on%202027-01-11%20through%202027-01-18",
     "fonte": "datas",
     "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 1691,
+    "ida": "2027-01-11",
+    "volta": "2027-01-18",
+    "cia": "Gol",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20BPS%20on%202027-01-11%20through%202027-01-18",
+    "fonte": "datas",
+    "origem": "GYN"
    }
   ],
   "GYN-REC": [
@@ -138939,6 +139225,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 1588,
+    "ida": "2027-01-13",
+    "volta": "2027-01-20",
+    "cia": "Azul",
+    "escalas": 0,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20REC%20on%202027-01-13%20through%202027-01-20",
+    "fonte": "datas",
+    "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 1588,
     "ida": "2027-01-13",
     "volta": "2027-01-20",
@@ -144970,6 +145267,17 @@
     "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20BUE%20on%202027-01-14%20through%202027-01-22",
     "fonte": "datas",
     "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
+    "preco": 2510,
+    "ida": "2027-01-14",
+    "volta": "2027-01-22",
+    "cia": "Gol",
+    "escalas": 2,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20BUE%20on%202027-01-14%20through%202027-01-22",
+    "fonte": "datas",
+    "origem": "GYN"
    }
   ],
   "GYN-IOS": [
@@ -145030,6 +145338,17 @@
    },
    {
     "t": "2026-11-30T02:23:03.015518+00:00",
+    "preco": 874,
+    "ida": "2027-09-22",
+    "volta": "2027-09-26",
+    "cia": "LATAM",
+    "escalas": 1,
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20IOS%20on%202027-09-22%20through%202027-09-26",
+    "fonte": "datas",
+    "origem": "GYN"
+   },
+   {
+    "t": "2026-11-30T03:33:25.484998+00:00",
     "preco": 874,
     "ida": "2027-09-22",
     "volta": "2027-09-26",
@@ -145120,7 +145439,7 @@
   },
   "GYN-MCZ": {
    "preco": 1021,
-   "t": "2026-11-28T02:43:54.181252+00:00"
+   "t": "2026-11-30T03:33:25.484998+00:00"
   },
   "GYN-JPA": {
    "preco": 956,
@@ -145166,7 +145485,7 @@
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20RIO%20on%202027-03-05%20through%202027-03-07",
    "fonte": "datas",
    "origem": "GYN",
-   "t": "2026-11-30T02:23:03.015518+00:00"
+   "t": "2026-11-30T03:33:25.484998+00:00"
   }
  }
 }
