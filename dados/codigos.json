@@ -1,5 +1,5 @@
 {
- "ultimo": 379,
+ "ultimo": 381,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5692,6 +5692,38 @@
     "categoria": "passagem",
     "programas": [
      "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0380",
+   "enviado_em": "2026-11-30T17:30:21.062534+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Selecionamos 15 trechos nacionais a partir de 2.600 pontos Azul Fidelidade",
+   "link": "https://pontospravoar.com/alerta-ppv-selecionamos-15-trechos-nacionais-2600-pontos-azul-fidelidade/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0381",
+   "enviado_em": "2026-11-30T17:30:22.163584+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Ainda dá tempo de resgatar passagens na Smiles a partir de apenas 3.500 milhas",
+   "link": "https://passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "Passagem com milhas",
+    "programas": [
+     "Smiles"
     ],
     "trechos": []
    }

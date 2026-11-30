@@ -1,5 +1,133 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=586939",
+  "titulo": "LATAM estreia novo avião da Embraer no Brasil. Veja como é por dentro.",
+  "link": "https://passageirodeprimeira.com/latam-embraer-e195-e2-por-dentro/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Fomos conhecer o novo Embraer E195-E2 da LATAM e mostramos todos os detalhes da cabine. Veja o que muda na experiência dos passageiros e quais serão os planos da companhia para o avião.",
+  "categorias": [
+   "Notícias",
+   "Companhias Aéreas"
+  ],
+  "data": "2026-11-30T16:40:15+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-30T17:30:15.279665+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=152689",
+  "titulo": "Alerta PPV! Selecionamos 15 trechos nacionais a partir de 2.600 pontos Azul Fidelidade",
+  "link": "https://pontospravoar.com/alerta-ppv-selecionamos-15-trechos-nacionais-2600-pontos-azul-fidelidade/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Segue valendo a Azul Friday! No alerta de passagens PPV desta segunda-feira, nossa equipe selecionou 15 oportunidades de resgate de passagens aéreas pelo Azul Fidelidade, a partir de apenas 2.600 pontos + taxas. Confira os destinos, trechos e datas disponíveis e aproveite as ofertas para economizar na sua próxima viagem! Passagens nacionais com pontos Azul…",
+  "categorias": [
+   "Azul Fidelidade",
+   "Emissões com Pontos",
+   "Programas de Fidelidade",
+   "azul fidelidade",
+   "Trechos nacionais"
+  ],
+  "data": "2026-11-30T17:00:01+00:00",
+  "nacional": true,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "Azul Fidelidade"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": true,
+  "assinatura": "passagem|Azul Fidelidade|15,2.600",
+  "escopo": "nacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-30T17:30:15.366220+00:00",
+  "trechos_total": 15,
+  "resgates": [],
+  "link_oficial": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c%5B0%5D.ds=POA&c%5B0%5D.as=PET&c%5B0%5D.std=04%2F24%2F2027&p%5B0%5D.t=ADT&p%5B0%5D.c=1&p%5B0%5D.cp=false&cc=PTS&f.dl=3&f.dr=3&emcid=T-B95Px9ZJj&pmc=AZUL20",
+  "codigo": "RT-0380"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=586908",
+  "titulo": "Cyber Monday! Ganhe até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
+  "link": "https://passageirodeprimeira.com/cyber-monday-ganhe-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Cyber MondayO cartão Azul Itaú está com uma promoção imperdível: ganhe até 80.000 pontos bônus ao atingir as metas de gastos nas três primeiras faturas. A oferta é válida até 12 de dezembro e inclui cartões Visa Infinite, Mastercard Skyline e Platinum.",
+  "categorias": [
+   "Promoções",
+   "Bancos e Cartões"
+  ],
+  "data": "2026-11-30T17:10:07+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [
+   "Itaú"
+  ],
+  "programas_destino": [
+   "Azul Fidelidade"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-12",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-30T17:30:15.279178+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=587341",
+  "titulo": "Ainda dá tempo de resgatar passagens na Smiles a partir de apenas 3.500 milhas",
+  "link": "https://passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Oportunidade 🚨 Em nossas pesquisas identificamos que a Smiles está oferecendo voos nacionais a partir de 3.500 milhas por trecho + taxas. Nessa matéria te mostramos alguns exemplos.",
+  "categorias": [
+   "Promoções",
+   "Passagens Aéreas"
+  ],
+  "data": "2026-11-30T17:27:43+00:00",
+  "nacional": true,
+  "categoria": "",
+  "programas_origem": [],
+  "programas_destino": [
+   "Smiles"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": true,
+  "assinatura": "",
+  "tipo": "Passagem com milhas",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-11-30T17:30:15.278051+00:00",
+  "trechos_total": 0,
+  "resgates": [],
+  "link_oficial": "https://www.smiles.com.br/home",
+  "codigo": "RT-0381"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=587185",
   "titulo": "Muito barato: Voe de São Paulo para Punta del Este a partir 13 mil pontos + taxas",
   "link": "https://passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas/",
@@ -13112,140 +13240,5 @@
   "motivos": [],
   "visto_em": "2026-11-16T22:14:28.022605+00:00",
   "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=150319",
-  "titulo": "Alerta PPV! Resgate passagens a partir de 3.000 pontos Azul Fidelidade + taxas",
-  "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-3000-pontos-azul-fidelidade-taxas/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Para fechar o dia, trouxemos mais uma edição do alerta de passagens PPV! Desta vez, nossa equipe reuniu opções de passagens pelo Brasil para você emitir no Azul Fidelidade, com trechos a partir de 3.000 pontos + taxas. Passagens nacionais com pontos Azul Fidelidade Confira na tabela a seguir trechos nacionais. Para pesquisar outros destinos, acesse…",
-  "categorias": [
-   "Azul Fidelidade",
-   "Emissões com Pontos",
-   "Programas de Fidelidade",
-   "azul fidelidade"
-  ],
-  "data": "2026-11-16T22:00:37+00:00",
-  "nacional": true,
-  "categoria": "passagem",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "passagem|Azul Fidelidade|3.000",
-  "escopo": "nacional",
-  "tipo": "Passagem com milhas",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-16T22:14:28.128318+00:00",
-  "trechos_total": 10,
-  "resgates": [],
-  "link_oficial": "https://www.voeazul.com.br/br/pt/home/selecao-voo?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo&c%5B0%5D.ds=PET&c%5B0%5D.as=POA&c%5B0%5D.std=04%2F17%2F2027&p%5B0%5D.t=ADT&p%5B0%5D.c=1&p%5B0%5D.cp=false&cc=PTS&f.dl=3&f.dr=3&emcid=F-mRZNMlrnF&s_kwcid=buscapaga_brv_azf_ppv_conteudo_uf_aon-marca_insti_afiliado_cpc_rspnsv_lp_pontospravoar_responsivo",
-  "codigo": "RT-0172"
- },
- {
-  "id": "https://pontospravoar.com/?p=150298",
-  "titulo": "Transfira pontos Nubank Croma para a Livelo com 10% de bônus",
-  "link": "https://pontospravoar.com/transfira-pontos-nubank-croma-livelo-10-porcento-bonus/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Pensando em transferir seus pontos? O Nubank está oferecendo aos seus clientes Croma a possibilidade de enviar pontos para a Livelo com 10% de bônus. Esta oferta é válida até o dia 18 de novembro e você confere os detalhes a seguir. Promoção Livelo e Nubank Croma Para esta campanha, a bonificação está estruturada da…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Bancos",
-   "Livelo",
-   "Nubank",
-   "Programas de Fidelidade",
-   "livelo",
-   "NUBANK",
-   "Nubank Croma"
-  ],
-  "data": "2026-11-16T20:30:19+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [
-   "Nubank"
-  ],
-  "programas_destino": [
-   "Livelo"
-  ],
-  "bonus": 10,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-11-18",
-  "repostagem": false,
-  "assinatura": "transferencia|Nubank|Livelo|10|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-16T21:19:38.819943+00:00",
-  "link_oficial": "https://www.livelo.com.br",
-  "fora_vitrine": "bônus abaixo do corte do programa"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=582245",
-  "titulo": "Prorrogado! Cadastre-se no Azul Fidelidade e ganhe 5.000 pontos por cada nova conta",
-  "link": "https://passageirodeprimeira.com/prorrogado-cadastre-se-no-azul-fidelidade-e-ganhe-5-000-pontos-por-cada-nova-conta/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "[Oferta] Muito bom! O Azul Fidelidade prorrogou a campanha e agora oferece 5.000 pontos grátis para novos cadastros até o dia 20 de novembro, utilizando o cupom \"AZF5000\". Os pontos serão creditados em até 20 dias, mas lembre-se que têm validade de 6 meses.",
-  "categorias": [
-   "Promoções",
-   "Outros"
-  ],
-  "data": "2026-11-16T20:40:08+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-11-20",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-16T21:19:38.735884+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=528389",
-  "titulo": "Como emitir voos nacionais a partir de 7.500 milhas AAdvantage",
-  "link": "https://passageirodeprimeira.com/como-emitir-voos-nacionais-a-partir-de-7-500-milhas-aadvantage/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "Descubra como conquistar status na oneworld com o AAdvantage mesmo sem voar com frequência. Confira!",
-  "categorias": [
-   "Notícias",
-   "Programas de Fidelidade"
-  ],
-  "data": "2026-11-16T21:00:46+00:00",
-  "nacional": true,
-  "categoria": "passagem",
-  "programas_origem": [],
-  "programas_destino": [
-   "AAdvantage"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "passagem|AAdvantage|7.500",
-  "escopo": "nacional",
-  "tipo": "Passagem com milhas",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-16T21:19:38.734835+00:00",
-  "trechos_total": 0,
-  "resgates": [],
-  "link_oficial": "https://www.aa.com",
-  "codigo": "RT-0170"
  }
 ]
