@@ -1,5 +1,5 @@
 {
- "ultimo": 382,
+ "ultimo": 387,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5740,6 +5740,83 @@
     "categoria": "passagem",
     "programas": [
      "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0383",
+   "enviado_em": "2026-11-30T20:37:17.272084+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Vai acabar! Promoção da TAP tem voos para a Europa a partir de R$ 3.930 em até 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0384",
+   "enviado_em": "2026-11-30T20:37:19.079856+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Termina hoje! Latam Friday tem voos para Argentina, Chile, Colômbia e Peru a partir de R$ 1.368 ida e volta, em 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0385",
+   "enviado_em": "2026-11-30T20:37:20.616065+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Só hoje! Cyber Monday tem passagens aéreas nacionais a partir de R$ 245 ida e volta!",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0386",
+   "enviado_em": "2026-11-30T20:37:22.489472+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Só hoje! Bom demais: voos para Foz do Iguaçu partir de R$ 426 ida e volta saindo de SP e mais cidades",
+   "link": "https://www.melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0387",
+   "enviado_em": "2026-11-30T20:37:24.860480+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "Passagem com milhas",
+    "programas": [
+     "Azul Fidelidade"
     ],
     "trechos": []
    }
