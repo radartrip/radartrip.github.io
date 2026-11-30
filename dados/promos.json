@@ -50,21 +50,6 @@
    "link": "https://www.voeazul.com.br/br/pt/ofertas/esfera"
   },
   {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 22.45,
-   "prazo": "",
-   "visto_em": "2026-11-27",
-   "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 22,45",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
    "assinatura": "compra|||100|",
    "categoria": "compra",
    "origens": [],
@@ -136,8 +121,40 @@
    "milheiro": null,
    "prazo": "2026-11-30",
    "visto_em": "2026-11-30",
-   "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus na transferência de pontos Uau CAIXA",
-   "link": "http://www.voeazul.com.br/br/pt/ofertas/caixa?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
+   "titulo": "Ganhe até 120% de bônus nas transferências de pontos do UAU Caixa para o Azul Fidelidade",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/caixa"
+  },
+  {
+   "assinatura": "clube|Itaú|Azul Fidelidade|65|",
+   "categoria": "clube",
+   "origens": [
+    "Itaú"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 0,
+   "desconto": 65,
+   "milheiro": 10.83,
+   "prazo": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "titulo": "Só hoje! Assine o Clube Azul no plano anual com 65% de desconto – milheiro a partir de R$ 10,83",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/adesao-relampago"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 23.92,
+   "prazo": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "titulo": "Último dia para receber até 392.000 pontos ao assinar o Clube Livelo Premium – Milheiro a partir de R$ 23,92",
+   "link": "https://www.livelo.com.br/clube"
   }
  ],
  "vitrine": {
@@ -360,7 +377,11 @@
   "passagem|Smiles|21": "2026-11-28T20:28:57.932312+00:00",
   "passagem|Smiles|75": "2026-11-28T21:19:00.400312+00:00",
   "passagem|LATAM Pass|14.435": "2026-11-29T20:31:48.156615+00:00",
-  "passagem|LATAM Pass|61": "2026-11-30T11:42:18.037192+00:00"
+  "passagem|LATAM Pass|61": "2026-11-30T11:42:18.037192+00:00",
+  "clube|Itaú|Azul Fidelidade|65|": "2026-11-30T14:02:25.593346+00:00",
+  "passagem|LATAM Pass|10,3.687": "2026-11-30T14:02:27.550939+00:00",
+  "passagem|LATAM Pass|10,2.669": "2026-11-30T14:02:29.372721+00:00",
+  "passagem|LATAM Pass|10,5.904": "2026-11-30T14:02:31.383379+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",

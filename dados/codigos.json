@@ -1,5 +1,5 @@
 {
- "ultimo": 370,
+ "ultimo": 375,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5554,6 +5554,83 @@
     ],
     "trechos": []
    }
+  },
+  {
+   "codigo": "RT-0371",
+   "enviado_em": "2026-11-30T14:02:25.590236+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Oferta relâmpago! Assine o Clube Azul com 65% de desconto + 10% extra com o cartão Azul Itaú",
+   "link": "https://pontospravoar.com/oferta-relampago-assine-clube-azul-65-porcento-desconto-10-porcento-extra-cartao-azul-itau/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "clube",
+    "programas": [
+     "Azul Fidelidade",
+     "Itaú"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0372",
+   "enviado_em": "2026-11-30T14:02:27.547787+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Último dia! Latam Friday tem passagens para a Europa a partir de R$ 3.687 ida e volta, em 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/ultimo-dia-latam-friday-passagens-europa-3687",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0373",
+   "enviado_em": "2026-11-30T14:02:29.369460+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Termina hoje! Latam Friday tem voos para os Estados Unidos a partir de R$ 2.669 ida e volta, em 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-estados-unidos-2669",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0374",
+   "enviado_em": "2026-11-30T14:02:31.379985+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Últimas horas da Latam Friday! Passagens para Nova Zelândia ou Austrália a partir de R$ 5.904 em até 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/ultimo-dia-da-latam-friday-australia-30nov26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0375",
+   "enviado_em": "2026-11-30T14:02:50.979654+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-JPA",
+   "preco": 950,
+   "media": 1526,
+   "ida": "2027-05-04",
+   "volta": "2027-05-12",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20JPA%20on%202027-05-04%20through%202027-05-12"
   }
  ]
 }
