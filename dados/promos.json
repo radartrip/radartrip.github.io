@@ -65,21 +65,6 @@
    "link": "https://www.livelo.com.br/clube"
   },
   {
-   "assinatura": "compra|Esfera||55|",
-   "categoria": "compra",
-   "origens": [
-    "Esfera"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 55,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-11-27",
-   "titulo": "Compre pontos na Blackíssima da Esfera com até 55% de desconto com o cupom do PPV",
-   "link": "https://www.esfera.com.vc/p/compra-de-pontos/e000100033"
-  },
-  {
    "assinatura": "compra|||100|",
    "categoria": "compra",
    "origens": [],
@@ -106,6 +91,36 @@
    "visto_em": "2026-11-29",
    "titulo": "Compre milhas no AAdvantage com até 50% de desconto",
    "link": "https://www.aa.com/aadvantage-program/buy-gift-transfer/en_US/home/buy"
+  },
+  {
+   "assinatura": "transferencia||LATAM Pass|25|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "LATAM Pass"
+   ],
+   "bonus": 25,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "titulo": "Último dia! Transfira pontos do LATAM Pass com desconto e ganhe até 25% de bônus no ALL Accor",
+   "link": "https://shopping.latampass.latam.com/pt_br/accorlivelimitless/transferencia-de-milhas-para-accor/TACCORLIVELIMITLESS001"
+  },
+  {
+   "assinatura": "compra|Esfera||55|",
+   "categoria": "compra",
+   "origens": [
+    "Esfera"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 55,
+   "milheiro": null,
+   "prazo": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
+   "link": "https://www.esfera.com.vc/p/compra-de-pontos/e000100033"
   }
  ],
  "vitrine": {
@@ -327,7 +342,8 @@
   "passagem||3.874": "2026-11-28T17:15:03.440506+00:00",
   "passagem|Smiles|21": "2026-11-28T20:28:57.932312+00:00",
   "passagem|Smiles|75": "2026-11-28T21:19:00.400312+00:00",
-  "passagem|LATAM Pass|14.435": "2026-11-29T20:31:48.156615+00:00"
+  "passagem|LATAM Pass|14.435": "2026-11-29T20:31:48.156615+00:00",
+  "passagem|LATAM Pass|61": "2026-11-30T11:42:18.037192+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
