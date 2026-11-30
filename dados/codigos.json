@@ -1,5 +1,5 @@
 {
- "ultimo": 377,
+ "ultimo": 379,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5660,6 +5660,38 @@
     "categoria": "acumulo",
     "programas": [
      "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0378",
+   "enviado_em": "2026-11-30T16:28:45.705393+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Muito barato: Voe de São Paulo para Punta del Este a partir 13 mil pontos + taxas",
+   "link": "https://passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0379",
+   "enviado_em": "2026-11-30T16:28:47.160377+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Azul oferece passagens nacionais a partir de 3.250 pontos + taxas",
+   "link": "https://passageirodeprimeira.com/azul-oferece-passagens-nacionais-a-partir-de-3-250-pontos-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
     ],
     "trechos": []
    }
