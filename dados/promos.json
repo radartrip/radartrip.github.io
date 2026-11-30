@@ -121,6 +121,23 @@
    "visto_em": "2026-11-30",
    "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
    "link": "https://www.esfera.com.vc/p/compra-de-pontos/e000100033"
+  },
+  {
+   "assinatura": "transferencia|Caixa|Azul Fidelidade|120|",
+   "categoria": "transferencia",
+   "origens": [
+    "Caixa"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 120,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus na transferência de pontos Uau CAIXA",
+   "link": "http://www.voeazul.com.br/br/pt/ofertas/caixa?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
   }
  ],
  "vitrine": {
@@ -129,7 +146,7 @@
   "clube|Livelo|||": "2026-11-27T03:04:42.408697+00:00",
   "transferencia|Livelo|Azul Fidelidade|100|": "2026-11-03T17:09:36.709263+00:00",
   "compra|Livelo||56|": "2026-11-03T19:00:44.072118+00:00",
-  "transferencia|Caixa|Azul Fidelidade|120|": "2026-11-04T14:48:52.060709+00:00",
+  "transferencia|Caixa|Azul Fidelidade|120|": "2026-11-30T12:40:08.165784+00:00",
   "passagem|Smiles|5,54": "2026-11-04T16:04:06.433142+00:00",
   "passagem|LATAM Pass|20": "2026-11-28T18:40:32.764090+00:00",
   "acumulo||Azul Fidelidade|14.0|Magalu": "2026-11-26T19:45:36.888559+00:00",

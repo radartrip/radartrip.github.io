@@ -1,5 +1,5 @@
 {
- "ultimo": 369,
+ "ultimo": 370,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5534,6 +5534,23 @@
     "categoria": "passagem",
     "programas": [
      "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0370",
+   "enviado_em": "2026-11-30T12:40:08.162068+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus na transferência de pontos Uau CAIXA",
+   "link": "https://pontospravoar.com/so-hoje-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencia-pontos-uau-caixa/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "Azul Fidelidade",
+     "Caixa"
     ],
     "trechos": []
    }
