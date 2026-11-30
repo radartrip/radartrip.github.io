@@ -1,5 +1,5 @@
 {
- "ultimo": 381,
+ "ultimo": 382,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5722,6 +5722,22 @@
    "fonte": "Passageiro de Primeira",
    "etiquetas": {
     "categoria": "Passagem com milhas",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0382",
+   "enviado_em": "2026-11-30T19:46:59.207433+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Orange Friday tem voos internacionais a partir de 21.500 milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-ppv-orange-friday-voos-internacionais-21500-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
     "programas": [
      "Smiles"
     ],
