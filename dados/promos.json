@@ -91,6 +91,34 @@
    "visto_em": "2026-12-01",
    "titulo": "Virgin Atlantic oferece até 80% de bônus na compra de pontos",
    "link": ""
+  },
+  {
+   "assinatura": "compra||Smiles|375|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 375,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-01",
+   "titulo": "Prorrogou! Smiles com bônus de até 375% na compra de milhas",
+   "link": "http://www.smiles.com.br/portal/campanhas/comprademilhas-375-20261119"
+  },
+  {
+   "assinatura": "compra|||45|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 45,
+   "milheiro": null,
+   "prazo": "2026-12-21",
+   "visto_em": "2026-12-01",
+   "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
+   "link": ""
   }
  ],
  "vitrine": {
