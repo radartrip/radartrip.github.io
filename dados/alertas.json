@@ -1,5 +1,133 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=587751",
+  "titulo": "Virgin Atlantic oferece até 80% de bônus na compra de pontos",
+  "link": "https://passageirodeprimeira.com/virgin-atlantic-oferece-ate-80-bonus-na-compra-de-pontos/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "O Flying Club, programa de fidelidade da Virgin Atlantic, está oferecendo até 80% de bônus na compra de pontos para você ou para presentear alguém. Para receber o benefício, é necessário comprar a partir de 5.000 pontos. A oferta é válida até o dia 31 de dezembro. Confira!",
+  "categorias": [
+   "Promoções",
+   "Compra de pontos"
+  ],
+  "data": "2026-12-01T19:30:47+00:00",
+  "nacional": false,
+  "categoria": "compra",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 80,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-31",
+  "repostagem": false,
+  "assinatura": "compra|||80|",
+  "tipo": "Clube / compra de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-01T20:49:44.339439+00:00",
+  "link_oficial": "",
+  "fora_vitrine": "compra sem desconto/milheiro forte"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=153078",
+  "titulo": "Alerta PPV! Conheça destinos europeus a partir de 54 mil milhas LATAM Pass",
+  "link": "https://pontospravoar.com/alerta-ppv-conheca-destinos-europeus-54-mil-milhas-latam-pass/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "No alerta de passagens PPV de hoje, nossa equipe selecionou diversas oportunidades de emissões para destinos europeus a partir de 54 mil milhas LATAM Pass + taxas. Seja para explorar cidades históricas, conhecer novas culturas ou realizar aquela tão sonhada viagem ao Velho Continente, confira os trechos e as datas disponíveis e comece a planejar…",
+  "categorias": [
+   "Emissões com Pontos",
+   "LATAM Pass",
+   "Programas de Fidelidade",
+   "Publicidade",
+   "Europa",
+   "PUBLICIDADE",
+   "TRECHOS INTERNACIONAIS"
+  ],
+  "data": "2026-12-01T20:00:23+00:00",
+  "nacional": true,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem|LATAM Pass|54",
+  "escopo": "nacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-01T20:49:44.440921+00:00",
+  "link_oficial": "https://latampass.latam.com",
+  "codigo": "RT-0400"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=587811",
+  "titulo": "Ganhe até 1.000 pontos Esfera com o Google Pay; confira como participar",
+  "link": "https://passageirodeprimeira.com/ganhe-ate-1-000-pontos-esfera-google-pay-confira-como-participar/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Sabia que você pode ganhar pontos Esfera ao utilizar o Google Pay? O programa está com uma oferta ativa na qual você pode receber até 1.000 pontos ao cadastrar um cartão Santander Elite, Unique ou Unlimited ou vincular à sua conta Santander a Carteira do Google. A campanha é válida até 30 de dezembro de 2026. Saiba mais sobre as maneiras de acumular!",
+  "categorias": [
+   "Promoções",
+   "Outros"
+  ],
+  "data": "2026-12-01T20:30:00+00:00",
+  "pontos_por_real": 0,
+  "parceiro": "",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [
+   "Esfera",
+   "Santander"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-30",
+  "repostagem": false,
+  "assinatura": "acumulo|Esfera,Santander||0|",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-01T20:49:44.338709+00:00",
+  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=153119",
+  "titulo": "LATAM Pass e Hilton Honors retomam parceria para transferência de pontos e milhas",
+  "link": "https://pontospravoar.com/latam-pass-e-hilton-honors-retomam-parceria-para-transferencia-de-pontos-e-milhas/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "A Hilton e a LATAM estão retomando uma parceria que já existiu entre seus programas de fidelidade: a possibilidade de transferir pontos Hilton Honors para o LATAM Pass, encerrada em 2021, volta a estar disponível, permitindo que pontos acumulados em hospedagens sejam convertidos em milhas aéreas. A partir de 2027, os participantes também poderão transferir…",
+  "categorias": [
+   "Hilton Honors",
+   "LATAM Pass",
+   "Programas de Fidelidade",
+   "programas de fidelidade"
+  ],
+  "data": "2026-12-01T20:30:09+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-01T20:49:44.438937+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
   "id": "https://pontospravoar.com/?p=153031",
   "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus – milheiro a partir de R$ 13,27",
   "link": "https://pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos/",
@@ -12999,143 +13127,5 @@
   "trechos_total": 0,
   "resgates": [],
   "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=582828",
-  "titulo": "GOL e Alaska Airlines firmam acordo e ampliam conexões entre Brasil e Estados Unidos",
-  "link": "https://passageirodeprimeira.com/gol-e-alaska-airlines-firmam-acordo-e-ampliam-conexoes-entre-brasil-e-estados-unidos/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A GOL e a Alaska Airlines anunciaram um acordo interline que facilita a compra de passagens combinadas entre as duas companhias, permitindo conexões para 16 destinos nos Estados Unidos e na América Latina. Os passageiros poderão despachar a bagagem até o destino final e, futuramente, acumular milhas no programa Smiles. A parceria inclui também a venda de voos da GOL nos canais da Alaska Airlines.",
-  "categorias": [
-   "Notícias",
-   "Companhias Aéreas"
-  ],
-  "data": "2026-11-18T16:59:26+00:00",
-  "pontos_por_real": 0,
-  "parceiro": "",
-  "acumulo_forte_texto": false,
-  "nacional": false,
-  "categoria": "acumulo",
-  "programas_origem": [],
-  "programas_destino": [
-   "Smiles"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "acumulo||Smiles|0|",
-  "tipo": "Acúmulo de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-18T17:14:38.861288+00:00",
-  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=583001",
-  "titulo": "Trecho de Belo Horizonte para Maceió a partir de 16 mil pontos Azul ou R$ 205 + taxas",
-  "link": "https://passageirodeprimeira.com/trecho-belo-horizonte-para-maceio-a-partir-16-mil-pontos-azul-ou-205-taxas/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "Encontramos disponibilidade de voos entre Belo Horizonte (CNF) e Maceió (MCZ) a partir de 16.150 pontos Azul Fidelidade + taxas por trecho com a Azul. Caso você não tenha pontos para realizar a emissão, é possível transferir pontos Livelo para o programa de fidelidade com até 120% de bônus e emitir o trecho a partir de R$ 205,26 + taxas usando a ferramenta pontos + dinheiro. Confira!",
-  "categorias": [
-   "Promoções",
-   "Passagens Aéreas"
-  ],
-  "data": "2026-11-18T15:30:49+00:00",
-  "nacional": true,
-  "categoria": "passagem",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 120,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "passagem|Azul Fidelidade|16,205",
-  "escopo": "nacional",
-  "tipo": "Passagem com milhas",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-18T16:08:19.700579+00:00",
-  "trechos_total": 1,
-  "resgates": [],
-  "link_oficial": "https://www.voeazul.com.br",
-  "codigo": "RT-0199"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=582512",
-  "titulo": "Compre com suas marcas favoritas e acumule pontos na Blackíssima",
-  "link": "https://passageirodeprimeira.com/compre-marcas-favoritas-acumule-pontos-blackissima/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A Blackssíma da Esfera segue movimentando o Santander Shopping com campanhas em parceria com diversos varejistas do Brasil. Dessa forma, os clientes encontram produtos em diferentes categorias e acumulam pontos ao comprar com as marcas presentes no aplicativo, sendo elas: Magazine Luiza, Ponto Frio, Polishop, Extra, Fast Shop, Electrolux, Tramontina, e muitas outras. Por isso, continue lendo essa ",
-  "categorias": [
-   "Promoções",
-   "Publicidade"
-  ],
-  "data": "2026-11-18T16:00:17+00:00",
-  "pontos_por_real": 0,
-  "parceiro": "Magalu",
-  "acumulo_forte_texto": false,
-  "nacional": false,
-  "categoria": "acumulo",
-  "programas_origem": [
-   "Esfera",
-   "Santander"
-  ],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "acumulo|Esfera,Santander||0|Magalu",
-  "tipo": "Acúmulo de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-18T16:08:19.698707+00:00",
-  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
- },
- {
-  "id": "https://pontospravoar.com/?p=150610",
-  "titulo": "Alerta PPV! Passagens para o Uruguai a partir de 13 mil pontos Azul Fidelidade",
-  "link": "https://pontospravoar.com/alerta-ppv-passagens-uruguai-13-mil-pontos-azul-fidelidade/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Que tal conhecer o Uruguai na sua próxima viagem utilizando pontos? No Alerta de Passagens PPV de hoje, nossa equipe selecionou oportunidades para viajar a Montevidéu e Punta del Este com pontos Azul Fidelidade, com emissões a partir de 13 mil pontos + taxas. Seja para explorar os atrativos da capital uruguaia ou aproveitar as…",
-  "categorias": [
-   "Azul Fidelidade",
-   "Emissões com Pontos",
-   "Programas de Fidelidade",
-   "Promoções",
-   "azul fidelidade",
-   "PUBLICIDADE",
-   "uruguai"
-  ],
-  "data": "2026-11-18T16:00:41+00:00",
-  "nacional": false,
-  "categoria": "passagem",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "passagem|Azul Fidelidade|13",
-  "escopo": "internacional",
-  "tipo": "Passagem com milhas",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-18T16:08:19.761275+00:00",
-  "trechos_total": 10,
-  "resgates": [],
-  "link_oficial": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c%5B0%5D.ds=POA&c%5B0%5D.as=PDP&c%5B0%5D.std=02%2F03%2F2027&p%5B0%5D.t=ADT&p%5B0%5D.c=1&p%5B0%5D.cp=false&cc=PTS&f.dl=3&f.dr=3&c%5B1%5D.ds=PDP&c%5B1%5D.as=POA&c%5B1%5D.std=02%2F03%2F2027&s_kwcid=buscapaga_brv_azf_ppv_conteudo_uf_aon-marca_insti_afiliado_cpc_rspnsv_lp_pontospravoar_responsivo",
-  "codigo": "RT-0200"
  }
 ]

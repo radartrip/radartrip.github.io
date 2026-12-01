@@ -1,5 +1,5 @@
 {
- "ultimo": 399,
+ "ultimo": 401,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6009,6 +6009,34 @@
     ],
     "trechos": []
    }
+  },
+  {
+   "codigo": "RT-0400",
+   "enviado_em": "2026-12-01T20:50:16.235784+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Conheça destinos europeus a partir de 54 mil milhas LATAM Pass",
+   "link": "https://pontospravoar.com/alerta-ppv-conheca-destinos-europeus-54-mil-milhas-latam-pass/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0401",
+   "enviado_em": "2026-12-01T20:50:45.510334+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-SCL",
+   "preco": 1795,
+   "media": 2244,
+   "ida": "2027-03-12",
+   "volta": "2027-03-18",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20SCL%20on%202027-03-12%20through%202027-03-18"
   }
  ]
 }

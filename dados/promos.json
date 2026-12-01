@@ -78,6 +78,19 @@
    "visto_em": "2026-12-01",
    "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus – milheiro a partir de R$ 13,27",
    "link": "https://www.voeazul.com.br/br/pt/ofertas/adesao-clube"
+  },
+  {
+   "assinatura": "compra|||80|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 80,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-31",
+   "visto_em": "2026-12-01",
+   "titulo": "Virgin Atlantic oferece até 80% de bônus na compra de pontos",
+   "link": ""
   }
  ],
  "vitrine": {
@@ -322,7 +335,8 @@
   "acumulo||Azul Fidelidade|10.0|Renner": "2026-12-01T16:44:23.007648+00:00",
   "transferencia|Itaú|Azul Fidelidade|100|": "2026-12-01T18:40:30.161374+00:00",
   "passagem|Smiles|55": "2026-12-01T18:40:30.852926+00:00",
-  "passagem|Smiles|5,70": "2026-12-01T18:40:31.986462+00:00"
+  "passagem|Smiles|5,70": "2026-12-01T18:40:31.986462+00:00",
+  "passagem|LATAM Pass|54": "2026-12-01T20:50:16.245896+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
