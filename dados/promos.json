@@ -61,6 +61,23 @@
    "visto_em": "2026-12-01",
    "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
    "link": "https://latampass.latam.com/br/pt/promocoes/sicredi-milhas-extras"
+  },
+  {
+   "assinatura": "transferencia|Itaú|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "Itaú"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 50,
+   "milheiro": 13.27,
+   "prazo": "",
+   "visto_em": "2026-12-01",
+   "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus – milheiro a partir de R$ 13,27",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/adesao-clube"
   }
  ],
  "vitrine": {
@@ -89,7 +106,7 @@
   "passagem|LATAM Pass|63": "2026-11-05T14:08:49.989641+00:00",
   "passagem|Smiles|6": "2026-11-25T20:03:40.330271+00:00",
   "passagem|Azul Fidelidade|1.043,87": "2026-11-05T18:05:42.552026+00:00",
-  "passagem|Azul Fidelidade|4.200": "2026-11-05T18:05:43.260536+00:00",
+  "passagem|Azul Fidelidade|4.200": "2026-12-01T18:40:32.818750+00:00",
   "passagem|Azul Fidelidade|15,189": "2026-11-05T19:50:26.755850+00:00",
   "passagem|Smiles|29.500": "2026-11-05T20:37:23.515167+00:00",
   "transferencia||Azul Fidelidade|120|": "2026-11-23T19:54:11.684194+00:00",
@@ -302,7 +319,10 @@
   "passagem||1,10,2,4.035": "2026-12-01T07:52:02.305536+00:00",
   "transferencia|Sicredi|LATAM Pass|25|": "2026-12-01T14:50:22.738054+00:00",
   "transferencia|Bradesco|Livelo|300|": "2026-12-01T14:50:24.641011+00:00",
-  "acumulo||Azul Fidelidade|10.0|Renner": "2026-12-01T16:44:23.007648+00:00"
+  "acumulo||Azul Fidelidade|10.0|Renner": "2026-12-01T16:44:23.007648+00:00",
+  "transferencia|Itaú|Azul Fidelidade|100|": "2026-12-01T18:40:30.161374+00:00",
+  "passagem|Smiles|55": "2026-12-01T18:40:30.852926+00:00",
+  "passagem|Smiles|5,70": "2026-12-01T18:40:31.986462+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
