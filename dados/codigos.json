@@ -1,5 +1,5 @@
 {
- "ultimo": 394,
+ "ultimo": 395,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5923,6 +5923,22 @@
    "fonte": "Pontos pra Voar",
    "etiquetas": {
     "categoria": "Passagem com milhas",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0395",
+   "enviado_em": "2026-12-01T16:44:23.003726+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Azul Fidelidade oferece até 10 pontos por real gasto na Renner",
+   "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-10-pontos-real-gasto-renner/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "acumulo",
     "programas": [
      "Azul Fidelidade"
     ],

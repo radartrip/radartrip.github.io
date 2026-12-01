@@ -29,23 +29,6 @@
    "link": "https://www.aa.com/aadvantage-program/buy-gift-transfer/en_US/home/buy"
   },
   {
-   "assinatura": "transferencia|Sicredi|LATAM Pass|25|",
-   "categoria": "transferencia",
-   "origens": [
-    "Sicredi"
-   ],
-   "destinos": [
-    "LATAM Pass"
-   ],
-   "bonus": 25,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-03",
-   "visto_em": "2026-12-01",
-   "titulo": "LATAM Pass e Sicredi oferecem 25% de bônus na transferência de pontos",
-   "link": "http://latampass.latam.com/br/pt/promocoes/sicredi-milhas-extras"
-  },
-  {
    "assinatura": "transferencia|Bradesco|Livelo|300|",
    "categoria": "transferencia",
    "origens": [
@@ -61,6 +44,23 @@
    "visto_em": "2026-12-01",
    "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
    "link": "https://www.livelo.com.br/espaco-the-platinum-card"
+  },
+  {
+   "assinatura": "transferencia|Sicredi|LATAM Pass|25|",
+   "categoria": "transferencia",
+   "origens": [
+    "Sicredi"
+   ],
+   "destinos": [
+    "LATAM Pass"
+   ],
+   "bonus": 25,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-01",
+   "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
+   "link": "https://latampass.latam.com/br/pt/promocoes/sicredi-milhas-extras"
   }
  ],
  "vitrine": {
@@ -301,7 +301,8 @@
   "passagem|LATAM Pass|96": "2026-11-30T21:36:14.104209+00:00",
   "passagem||1,10,2,4.035": "2026-12-01T07:52:02.305536+00:00",
   "transferencia|Sicredi|LATAM Pass|25|": "2026-12-01T14:50:22.738054+00:00",
-  "transferencia|Bradesco|Livelo|300|": "2026-12-01T14:50:24.641011+00:00"
+  "transferencia|Bradesco|Livelo|300|": "2026-12-01T14:50:24.641011+00:00",
+  "acumulo||Azul Fidelidade|10.0|Renner": "2026-12-01T16:44:23.007648+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -361,7 +362,8 @@
    24.0,
    12.0,
    14.0,
-   14.0
+   14.0,
+   10.0
   ],
   "C&A>Livelo": [
    15.0
