@@ -1,5 +1,5 @@
 {
- "ultimo": 389,
+ "ultimo": 390,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -5850,6 +5850,20 @@
     "programas": [
      "LATAM Pass"
     ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0390",
+   "enviado_em": "2026-12-01T07:52:02.301457+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "2×1 da TAP! Voos para a Europa com parada grátis em Portugal a partir de R$ 4.035 em até 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
     "trechos": []
    }
   }
