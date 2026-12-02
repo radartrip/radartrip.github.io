@@ -1,5 +1,33 @@
 [
  {
+  "id": "https://pontospravoar.com/?p=153183",
+  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 1º de dezembro de 2026",
+  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-primeiro-dezembro-2026/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Bem-vindo à primeira edição do Radar PPV do mês de dezembro. A seguir, veja todas as ofertas disponíveis no mundo dos pontos e milhas de hoje. Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Compra de pontos com desconto Compra de pontos com bônus Promoções de adesão de clubes…",
+  "categorias": [
+   "Radar PPV",
+   "RADAR PPV"
+  ],
+  "data": "2026-12-01T23:03:59+00:00",
+  "nacional": false,
+  "categoria": "compra",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "compra||||",
+  "tipo": "Clube / compra de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-02T00:16:22.768892+00:00",
+  "link_oficial": "https://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB",
+  "fora_vitrine": "compra sem desconto/milheiro forte"
+ },
+ {
   "id": "https://pontospravoar.com/?p=153006",
   "titulo": "Prorrogou! Smiles com bônus de até 375% na compra de milhas",
   "link": "https://pontospravoar.com/prorrogou-smiles-bonus-ate-375-porcento-compra-milhas/",
@@ -13071,36 +13099,5 @@
   "visto_em": "2026-11-18T21:51:08.598588+00:00",
   "link_oficial": "https://www.smiles.com.br/portal/campanhas/orangefriday-bancos-17-11-2026",
   "fora_vitrine": "repetição de promoção já enviada"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=582945",
-  "titulo": "Black Friday! Ganhe até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
-  "link": "https://passageirodeprimeira.com/black-friday-ganhe-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "Começou a Black Friday do cartão Azul Itaú! Ao solicitar um dos cartões, você pode ganhar até 80.000 pontos bônus ao cumprir as metas de gastos até 29 de novembro. A promoção é válida para os cartões Azul Itaú Visa Infinite, Mastercard Skyline e Platinum, com bônus adicionais ao assinar o Clube Azul.",
-  "categorias": [
-   "Promoções",
-   "Bancos e Cartões"
-  ],
-  "data": "2026-11-18T21:20:45+00:00",
-  "nacional": false,
-  "categoria": "clube",
-  "programas_origem": [
-   "Itaú"
-  ],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-11-29",
-  "repostagem": false,
-  "assinatura": "clube|Itaú|Azul Fidelidade||",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-18T21:51:08.498233+00:00",
-  "fora_vitrine": "clube sem milheiro informado"
  }
 ]
