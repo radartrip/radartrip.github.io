@@ -1,5 +1,5 @@
 {
- "ultimo": 416,
+ "ultimo": 417,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6235,6 +6235,22 @@
     "categoria": "passagem",
     "programas": [
      "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0417",
+   "enviado_em": "2026-12-02T19:52:48.802118+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Confira oportunidades de emissões nacionais a partir de 6.200 milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-nacionais-a-partir-de-6-200-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
     ],
     "trechos": []
    }
