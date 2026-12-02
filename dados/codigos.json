@@ -1,5 +1,5 @@
 {
- "ultimo": 415,
+ "ultimo": 416,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6222,6 +6222,22 @@
    "ida": "2027-05-05",
    "volta": "2027-05-12",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20JPA%20on%202027-05-05%20through%202027-05-12"
+  },
+  {
+   "codigo": "RT-0416",
+   "enviado_em": "2026-12-02T17:59:37.647353+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Alerta PPV! Passagens pelo Brasil na LATAM a partir de R$ 160",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
   }
  ]
 }

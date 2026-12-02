@@ -1,5 +1,227 @@
 [
  {
+  "id": "https://pontospravoar.com/?p=153236",
+  "titulo": "Alerta PPV! Passagens pelo Brasil na LATAM a partir de R$ 160",
+  "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Quer viajar pelo Brasil, mas não está podendo desembolsar muito dinheiro? Aproveite a edição do alerta de passagens PPV desta quarta-feira, em que nossa equipe encontrou passagens nacionais na LATAM a partir de R$ 160, com opções para diferentes destinos. Veja os detalhes a seguir e prepare suas malas. Como emitir passagens nacionais na LATAM?…",
+  "categorias": [
+   "Empresas Aéreas",
+   "LATAM",
+   "Passagens Promocionais",
+   "Publicidade",
+   "PASSAGENS COM DESCONTO",
+   "PUBLICIDADE"
+  ],
+  "data": "2026-12-02T16:00:09+00:00",
+  "nacional": true,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem|LATAM Pass|160",
+  "escopo": "nacional",
+  "tipo": "Passagem em dinheiro",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-02T17:59:36.688293+00:00",
+  "link_oficial": "https://www.latamairlines.com/br/pt/ofertas/promocoes-latam?origin=all&city=all",
+  "codigo": "RT-0416"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=588132",
+  "titulo": "São Paulo para Roma na Classe Executiva a partir de 198 mil milhas LATAM Pass + taxas",
+  "link": "https://passageirodeprimeira.com/oma-na-classe-executiva-a-partir-de-198-mil-milhas-latam-pass-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Roma (FCO) em Classe Executiva. Os voos são operados pela LATAM e a emissão pode ser feita a partir de 198.188 milhas LATAM Pass + taxas. Confira!",
+  "categorias": [
+   "Promoções",
+   "Passagens Aéreas"
+  ],
+  "data": "2026-12-02T16:30:01+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-02T17:59:36.626536+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=153017",
+  "titulo": "Azul bate recorde de passageiros transportados em outubro",
+  "link": "https://pontospravoar.com/azul-bate-recorde-de-passageiros-transportados-em-outubro/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "A Azul transportou 2,71 milhões de passageiros em outubro de 2026, alcançando o maior volume já registrado pela companhia em um mês de outubro. O resultado considera voos domésticos e internacionais e supera a marca anterior, registrada em outubro de 2024, quando pouco mais de 2,703 milhões de passageiros viajaram pela empresa. O desempenho foi…",
+  "categorias": [
+   "Azul",
+   "Empresas Aéreas",
+   "Notícias",
+   "azul",
+   "AZUL LINHAS AEREAS",
+   "empresas aéreas",
+   "notícias"
+  ],
+  "data": "2026-12-02T16:30:08+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [],
+  "programas_destino": [
+   "Azul Fidelidade"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Passagem em dinheiro",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-02T17:59:36.686686+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=588158",
+  "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes",
+  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Oportunidade para quem está pensando em realizar compras 🛍️ O Azul Fidelidade está oferecendo até 16 pontos por real gasto na Camicado e Netshoes. As ofertas contam com validades diferentes. Confira!",
+  "categorias": [
+   "Promoções",
+   "Compre e pontue"
+  ],
+  "data": "2026-12-02T17:00:28+00:00",
+  "pontos_por_real": 16.0,
+  "parceiro": "Netshoes",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [],
+  "programas_destino": [
+   "Azul Fidelidade"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo||Azul Fidelidade|16.0|Netshoes",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-02T17:59:36.625977+00:00",
+  "fora_vitrine": "repetição de promoção já enviada"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=153207",
+  "titulo": "Realize o upgrade para o Clube Livelo Especial e acumule até 104 mil pontos",
+  "link": "https://pontospravoar.com/realize-upgrade-clube-livelo-especial-acumule-ate-104-mil-pontos/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "A Livelo está com uma promoção de upgrade para o Clube Especial, permitindo que os assinantes acumulem 104 mil pontos na modalidade anual ou 100 mil pontos na modalidade mensal. Confira os valores, as condições da campanha e veja se vale a pena aproveitar a oferta! Promoção de upgrade para o Clube Especial Esta promoção…",
+  "categorias": [
+   "Acumulando Milhas",
+   "Livelo",
+   "Programas de Fidelidade",
+   "Promoções",
+   "CLUBE LIVELO",
+   "Clube Livelo Especial",
+   "livelo",
+   "Upgrade Clube Livelo"
+  ],
+  "data": "2026-12-02T17:00:38+00:00",
+  "nacional": false,
+  "categoria": "clube",
+  "programas_origem": [
+   "Livelo"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "clube|Livelo|||",
+  "tipo": "Clube / compra de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-02T17:59:36.685972+00:00",
+  "fora_vitrine": "clube sem milheiro informado"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=153316",
+  "titulo": "Oferta Revolut: ganhe 3.000 RevPoints ao fazer R$ 150 em compras",
+  "link": "https://pontospravoar.com/oferta-revolut-ganhe-3-000-revpoints-ao-fazer-r-150-em-compras/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Uma compra de apenas R$ 150 pode render 3.000 RevPoints para quem ainda não tem conta na Revolut. Em parceria com o Pontos pra Voar, a fintech mantém uma campanha que recompensa novos clientes que abrirem uma conta pelo link exclusivo da promoção e atingirem o valor mínimo de gastos com o cartão. A oferta…",
+  "categorias": [
+   "Acumulando Milhas",
+   "Programas de Fidelidade",
+   "Publicidade"
+  ],
+  "data": "2026-12-02T17:30:00+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-02T17:59:36.685415+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=588240",
+  "titulo": "Multiplique seus pontos em até 15x com o Turbo Livelo – milheiro a partir de R$ 29,88",
+  "link": "https://passageirodeprimeira.com/multiplique-pontos-ate-15x-turbo-livelo-milheiro-a-partir-r-2988/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Na campanha do Turbo Livelo, aproveite para turbinar em até 15 vezes os pontos adquiridos nos últimos 12 meses e o CPM [Custo para cada mil pontos] pode ser obtido a partir de R$ 29,88 para pagamento no Pix ou R$ 30,49 para pagamento no cartão de crédito, com parcelamento em até 12x sem juros. A campanha é válida até amanhã (3).",
+  "categorias": [
+   "Promoções",
+   "Compra de pontos"
+  ],
+  "data": "2026-12-02T17:30:17+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [
+   "Livelo"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": 29.88,
+  "prazo": "2026-12-03",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-02T17:59:36.623759+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
   "id": "https://pontospravoar.com/?p=153188",
   "titulo": "Ganhe até 16 pontos Azul Fidelidade por real gasto na Netshoes",
   "link": "https://pontospravoar.com/ganhe-ate-16-pontos-azul-fidelidade-real-gasto-netshoes/",
@@ -12885,246 +13107,5 @@
   "motivos": [],
   "visto_em": "2026-11-19T15:11:09.141221+00:00",
   "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=583402",
-  "titulo": "Outra chance! Smiles oferece até 80% de bônus nas transferências de pontos dos bancos",
-  "link": "https://passageirodeprimeira.com/outra-chance-smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A Smiles está dando mais uma chance para quem deseja receber até 80% de bônus nas transferências de pontos de todos os bancos parceiros, exceto Esfera. A promoção agora é válida até 23h59 de hoje (19). O maior bônus é para assinantes do Clube Smiles, aproveite a oferta de até 13 mil milhas bônus na hora utilizando o cupom \"VEMPROCLUBE\" [sem aspas].",
-  "categorias": [
-   "Promoções",
-   "Transferência de pontos"
-  ],
-  "data": "2026-11-19T13:00:59+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [
-   "Esfera"
-  ],
-  "programas_destino": [
-   "Smiles"
-  ],
-  "bonus": 80,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "transferencia|Esfera|Smiles|80|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "alta",
-  "motivos": [
-   "bônus de 80%"
-  ],
-  "visto_em": "2026-11-19T14:13:19.904412+00:00",
-  "link_oficial": "https://www.smiles.com.br/portal/campanhas/orangefriday-bancos-17-11-2026",
-  "fora_vitrine": "repetição de promoção já enviada"
- },
- {
-  "id": "https://pontospravoar.com/?p=150815",
-  "titulo": "Smiles prorroga oferta de até 80% de bônus na transferência de pontos",
-  "link": "https://pontospravoar.com/smiles-prorroga-oferta-ate-80-porcento-bonus-transferencia-pontos/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Segue valendo! A Smiles prorrogou sua promoção de transferência bonificada como parte das ofertas da Orange Friday! Com a campanha, os clientes podem receber até 80% de bônus na transferência de pontos de todos os parceiros, exceto Esfera. A oferta termina até o final do dia de hoje (19) e você confere todas as condições…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Programas de Fidelidade",
-   "Promoções",
-   "Smiles",
-   "bancos parceiros",
-   "TRANSFERÊNCIA DE PONTOS"
-  ],
-  "data": "2026-11-19T14:00:49+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [
-   "Esfera"
-  ],
-  "programas_destino": [
-   "Smiles"
-  ],
-  "bonus": 80,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": true,
-  "assinatura": "transferencia|Esfera|Smiles|80|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "alta",
-  "motivos": [
-   "bônus de 80%"
-  ],
-  "visto_em": "2026-11-19T14:13:19.945440+00:00",
-  "link_oficial": "https://www.esfera.com.vc",
-  "fora_vitrine": "repetição de promoção já enviada"
- },
- {
-  "id": "https://pontospravoar.com/?p=150635",
-  "titulo": "Segue valendo! Compre milhas LATAM Pass com até 66% de desconto",
-  "link": "https://pontospravoar.com/segue-valendo-compre-milhas-latam-pass-ate-66-porcento-desconto/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Não perca o prazo! Como parte das ofertas do Esquenta LATAM Friday, o LATAM Pass está oferecendo até 66% de desconto na compra de milhas, com possibilidade de parcelamento em até 10 vezes sem juros. A promoção é válida até amanhã, 20 de novembro de 2026 e pode ser uma oportunidade para aumentar seu saldo…",
-  "categorias": [
-   "Acumulando Milhas",
-   "LATAM Pass",
-   "Programas de Fidelidade",
-   "Promoções",
-   "Publicidade",
-   "COMPRA DE MILHAS",
-   "PUBLICIDADE"
-  ],
-  "data": "2026-11-19T13:00:53+00:00",
-  "nacional": false,
-  "categoria": "compra",
-  "programas_origem": [],
-  "programas_destino": [
-   "LATAM Pass"
-  ],
-  "bonus": 0,
-  "desconto": 66,
-  "milheiro_citado": null,
-  "prazo": "2026-11-20",
-  "repostagem": true,
-  "assinatura": "compra||LATAM Pass|66|",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-19T14:13:19.945926+00:00",
-  "link_oficial": "https://latampass.latam.com",
-  "fora_vitrine": "compra sem desconto/milheiro forte"
- },
- {
-  "id": "https://pontospravoar.com/?p=150604",
-  "titulo": "Smiles oferece até 130% de bônus na troca de pontos do Premmia",
-  "link": "https://pontospravoar.com/smiles-oferece-ate-130-porcento-bonus-troca-pontos-premmia/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "A Smiles, em parceria com o Premmia, está com uma nova campanha de transferência bonificada! Desta vez, os clientes que transferirem seus pontos para o programa da companhia aérea poderão receber 130% de bônus para assinantes do Clube Smiles ou 120% de bônus para os demais clientes. Confira a seguir os percentuais oferecidos, as condições…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Premmia",
-   "Programas de Fidelidade",
-   "Promoções",
-   "Smiles",
-   "GOL SMILES"
-  ],
-  "data": "2026-11-19T12:00:11+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [],
-  "programas_destino": [
-   "Smiles"
-  ],
-  "bonus": 130,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "transferencia||Smiles|130|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "alta",
-  "motivos": [
-   "bônus de 130%"
-  ],
-  "visto_em": "2026-11-19T12:55:33.936594+00:00",
-  "link_oficial": "https://www.smiles.com.br/portal/campanha/orangefriday-premmia-18112026",
-  "codigo": "RT-0211"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=582648",
-  "titulo": "Último dia! Azul Fidelidade oferece até 120% de bônus nas transferências de pontos dos cartões de crédito, inclusive Livelo",
-  "link": "https://passageirodeprimeira.com/ultimo-dia-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-dos-cartoes-de-credito-inclusive-livelo/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "[Oferta] Último dia! O Azul Fidelidade está oferecendo até 90% de bônus nas transferências de pontos dos cartões de crédito, mais 30% de bônus extra para assinantes do Clube Azul. A promoção é válida até hoje (19) e garante ainda 1.000 pontos bônus na primeira transferência.",
-  "categorias": [
-   "Promoções",
-   "Transferência de pontos"
-  ],
-  "data": "2026-11-19T12:00:33+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 120,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-11-19",
-  "repostagem": true,
-  "assinatura": "transferencia|Livelo|Azul Fidelidade|120|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "alta",
-  "motivos": [
-   "bônus de 120%"
-  ],
-  "visto_em": "2026-11-19T12:55:33.840713+00:00",
-  "link_oficial": "https://www.voeazul.com.br/br/pt/ofertas/bancos",
-  "fora_vitrine": "repetição de promoção já enviada"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=583344",
-  "titulo": "Só hoje! Gere o euro a partir de R$ 3,56 ao transferir pontos Azul para o ALL Accor",
-  "link": "https://passageirodeprimeira.com/so-hoje-gere-o-euro-a-partir-de-r-356-ao-transferir-pontos-azul-para-o-all-accor/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "Apenas hoje (19), o ALL Accor está oferecendo até 30% de pontos Reward bônus nas transferências de pontos Azul, com a maior bonificação para assinantes do ALL Signature. Essa é uma oportunidade imperdível para gerar vouchers de hospedagens com euro a partir de R$ 3,56. Não é necessário reservar hotéis para garantir o bônus!",
-  "categorias": [
-   "Promoções",
-   "Transferência de pontos"
-  ],
-  "data": "2026-11-19T12:30:25+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-11-19",
-  "repostagem": true,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-19T12:55:33.840309+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=150748",
-  "titulo": "SOMENTE HOJE! Transfira pontos do Azul Fidelidade com desconto e até 30% de bônus para o ALL Accor",
-  "link": "https://pontospravoar.com/so-hoje-transfira-pontos-azul-fidelidade-desconto-ate-30-porcento-bonus-all-accor/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Perdeu o prazo da última oferta? Aproveite, pois o ALL Accor trouxe de volta sua promoção de Black Friday em parceria com o Azul Fidelidade, em que oferece aos associados até 30% de bônus na transferência de pontos. Além disso, clientes elegíveis do programa da companhia aérea contam com paridade especial durante o período promocional.…",
-  "categorias": [
-   "Acumulando Milhas",
-   "ALL Accor",
-   "Azul Fidelidade",
-   "Programas de Fidelidade",
-   "Promoções",
-   "All Accor",
-   "azul fidelidade"
-  ],
-  "data": "2026-11-19T11:00:29+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 30,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "transferencia||Azul Fidelidade|30|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-19T11:48:27.797203+00:00",
-  "link_oficial": "https://shopping.azulfidelidade.com.br/categoria/23077/all-accor?sta_nav=hm-parceiro-all-accor-1",
-  "fora_vitrine": "bônus abaixo do corte do programa"
  }
 ]

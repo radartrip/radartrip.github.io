@@ -442,7 +442,8 @@
   "passagem|Smiles|55": "2026-12-01T18:40:30.852926+00:00",
   "passagem|Smiles|5,70": "2026-12-01T18:40:31.986462+00:00",
   "passagem|LATAM Pass|54": "2026-12-01T20:50:16.245896+00:00",
-  "acumulo|Livelo||300|Renner": "2026-12-02T11:56:04.095803+00:00"
+  "acumulo|Livelo||300|Renner": "2026-12-02T11:56:04.095803+00:00",
+  "passagem|LATAM Pass|160": "2026-12-02T17:59:37.651415+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -476,6 +477,7 @@
    16.0,
    25.0,
    18.0,
+   16.0,
    16.0
   ],
   "Magalu>Azul Fidelidade,Itaú": [
