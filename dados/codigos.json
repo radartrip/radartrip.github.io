@@ -1,5 +1,5 @@
 {
- "ultimo": 409,
+ "ultimo": 411,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6133,6 +6133,34 @@
    "ida": "2027-04-15",
    "volta": "2027-04-22",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20MCZ%20on%202027-04-15%20through%202027-04-22"
+  },
+  {
+   "codigo": "RT-0410",
+   "enviado_em": "2026-12-02T11:56:04.092354+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
+   "link": "https://passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0411",
+   "enviado_em": "2026-12-02T11:56:14.047913+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
   }
  ]
 }

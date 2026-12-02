@@ -1,5 +1,38 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=588060",
+  "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
+  "link": "https://passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "A Livelo está com uma promoção imperdível, oferecendo até 10 pontos por real gasto em parceiros como L’Occitane e Renner. As ofertas são válidas até dezembro de 2026, e você ainda pode ganhar até 300% de bônus ao assinar o Clube Livelo com o cupom 'PPCLUBE'. Não perca a chance de acumular muitos pontos!",
+  "categorias": [
+   "Promoções",
+   "Compre e pontue"
+  ],
+  "data": "2026-12-02T11:00:03+00:00",
+  "pontos_por_real": 10.0,
+  "parceiro": "Renner",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [
+   "Livelo"
+  ],
+  "programas_destino": [],
+  "bonus": 300,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo|Livelo||300|Renner",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-02T11:56:02.831562+00:00",
+  "link_oficial": "https://www.livelo.com.br/ofertas-clube",
+  "codigo": "RT-0410"
+ },
+ {
   "id": "https://pontospravoar.com/?p=153183",
   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 1º de dezembro de 2026",
   "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-primeiro-dezembro-2026/",
@@ -13061,43 +13094,5 @@
   "resgates": [],
   "link_oficial": "https://www.voeazul.com.br",
   "codigo": "RT-0206"
- },
- {
-  "id": "https://pontospravoar.com/?p=150620",
-  "titulo": "Últimas horas! Smiles oferece até 80% de bônus na transferência de pontos com parceiros",
-  "link": "https://pontospravoar.com/ultimas-horas-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Último dia para aproveitar! Como parte das ofertas da Orange Friday, a Smiles está oferecendo até 80% de bônus na transferência de pontos de todos os parceiros, exceto Esfera. A promoção termina hoje, 18 de novembro, e pode ser uma oportunidade para aumentar seu saldo de milhas. Confira os percentuais oferecidos, as condições da campanha…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Livelo",
-   "Programas de Fidelidade",
-   "Promoções",
-   "Smiles",
-   "BÔNUS NA TRANSFERÊNCIA DE PONTOS"
-  ],
-  "data": "2026-11-18T21:00:28+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [
-   "Esfera"
-  ],
-  "programas_destino": [
-   "Smiles"
-  ],
-  "bonus": 80,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-11-18",
-  "repostagem": true,
-  "assinatura": "transferencia|Esfera|Smiles|80|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "alta",
-  "motivos": [
-   "bônus de 80%"
-  ],
-  "visto_em": "2026-11-18T21:51:08.598588+00:00",
-  "link_oficial": "https://www.smiles.com.br/portal/campanhas/orangefriday-bancos-17-11-2026",
-  "fora_vitrine": "repetição de promoção já enviada"
  }
 ]
