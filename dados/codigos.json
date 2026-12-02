@@ -1,5 +1,5 @@
 {
- "ultimo": 402,
+ "ultimo": 408,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6049,6 +6049,78 @@
    "ida": "2027-02-17",
    "volta": "2027-02-24",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20JPA%20on%202027-02-17%20through%202027-02-24"
+  },
+  {
+   "codigo": "RT-0403",
+   "enviado_em": "2026-12-02T02:50:01.037091+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-REC",
+   "preco": 521,
+   "media": 625,
+   "ida": "2027-05-14",
+   "volta": "2027-05-19",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20REC%20on%202027-05-14%20through%202027-05-19"
+  },
+  {
+   "codigo": "RT-0404",
+   "enviado_em": "2026-12-02T02:50:01.711080+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-SSA",
+   "preco": 391,
+   "media": 496,
+   "ida": "2027-03-05",
+   "volta": "2027-03-10",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20SSA%20on%202027-03-05%20through%202027-03-10"
+  },
+  {
+   "codigo": "RT-0405",
+   "enviado_em": "2026-12-02T02:50:02.361198+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-FOR",
+   "preco": 535,
+   "media": 722,
+   "ida": "2027-03-05",
+   "volta": "2027-03-10",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20FOR%20on%202027-03-05%20through%202027-03-10"
+  },
+  {
+   "codigo": "RT-0406",
+   "enviado_em": "2026-12-02T02:50:03.010184+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-MCZ",
+   "preco": 652,
+   "media": 1114,
+   "ida": "2027-05-07",
+   "volta": "2027-05-12",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20MCZ%20on%202027-05-07%20through%202027-05-12"
+  },
+  {
+   "codigo": "RT-0407",
+   "enviado_em": "2026-12-02T02:50:03.710870+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-NAT",
+   "preco": 695,
+   "media": 882,
+   "ida": "2027-05-21",
+   "volta": "2027-05-26",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20NAT%20on%202027-05-21%20through%202027-05-26"
+  },
+  {
+   "codigo": "RT-0408",
+   "enviado_em": "2026-12-02T02:50:07.498077+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-BPS",
+   "preco": 582,
+   "media": 1113,
+   "ida": "2027-04-16",
+   "volta": "2027-04-21",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BPS%20on%202027-04-16%20through%202027-04-21"
   }
  ]
 }
