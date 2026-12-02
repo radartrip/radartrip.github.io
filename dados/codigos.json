@@ -1,5 +1,5 @@
 {
- "ultimo": 408,
+ "ultimo": 409,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6121,6 +6121,18 @@
    "ida": "2027-04-16",
    "volta": "2027-04-21",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BPS%20on%202027-04-16%20through%202027-04-21"
+  },
+  {
+   "codigo": "RT-0409",
+   "enviado_em": "2026-12-02T04:55:30.892514+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-MCZ",
+   "preco": 1021,
+   "media": 1251,
+   "ida": "2027-04-15",
+   "volta": "2027-04-22",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20MCZ%20on%202027-04-15%20through%202027-04-22"
   }
  ]
 }
