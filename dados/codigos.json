@@ -1,5 +1,5 @@
 {
- "ultimo": 411,
+ "ultimo": 412,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6159,6 +6159,23 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0412",
+   "enviado_em": "2026-12-02T13:51:08.126156+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+   "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "Azul Fidelidade",
+     "Livelo"
+    ],
     "trechos": []
    }
   }

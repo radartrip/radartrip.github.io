@@ -132,13 +132,45 @@
    "visto_em": "2026-12-02",
    "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 1º de dezembro de 2026",
    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
+  },
+  {
+   "assinatura": "transferencia|Livelo|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-02",
+   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/livelo"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 21.55,
+   "prazo": "2026-12-03",
+   "visto_em": "2026-12-02",
+   "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 21,55",
+   "link": "https://www.livelo.com.br/clube"
   }
  ],
  "vitrine": {
   "transferencia|Livelo|Azul Fidelidade|130|": "2026-11-03T17:09:31.008585+00:00",
   "transferencia||LATAM Pass|25|": "2026-11-25T11:50:44.344695+00:00",
   "clube|Livelo|||": "2026-11-27T03:04:42.408697+00:00",
-  "transferencia|Livelo|Azul Fidelidade|100|": "2026-11-03T17:09:36.709263+00:00",
+  "transferencia|Livelo|Azul Fidelidade|100|": "2026-12-02T13:51:08.130163+00:00",
   "compra|Livelo||56|": "2026-11-03T19:00:44.072118+00:00",
   "transferencia|Caixa|Azul Fidelidade|120|": "2026-11-30T12:40:08.165784+00:00",
   "passagem|Smiles|5,54": "2026-11-04T16:04:06.433142+00:00",
