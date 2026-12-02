@@ -164,6 +164,38 @@
    "visto_em": "2026-12-02",
    "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 21,55",
    "link": "https://www.livelo.com.br/clube"
+  },
+  {
+   "assinatura": "transferencia|Livelo|Azul Fidelidade|70|",
+   "categoria": "transferencia",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 70,
+   "desconto": 0,
+   "milheiro": 13.98,
+   "prazo": "",
+   "visto_em": "2026-12-02",
+   "titulo": "Transfira pontos Livelo + dinheiro para a Azul – milheiro a partir de R$ 13,98",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/livelo"
+  },
+  {
+   "assinatura": "clube||Smiles||",
+   "categoria": "clube",
+   "origens": [],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 15.52,
+   "prazo": "",
+   "visto_em": "2026-12-02",
+   "titulo": "Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000",
+   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja/"
   }
  ],
  "vitrine": {
@@ -221,7 +253,7 @@
   "transferencia|Nubank|Smiles|80|": "2026-11-09T15:36:39.393042+00:00",
   "transferencia|C6 Átomos,Itaú|Azul Fidelidade|120|": "2026-11-09T17:39:33.516911+00:00",
   "transferencia||Smiles|70|": "2026-11-25T12:59:44.230608+00:00",
-  "acumulo||Azul Fidelidade|16.0|Netshoes": "2026-11-09T19:28:37.035181+00:00",
+  "acumulo||Azul Fidelidade|16.0|Netshoes": "2026-12-02T16:05:24.180920+00:00",
   "compra|Livelo||57|": "2026-11-09T19:28:38.082311+00:00",
   "passagem|LATAM Pass|3.887": "2026-11-09T21:17:55.907332+00:00",
   "passagem|Azul Fidelidade|5": "2026-11-09T22:12:05.817105+00:00",
@@ -421,7 +453,8 @@
   "clube|Livelo|||>>transferencia|Esfera,Livelo|Azul Fidelidade|120|>>Azul Fidelidade": "2026-11-16T14:47:22.718096+00:00",
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|90|>>Azul Fidelidade": "2026-11-16T16:32:17.025438+00:00",
   "clube|Livelo|||>>transferencia|Livelo|Smiles|80|>>Smiles": "2026-11-27T03:04:42.819751+00:00",
-  "compra|Livelo|||>>transferencia|Livelo|Smiles|80|>>Smiles": "2026-11-27T04:14:02.007569+00:00"
+  "compra|Livelo|||>>transferencia|Livelo|Smiles|80|>>Smiles": "2026-11-27T04:14:02.007569+00:00",
+  "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|70|>>Azul Fidelidade": "2026-12-02T16:05:26.155675+00:00"
  },
  "acumulo": {
   "Magalu>Azul Fidelidade": [
@@ -442,7 +475,8 @@
   "Netshoes>Azul Fidelidade": [
    16.0,
    25.0,
-   18.0
+   18.0,
+   16.0
   ],
   "Magalu>Azul Fidelidade,Itaú": [
    15.0

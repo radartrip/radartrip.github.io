@@ -1,5 +1,5 @@
 {
- "ultimo": 412,
+ "ultimo": 415,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6178,6 +6178,50 @@
     ],
     "trechos": []
    }
+  },
+  {
+   "codigo": "RT-0413",
+   "enviado_em": "2026-12-02T16:05:24.174892+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Ganhe até 16 pontos Azul Fidelidade por real gasto na Netshoes",
+   "link": "https://pontospravoar.com/ganhe-ate-16-pontos-azul-fidelidade-real-gasto-netshoes/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0414",
+   "enviado_em": "2026-12-02T16:05:26.149481+00:00",
+   "canal": true,
+   "tipo": "Combo",
+   "titulo": "Livelo → Azul Fidelidade",
+   "milheiro_final": 12.68,
+   "etiquetas": {
+    "categoria": "combo",
+    "programas": [
+     "Livelo",
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0415",
+   "enviado_em": "2026-12-02T16:05:37.705564+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-JPA",
+   "preco": 950,
+   "media": 1304,
+   "ida": "2027-05-05",
+   "volta": "2027-05-12",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20JPA%20on%202027-05-05%20through%202027-05-12"
   }
  ]
 }
