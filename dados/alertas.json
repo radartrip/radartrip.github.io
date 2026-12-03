@@ -1,5 +1,69 @@
 [
  {
+  "id": "https://pontospravoar.com/?p=153252",
+  "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
+  "link": "https://pontospravoar.com/latam-pass-oferece-25-porcento-bonus-transferencias-picpay/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Quem possui pontos no PicPay já pode aproveitar mais uma oportunidade de acúmulo de milhas. Até o dia 6 de dezembro, o LATAM Pass está oferecendo 25% de bônus nas transferências de pontos do parceiro. A seguir, apresentamos os detalhes da campanha e o passo a passo para garantir a bonificação. LATAM Pass e PicPay…",
+  "categorias": [
+   "Acumulando Milhas",
+   "Bancos",
+   "LATAM Pass",
+   "Programas de Fidelidade",
+   "Promoções",
+   "PicPay"
+  ],
+  "data": "2026-12-03T11:00:50+00:00",
+  "nacional": false,
+  "categoria": "transferencia",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 25,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-06",
+  "repostagem": false,
+  "assinatura": "transferencia||LATAM Pass|25|",
+  "tipo": "Transferência bonificada",
+  "prioridade": "alta",
+  "motivos": [
+   "bônus de 25%"
+  ],
+  "visto_em": "2026-12-03T11:59:48.751965+00:00",
+  "link_oficial": "https://latampass.latam.com/br/pt/promocoes/picpay-milhas-extras",
+  "fora_vitrine": "repetição de promoção já enviada"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=587965",
+  "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
+  "link": "https://passageirodeprimeira.com/marriott-bonvoy-oferece-ate-45-desconto-compra-pontos/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "O Marriott Bonvoy, programa de fidelidade da rede de hotéis Marriott, está oferecendo até 45% de bônus na compra de pontos. A quantidade mínima que deve ser comprada para receber a bonificação é de 2.000 pontos. A oferta é válida até o dia 7 de dezembro. Confira!",
+  "categorias": [
+   "Promoções",
+   "Compra de pontos"
+  ],
+  "data": "2026-12-03T11:30:50+00:00",
+  "nacional": false,
+  "categoria": "compra",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 45,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-07",
+  "repostagem": false,
+  "assinatura": "compra|||45|",
+  "tipo": "Clube / compra de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-03T11:59:48.669883+00:00",
+  "link_oficial": "",
+  "fora_vitrine": "compra sem desconto/milheiro forte"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=588108",
   "titulo": "Classe Executiva para Madri a partir de 74 mil Avios Iberia Club + taxas",
   "link": "https://passageirodeprimeira.com/classe-executiva-para-madri-a-partir-de-74-mil-avios-iberia-club-taxas/",
@@ -12998,78 +13062,5 @@
   "motivos": [],
   "visto_em": "2026-11-19T21:00:38.372266+00:00",
   "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=150824",
-  "titulo": "Último dia! Azul Fidelidade oferece até 120% de bônus em transferências de pontos",
-  "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencias-pontos/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Último dia para aproveitar! Como parte das ofertas antecipadas da Azul Friday, o Azul Fidelidade está oferecendo até 120% de bônus na transferência de pontos de todos os parceiros, exceto Esfera. Além disso, quem realizar sua primeira transferência para o programa poderá receber 1.000 pontos extras. A promoção termina hoje, 19 de novembro. Confira as…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Azul Fidelidade",
-   "Programas de Fidelidade",
-   "Promoções",
-   "azul fidelidade",
-   "bancos parceiros",
-   "BÔNUS NA TRANSFERÊNCIA DE PONTOS"
-  ],
-  "data": "2026-11-19T20:00:08+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [
-   "Esfera"
-  ],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 120,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-11-19",
-  "repostagem": true,
-  "assinatura": "transferencia|Esfera|Azul Fidelidade|120|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "alta",
-  "motivos": [
-   "bônus de 120%"
-  ],
-  "visto_em": "2026-11-19T20:11:20.483995+00:00",
-  "link_oficial": "http://www.voeazul.com.br/br/pt/ofertas/bancos?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo",
-  "codigo": "RT-0215"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=583638",
-  "titulo": "Confira a oportunidade de gerar o milheiro Smiles a partir de R$ 15,91",
-  "link": "https://passageirodeprimeira.com/confira-a-oportunidade-de-gerar-o-milheiro-smiles-a-partir-de-r-1591/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A Smiles prorrogou novamente a oferta de até 80% de bônus nas transferências de pontos dos bancos, inclusive Livelo. Como publicamos ontem (18), o programa está oferecendo um CPM [custo para cada mil pontos] mais atrativo na modalidade pontos + dinheiro. Embora tenha aumentado um pouco o valor, se você ainda não aproveitou, é possível gerar 1.000 milhas no programa aéreo a partir de R$ 15,91 no me",
-  "categorias": [
-   "Promoções",
-   "Transferência de pontos"
-  ],
-  "data": "2026-11-19T20:00:47+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [
-   "Smiles"
-  ],
-  "bonus": 80,
-  "desconto": 0,
-  "milheiro_citado": 15.91,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "transferencia|Livelo|Smiles|80|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "alta",
-  "motivos": [
-   "bônus de 80%"
-  ],
-  "visto_em": "2026-11-19T20:11:20.298017+00:00",
-  "link_oficial": "https://www.smiles.com.br/portal/campanhas/orangefriday-bancos-17-11-2026",
-  "fora_vitrine": "repetição de promoção já enviada"
  }
 ]

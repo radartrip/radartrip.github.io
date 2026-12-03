@@ -78,19 +78,6 @@
    "link": ""
   },
   {
-   "assinatura": "compra|||45|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 45,
-   "milheiro": null,
-   "prazo": "2026-12-21",
-   "visto_em": "2026-12-01",
-   "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
-   "link": ""
-  },
-  {
    "assinatura": "compra||||",
    "categoria": "compra",
    "origens": [],
@@ -168,21 +155,6 @@
    "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja/"
   },
   {
-   "assinatura": "transferencia||LATAM Pass|25|",
-   "categoria": "transferencia",
-   "origens": [],
-   "destinos": [
-    "LATAM Pass"
-   ],
-   "bonus": 25,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-02",
-   "titulo": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
-   "link": "https://latampass.latam.com/br/pt/promocoes/picpay-milhas-extras"
-  },
-  {
    "assinatura": "compra||Smiles|375|",
    "categoria": "compra",
    "origens": [],
@@ -196,6 +168,34 @@
    "visto_em": "2026-12-02",
    "titulo": "Smiles oferece até 375% de bônus na compra de milhas",
    "link": "https://www.smiles.com.br/portal/campanhas/comprademilhas-375-20261119"
+  },
+  {
+   "assinatura": "transferencia||LATAM Pass|25|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "LATAM Pass"
+   ],
+   "bonus": 25,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-06",
+   "visto_em": "2026-12-03",
+   "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
+   "link": "https://latampass.latam.com/br/pt/promocoes/picpay-milhas-extras"
+  },
+  {
+   "assinatura": "compra|||45|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 45,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-07",
+   "visto_em": "2026-12-03",
+   "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
+   "link": ""
   }
  ],
  "vitrine": {
