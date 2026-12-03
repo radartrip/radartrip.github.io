@@ -444,7 +444,10 @@
   "passagem|LATAM Pass|54": "2026-12-01T20:50:16.245896+00:00",
   "acumulo|Livelo||300|Renner": "2026-12-02T11:56:04.095803+00:00",
   "passagem|LATAM Pass|160": "2026-12-02T17:59:37.651415+00:00",
-  "passagem|Smiles|6.200": "2026-12-02T19:52:48.806267+00:00"
+  "passagem|Smiles|6.200": "2026-12-02T19:52:48.806267+00:00",
+  "passagem|LATAM Pass|72": "2026-12-03T14:04:55.988990+00:00",
+  "acumulo||Azul Fidelidade|20.0|Natura": "2026-12-03T14:04:57.155389+00:00",
+  "acumulo||Azul Fidelidade|20.0|Magalu": "2026-12-03T14:04:58.154730+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -469,7 +472,8 @@
    15.0,
    14.0,
    14.0,
-   14.0
+   14.0,
+   20.0
   ],
   "Polishop>Esfera": [
    14.0
@@ -500,7 +504,8 @@
   ],
   "Natura>Azul Fidelidade": [
    24.0,
-   24.0
+   24.0,
+   20.0
   ],
   "Renner>Azul Fidelidade": [
    12.0,
