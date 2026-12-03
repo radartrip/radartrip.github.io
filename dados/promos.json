@@ -14,21 +14,6 @@
    "link": ""
   },
   {
-   "assinatura": "compra||AAdvantage|50|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [
-    "AAdvantage"
-   ],
-   "bonus": 0,
-   "desconto": 50,
-   "milheiro": null,
-   "prazo": "2026-12-02",
-   "visto_em": "2026-11-29",
-   "titulo": "Compre milhas no AAdvantage com até 50% de desconto",
-   "link": "https://www.aa.com/aadvantage-program/buy-gift-transfer/en_US/home/buy"
-  },
-  {
    "assinatura": "transferencia|Bradesco|Livelo|300|",
    "categoria": "transferencia",
    "origens": [
