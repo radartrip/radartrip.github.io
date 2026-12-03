@@ -1,5 +1,5 @@
 {
- "ultimo": 422,
+ "ultimo": 423,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6325,6 +6325,25 @@
      "Azul Fidelidade"
     ],
     "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0423",
+   "enviado_em": "2026-12-03T16:34:42.438720+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Confira emissões internacionais a partir de 34.500 milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-ppv-confira-emissoes-internacionais-34500-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": [
+     "BSB-PTY",
+     "BSB-MIA"
+    ]
    }
   }
  ]
