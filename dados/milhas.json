@@ -180,7 +180,12 @@
   "https://pontospravoar.com/?p=147094",
   "https://passageirodeprimeira.com/?p=588664",
   "https://passageirodeprimeira.com/?p=586847",
-  "https://pontospravoar.com/?p=153434"
+  "https://pontospravoar.com/?p=153434",
+  "https://passageirodeprimeira.com/?p=588613",
+  "https://passageirodeprimeira.com/?p=588862",
+  "https://passageirodeprimeira.com/?p=588857",
+  "https://pontospravoar.com/?p=153478",
+  "https://pontospravoar.com/?p=153477"
  ],
  "resgates": [
   {
@@ -1032,6 +1037,52 @@
    "post": "https://pontospravoar.com/alerta-ppv-confira-emissoes-internacionais-34500-milhas-smiles/",
    "titulo": "Alerta PPV! Confira emissões internacionais a partir de 34.500 milhas Smiles",
    "visto_em": "2026-12-03T16:34:41.978032+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "CGH",
+   "origem_nome": "Brasília",
+   "destino_nome": "Congonhas",
+   "milhas": 8000,
+   "milhas_clube": 7520,
+   "data": "2026-12-19",
+   "datas_texto": "19 de dezembro",
+   "cia": "",
+   "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=BSB&c[0].std=12/19/2026&c[0].as=CGH&p[0].t=ADT&p[0].c=1&p[0].cp=false&f.dl=3&f.dr=3&cc=PTS&1796307501036&s_kwcid=buscapaga_brv_azf_ppv_conteudo_uf_aon-marca_insti_afiliado_cpc_rspnsv_lp_pontospravoar_responsivo&utm_source=ppv&utm_medium=cpc&utm_campaign=brv_azf_ppv_conteudo_uf_aon-marca_insti&utm_term=aon-marca_pontospravoar",
+   "datas_mes": [
+    "Dezembro/2026: 19"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": 689,
+   "preco_origem": "mesmo mês",
+   "milheiro": 86.12,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade/",
+   "titulo": "Alerta PPV! Passagens para São Paulo partir de 4.700 pontos Azul Fidelidade",
+   "visto_em": "2026-12-04T09:00:22.846548+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "VIX",
+   "origem_nome": "Brasília",
+   "destino_nome": "Vitória",
+   "milhas": 4965,
+   "milhas_clube": null,
+   "data": "2027-03-04",
+   "datas_texto": "4 de março",
+   "cia": "",
+   "reserva": "http://www.latamairlines.com/br/pt/oferta-voos?origin=BSB&destination=VIX&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=true&outbound=2027-03-04T00%3A00%3A00.000Z&inbound=null&sort=PRICE%2Casc&exp_id=b085bd7c-e846-4351-8f3b-653cd4cfd5fd&utm_source=pontos-para-voar&utm_medium=affiliate&utm_campaign=br_ltm_pontos-para-voar_affiliate_tkt_aon_conv_lower&utm_content=aberta_display_20260407",
+   "datas_mes": [
+    "Março/2027: 4"
+   ],
+   "programa": "LATAM Pass",
+   "preco_dinheiro": 243,
+   "preco_origem": "LATAM ao vivo",
+   "milheiro": 48.94,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-passagens-ppv-voe-brasil-3273-milhas-latam-pass-taxas/",
+   "titulo": "Alerta de passagens PPV! Voe pelo Brasil a partir de 3.273 milhas LATAM Pass + taxas",
+   "visto_em": "2026-12-04T09:00:44.976104+00:00"
   }
  ]
 }

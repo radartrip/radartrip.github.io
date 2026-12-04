@@ -108,21 +108,6 @@
    "link": "https://www.voeazul.com.br/br/pt/ofertas/livelo"
   },
   {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 21.55,
-   "prazo": "2026-12-03",
-   "visto_em": "2026-12-02",
-   "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 21,55",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
    "assinatura": "transferencia|Livelo|Azul Fidelidade|70|",
    "categoria": "transferencia",
    "origens": [
@@ -185,6 +170,19 @@
    "link": "https://latampass.latam.com/br/pt/promocoes/picpay-milhas-extras"
   },
   {
+   "assinatura": "compra|||120|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 120,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-31",
+   "visto_em": "2026-12-04",
+   "titulo": "Hilton Honors oferece 120% de bônus na compra de pontos",
+   "link": ""
+  },
+  {
    "assinatura": "compra|||45|",
    "categoria": "compra",
    "origens": [],
@@ -193,8 +191,8 @@
    "desconto": 0,
    "milheiro": null,
    "prazo": "2026-12-07",
-   "visto_em": "2026-12-03",
-   "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
+   "visto_em": "2026-12-04",
+   "titulo": "Marriott Bonvoy® oferece experiências exclusivas para o Carnaval de São Paulo com resgate de pontos",
    "link": ""
   }
  ],
@@ -448,7 +446,16 @@
   "passagem|LATAM Pass|72": "2026-12-03T14:04:55.988990+00:00",
   "acumulo||Azul Fidelidade|20.0|Natura": "2026-12-03T14:04:57.155389+00:00",
   "acumulo||Azul Fidelidade|20.0|Magalu": "2026-12-03T14:04:58.154730+00:00",
-  "passagem|Smiles|34.500": "2026-12-03T16:34:42.446085+00:00"
+  "passagem|Smiles|34.500": "2026-12-03T16:34:42.446085+00:00",
+  "passagem||480": "2026-12-04T09:00:47.147246+00:00",
+  "passagem|LATAM Pass|3.273": "2026-12-04T09:00:47.739042+00:00",
+  "passagem|Azul Fidelidade|4.700": "2026-12-04T09:00:48.244591+00:00",
+  "passagem||2.691": "2026-12-04T09:00:49.756043+00:00",
+  "passagem|LATAM Pass|3.787": "2026-12-04T09:00:51.230619+00:00",
+  "passagem||2.266": "2026-12-04T09:00:52.247710+00:00",
+  "passagem|Azul Fidelidade|3.120,43": "2026-12-04T09:00:54.180208+00:00",
+  "passagem|Azul Fidelidade|1.230,87": "2026-12-04T09:00:55.519778+00:00",
+  "passagem|LATAM Pass|38": "2026-12-04T09:00:56.499055+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -474,7 +481,8 @@
    14.0,
    14.0,
    14.0,
-   20.0
+   20.0,
+   14.0
   ],
   "Polishop>Esfera": [
    14.0

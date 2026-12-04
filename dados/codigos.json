@@ -1,5 +1,5 @@
 {
- "ultimo": 423,
+ "ultimo": 434,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6345,6 +6345,174 @@
      "BSB-MIA"
     ]
    }
+  },
+  {
+   "codigo": "RT-0424",
+   "enviado_em": "2026-12-04T09:00:47.143490+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Relax nas águas termais! Voos diretos para Caldas Novas a partir de R$ 480 ida e volta – incluindo datas nas férias!",
+   "link": "https://www.melhoresdestinos.com.br/promocao/aguas-termais-voos-diretos-caldas-novas-480",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0425",
+   "enviado_em": "2026-12-04T09:00:47.735184+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de passagens PPV! Voe pelo Brasil a partir de 3.273 milhas LATAM Pass + taxas",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-voe-brasil-3273-milhas-latam-pass-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": [
+     "BSB-VIX"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0426",
+   "enviado_em": "2026-12-04T09:00:48.240712+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Passagens para São Paulo partir de 4.700 pontos Azul Fidelidade",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": [
+     "BSB-CGH"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0427",
+   "enviado_em": "2026-12-04T09:00:49.752038+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Partiu Disney e Universal! Passagens para Orlando a partir de R$ 2.691 e ingressos com desconto",
+   "link": "https://www.melhoresdestinos.com.br/promocao/partiu-disney-e-universal-passagens-orlando-03dez26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0428",
+   "enviado_em": "2026-12-04T09:00:51.226569+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Itália! Seleção de passagens aéreas para Roma, Veneza e Milão a partir de R$ 3.787 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0429",
+   "enviado_em": "2026-12-04T09:00:52.243720+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Bom demais! Passagens baratas para Cancún ou Punta Cana a partir de R$ 2.266 saindo de São Paulo",
+   "link": "https://www.melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0430",
+   "enviado_em": "2026-12-04T09:00:54.176169+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
+   "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0431",
+   "enviado_em": "2026-12-04T09:00:55.515803+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas",
+   "link": "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0432",
+   "enviado_em": "2026-12-04T09:00:56.495022+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Voe para Bogotá a partir de 38 mil milhas LATAM Pass + taxas",
+   "link": "https://passageirodeprimeira.com/voe-para-bogota-a-partir-38-mil-milhas-latam-pass-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0433",
+   "enviado_em": "2026-12-04T09:01:17.719780+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-MCZ",
+   "preco": 652,
+   "media": 777,
+   "ida": "2027-05-07",
+   "volta": "2027-05-12",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20MCZ%20on%202027-05-07%20through%202027-05-12"
+  },
+  {
+   "codigo": "RT-0434",
+   "enviado_em": "2026-12-04T09:01:18.303969+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-BPS",
+   "preco": 582,
+   "media": 726,
+   "ida": "2027-04-16",
+   "volta": "2027-04-21",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BPS%20on%202027-04-16%20through%202027-04-21"
   }
  ]
 }
