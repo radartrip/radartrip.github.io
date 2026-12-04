@@ -1,5 +1,5 @@
 {
- "ultimo": 434,
+ "ultimo": 440,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6513,6 +6513,100 @@
    "ida": "2027-04-16",
    "volta": "2027-04-21",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BPS%20on%202027-04-16%20through%202027-04-21"
+  },
+  {
+   "codigo": "RT-0435",
+   "enviado_em": "2026-12-04T17:55:33.227202+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
+   "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "Azul Fidelidade",
+     "C6 Átomos"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0436",
+   "enviado_em": "2026-12-04T17:55:34.658840+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0437",
+   "enviado_em": "2026-12-04T17:55:35.947579+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+   "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "compra",
+    "programas": [
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0438",
+   "enviado_em": "2026-12-04T17:55:36.929941+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "5 sugestões de voos internacionais a partir de 36 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0439",
+   "enviado_em": "2026-12-04T17:55:40.793366+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Voe para Montevidéu a partir de 7 mil pontos Azul ou R$ 99 + taxas",
+   "link": "https://passageirodeprimeira.com/voe-para-montevideu-a-partir-de-7-mil-pontos-azul-ou-r-99-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0440",
+   "enviado_em": "2026-12-04T17:56:13.222828+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
   }
  ]
 }

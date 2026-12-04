@@ -91,23 +91,6 @@
    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
   },
   {
-   "assinatura": "transferencia|Livelo|Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-02",
-   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/livelo"
-  },
-  {
    "assinatura": "transferencia|Livelo|Azul Fidelidade|70|",
    "categoria": "transferencia",
    "origens": [
@@ -138,21 +121,6 @@
    "visto_em": "2026-12-02",
    "titulo": "Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000",
    "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja/"
-  },
-  {
-   "assinatura": "compra||Smiles|375|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 375,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-02",
-   "titulo": "Smiles oferece até 375% de bônus na compra de milhas",
-   "link": "https://www.smiles.com.br/portal/campanhas/comprademilhas-375-20261119"
   },
   {
    "assinatura": "transferencia||LATAM Pass|25|",
@@ -194,6 +162,85 @@
    "visto_em": "2026-12-04",
    "titulo": "Marriott Bonvoy® oferece experiências exclusivas para o Carnaval de São Paulo com resgate de pontos",
    "link": ""
+  },
+  {
+   "assinatura": "transferencia|C6 Átomos|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "C6 Átomos"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-04",
+   "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/c6"
+  },
+  {
+   "assinatura": "transferencia|Livelo|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-04",
+   "visto_em": "2026-12-04",
+   "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/livelo"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 22.68,
+   "prazo": "",
+   "visto_em": "2026-12-04",
+   "titulo": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 22,68",
+   "link": "https://www.livelo.com.br/clube"
+  },
+  {
+   "assinatura": "compra||Smiles|375|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 375,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-04",
+   "visto_em": "2026-12-04",
+   "titulo": "Últimas horas! Smiles com bônus de até 375% na compra de milhas",
+   "link": "http://www.smiles.com.br/portal/campanhas/comprademilhas-375-20261119"
+  },
+  {
+   "assinatura": "compra|Livelo||56|",
+   "categoria": "compra",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 56,
+   "milheiro": 29.88,
+   "prazo": "",
+   "visto_em": "2026-12-04",
+   "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube – milheiro a partir de R$ 29,88",
+   "link": "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
   }
  ],
  "vitrine": {
@@ -201,7 +248,7 @@
   "transferencia||LATAM Pass|25|": "2026-11-25T11:50:44.344695+00:00",
   "clube|Livelo|||": "2026-11-27T03:04:42.408697+00:00",
   "transferencia|Livelo|Azul Fidelidade|100|": "2026-12-02T13:51:08.130163+00:00",
-  "compra|Livelo||56|": "2026-11-03T19:00:44.072118+00:00",
+  "compra|Livelo||56|": "2026-12-04T17:55:35.952749+00:00",
   "transferencia|Caixa|Azul Fidelidade|120|": "2026-11-30T12:40:08.165784+00:00",
   "passagem|Smiles|5,54": "2026-11-04T16:04:06.433142+00:00",
   "passagem|LATAM Pass|20": "2026-11-28T18:40:32.764090+00:00",
@@ -455,7 +502,11 @@
   "passagem||2.266": "2026-12-04T09:00:52.247710+00:00",
   "passagem|Azul Fidelidade|3.120,43": "2026-12-04T09:00:54.180208+00:00",
   "passagem|Azul Fidelidade|1.230,87": "2026-12-04T09:00:55.519778+00:00",
-  "passagem|LATAM Pass|38": "2026-12-04T09:00:56.499055+00:00"
+  "passagem|LATAM Pass|38": "2026-12-04T09:00:56.499055+00:00",
+  "transferencia|C6 Átomos|Azul Fidelidade|100|": "2026-12-04T17:55:33.232188+00:00",
+  "passagem|Smiles|23": "2026-12-04T17:55:34.664054+00:00",
+  "passagem|Smiles|36,5": "2026-12-04T17:55:36.935106+00:00",
+  "passagem|Azul Fidelidade|7,99": "2026-12-04T17:55:40.798611+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
