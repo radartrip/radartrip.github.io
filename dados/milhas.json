@@ -195,7 +195,8 @@
   "https://pontospravoar.com/?p=153727",
   "https://pontospravoar.com/?p=153703",
   "https://passageirodeprimeira.com/?p=587979",
-  "https://passageirodeprimeira.com/?p=589178"
+  "https://passageirodeprimeira.com/?p=589178",
+  "https://pontospravoar.com/?p=153899"
  ],
  "resgates": [
   {
@@ -1116,6 +1117,29 @@
    "post": "https://pontospravoar.com/alerta-ppv-confira-passagens-nacionais-6500-milhas-smiles/",
    "titulo": "Alerta PPV! Confira passagens nacionais a partir de 6.500 milhas Smiles",
    "visto_em": "2026-12-05T00:32:26.597420+00:00"
+  },
+  {
+   "origem": "RAO",
+   "destino": "BSB",
+   "origem_nome": "Ribeirão Preto",
+   "destino_nome": "Brasília",
+   "milhas": 3781,
+   "milhas_clube": null,
+   "data": "2027-03-05",
+   "datas_texto": "5 de março",
+   "cia": "",
+   "reserva": "http://www.latamairlines.com/br/pt/oferta-voos?origin=RAO&destination=BSB&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=true&outbound=2027-03-05T00%3A00%3A00.000Z&inbound=null&sort=PRICE%2Casc&exp_id=b085bd7c-e846-4351-8f3b-653cd4cfd5fd&utm_source=pontos-para-voar&utm_medium=affiliate&utm_campaign=br_ltm_pontos-para-voar_affiliate_tkt_aon_conv_lower&utm_content=aberta_display_20260407",
+   "datas_mes": [
+    "Março/2027: 5"
+   ],
+   "programa": "",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
+   "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
+   "visto_em": "2026-12-05T23:22:37.902025+00:00"
   }
  ]
 }

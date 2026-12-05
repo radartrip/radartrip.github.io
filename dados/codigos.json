@@ -1,5 +1,5 @@
 {
- "ultimo": 453,
+ "ultimo": 454,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6807,6 +6807,22 @@
     "categoria": "resumo_diario",
     "programas": [],
     "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0454",
+   "enviado_em": "2026-12-05T23:22:38.459566+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": [
+     "RAO-BSB"
+    ]
    }
   }
  ]
