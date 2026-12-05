@@ -113,23 +113,6 @@
    "link": ""
   },
   {
-   "assinatura": "transferencia|C6 Átomos|Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [
-    "C6 Átomos"
-   ],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-04",
-   "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/c6"
-  },
-  {
    "assinatura": "clube|Livelo|||",
    "categoria": "clube",
    "origens": [
@@ -158,6 +141,23 @@
    "visto_em": "2026-12-04",
    "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube – milheiro a partir de R$ 29,88",
    "link": "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
+  },
+  {
+   "assinatura": "transferencia|C6 Átomos|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "C6 Átomos"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-07",
+   "visto_em": "2026-12-05",
+   "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+   "link": "http://www.voeazul.com.br/br/pt/ofertas/c6?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
   }
  ],
  "vitrine": {
@@ -433,7 +433,8 @@
   "passagem||583": "2026-12-05T08:26:53.160032+00:00",
   "passagem||1.093": "2026-12-05T08:26:54.404021+00:00",
   "passagem|LATAM Pass|380": "2026-12-05T08:26:55.372418+00:00",
-  "passagem|Azul Fidelidade,LATAM Pass|259,61": "2026-12-05T08:26:56.668880+00:00"
+  "passagem|Azul Fidelidade,LATAM Pass|259,61": "2026-12-05T08:26:56.668880+00:00",
+  "passagem|Smiles|5,6.600": "2026-12-05T17:23:19.610088+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",

@@ -1,5 +1,5 @@
 {
- "ultimo": 451,
+ "ultimo": 453,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6778,6 +6778,34 @@
      "Azul Fidelidade",
      "LATAM Pass"
     ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0452",
+   "enviado_em": "2026-12-05T17:23:19.604915+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "5 voos nacionais a partir de 6.600 milhas Smiles",
+   "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0453",
+   "enviado_em": "2026-12-05T17:23:36.467156+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
     "trechos": []
    }
   }
