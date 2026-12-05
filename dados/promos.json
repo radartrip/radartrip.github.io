@@ -428,7 +428,12 @@
   "acumulo|Livelo||12.0|Magalu": "2026-12-05T00:32:28.880077+00:00",
   "passagem|Azul Fidelidade|192,2.748": "2026-12-05T00:32:31.300145+00:00",
   "passagem|Azul Fidelidade|7.120": "2026-12-05T00:32:31.992177+00:00",
-  "passagem|LATAM Pass|129": "2026-12-05T00:32:33.169017+00:00"
+  "passagem|LATAM Pass|129": "2026-12-05T00:32:33.169017+00:00",
+  "passagem||4.708": "2026-12-05T08:26:52.176675+00:00",
+  "passagem||583": "2026-12-05T08:26:53.160032+00:00",
+  "passagem||1.093": "2026-12-05T08:26:54.404021+00:00",
+  "passagem|LATAM Pass|380": "2026-12-05T08:26:55.372418+00:00",
+  "passagem|Azul Fidelidade,LATAM Pass|259,61": "2026-12-05T08:26:56.668880+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",

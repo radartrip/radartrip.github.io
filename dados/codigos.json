@@ -1,5 +1,5 @@
 {
- "ultimo": 446,
+ "ultimo": 451,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6701,6 +6701,81 @@
    "etiquetas": {
     "categoria": "passagem",
     "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0447",
+   "enviado_em": "2026-12-05T08:26:52.173355+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Bom preço! Voos para Dubai com a Qatar Airways a partir de R$ 4.708 ida e volta, com bagagem despachada",
+   "link": "https://www.melhoresdestinos.com.br/promocao/bom-preco-voos-dubai-4860-qatar",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0448",
+   "enviado_em": "2026-12-05T08:26:53.156591+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Partiu Bahia! Voos baratos para Salvador a partir de R$ 583 ida e volta saindo de São Paulo e mais cidades",
+   "link": "https://www.melhoresdestinos.com.br/promocao/partiu-bahia-voos-salvador-583",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0449",
+   "enviado_em": "2026-12-05T08:26:54.400590+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Porto de Galinhas com tudo! Pacotes com voos mais hotel a partir de R$ 1.093 ida e volta e cupom de desconto",
+   "link": "https://www.melhoresdestinos.com.br/promocao/porto-de-galinhas-pacotes-voos-hotel-1093",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0450",
+   "enviado_em": "2026-12-05T08:26:55.366953+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Muito bom! Voos Latam para Cabo Frio ou Macaé a partir de R$ 380 ida e volta, na melhor época para curtir Búzios e Arraial do Cabo",
+   "link": "https://www.melhoresdestinos.com.br/promocao/muito-bom-voos-cabo-frio-macae-419",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0451",
+   "enviado_em": "2026-12-05T08:26:56.665403+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Ofertas nacionais! Passagens da Azul, Gol e Latam a partir de R$ 259 ida e volta para 61 destinos",
+   "link": "https://www.melhoresdestinos.com.br/promocao/ofertas-nacionais-passagens-azul-gol-latam-286",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
      "LATAM Pass"
     ],
     "trechos": []
