@@ -1,5 +1,5 @@
 {
- "ultimo": 440,
+ "ultimo": 446,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6605,6 +6605,104 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0441",
+   "enviado_em": "2026-12-05T00:32:27.802551+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Confira passagens nacionais a partir de 6.500 milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-ppv-confira-passagens-nacionais-6500-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": [
+     "BSB-VIX"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0442",
+   "enviado_em": "2026-12-05T00:32:28.875769+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Pay Day: Livelo oferece até 12 pontos por real gasto na Natura, Civitatis, Magalu e mais",
+   "link": "https://passageirodeprimeira.com/pay-day-livelo-oferece-ate-12-pontos-por-real-gasto-na-natura-civitatis-magalu-e-mais/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0443",
+   "enviado_em": "2026-12-05T00:32:29.582162+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de Passagens PPV: América do Sul a partir de 21 mil milhas LATAM Pass",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0444",
+   "enviado_em": "2026-12-05T00:32:31.295610+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Porto a partir de R$ 2.748 ou 192 mil pontos Azul + taxas por trecho com passagem cortesia",
+   "link": "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0445",
+   "enviado_em": "2026-12-05T00:32:31.987900+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-azul-fidelidade-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0446",
+   "enviado_em": "2026-12-05T00:32:33.164683+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Por pouco tempo! Resgate passagens pelo Brasil na LATAM a partir de R$ 129",
+   "link": "https://pontospravoar.com/resgate-passagens-brasil-latam-129-reais/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
     "trechos": []
    }
   }

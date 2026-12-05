@@ -14,57 +14,6 @@
    "link": ""
   },
   {
-   "assinatura": "transferencia|Bradesco|Livelo|300|",
-   "categoria": "transferencia",
-   "origens": [
-    "Bradesco"
-   ],
-   "destinos": [
-    "Livelo"
-   ],
-   "bonus": 300,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-01",
-   "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
-   "link": "https://www.livelo.com.br/espaco-the-platinum-card"
-  },
-  {
-   "assinatura": "transferencia|Sicredi|LATAM Pass|25|",
-   "categoria": "transferencia",
-   "origens": [
-    "Sicredi"
-   ],
-   "destinos": [
-    "LATAM Pass"
-   ],
-   "bonus": 25,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-01",
-   "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
-   "link": "https://latampass.latam.com/br/pt/promocoes/sicredi-milhas-extras"
-  },
-  {
-   "assinatura": "transferencia|Itaú|Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [
-    "Itaú"
-   ],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 50,
-   "milheiro": 13.27,
-   "prazo": "",
-   "visto_em": "2026-12-01",
-   "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus – milheiro a partir de R$ 13,27",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/adesao-clube"
-  },
-  {
    "assinatura": "compra|||80|",
    "categoria": "compra",
    "origens": [],
@@ -181,23 +130,6 @@
    "link": "https://www.voeazul.com.br/br/pt/ofertas/c6"
   },
   {
-   "assinatura": "transferencia|Livelo|Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-04",
-   "visto_em": "2026-12-04",
-   "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/livelo"
-  },
-  {
    "assinatura": "clube|Livelo|||",
    "categoria": "clube",
    "origens": [
@@ -211,21 +143,6 @@
    "visto_em": "2026-12-04",
    "titulo": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 22,68",
    "link": "https://www.livelo.com.br/clube"
-  },
-  {
-   "assinatura": "compra||Smiles|375|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 375,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-04",
-   "visto_em": "2026-12-04",
-   "titulo": "Últimas horas! Smiles com bônus de até 375% na compra de milhas",
-   "link": "http://www.smiles.com.br/portal/campanhas/comprademilhas-375-20261119"
   },
   {
    "assinatura": "compra|Livelo||56|",
@@ -335,7 +252,7 @@
   "passagem||1,2,4.370": "2026-11-12T15:00:35.321793+00:00",
   "passagem|LATAM Pass|197": "2026-11-12T22:15:00.475737+00:00",
   "passagem|LATAM Pass|68": "2026-11-13T12:43:06.441198+00:00",
-  "passagem|LATAM Pass|21": "2026-11-13T15:29:50.068942+00:00",
+  "passagem|LATAM Pass|21": "2026-12-05T00:32:29.586398+00:00",
   "passagem|Azul Fidelidade|94": "2026-11-13T19:07:34.551067+00:00",
   "passagem|Azul Fidelidade|13.950": "2026-11-13T19:59:11.251757+00:00",
   "passagem||10,3.699": "2026-11-13T20:48:21.208948+00:00",
@@ -506,7 +423,12 @@
   "transferencia|C6 Átomos|Azul Fidelidade|100|": "2026-12-04T17:55:33.232188+00:00",
   "passagem|Smiles|23": "2026-12-04T17:55:34.664054+00:00",
   "passagem|Smiles|36,5": "2026-12-04T17:55:36.935106+00:00",
-  "passagem|Azul Fidelidade|7,99": "2026-12-04T17:55:40.798611+00:00"
+  "passagem|Azul Fidelidade|7,99": "2026-12-04T17:55:40.798611+00:00",
+  "passagem|Smiles|6.500": "2026-12-05T00:32:27.806982+00:00",
+  "acumulo|Livelo||12.0|Magalu": "2026-12-05T00:32:28.880077+00:00",
+  "passagem|Azul Fidelidade|192,2.748": "2026-12-05T00:32:31.300145+00:00",
+  "passagem|Azul Fidelidade|7.120": "2026-12-05T00:32:31.992177+00:00",
+  "passagem|LATAM Pass|129": "2026-12-05T00:32:33.169017+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -597,6 +519,9 @@
   "Renner>Livelo": [
    12.0,
    10.0
+  ],
+  "Magalu>Livelo": [
+   12.0
   ]
  }
 }
