@@ -27,51 +27,6 @@
    "link": ""
   },
   {
-   "assinatura": "compra||||",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-02",
-   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 1º de dezembro de 2026",
-   "link": "https://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
-  },
-  {
-   "assinatura": "transferencia|Livelo|Azul Fidelidade|70|",
-   "categoria": "transferencia",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 70,
-   "desconto": 0,
-   "milheiro": 13.98,
-   "prazo": "",
-   "visto_em": "2026-12-02",
-   "titulo": "Transfira pontos Livelo + dinheiro para a Azul – milheiro a partir de R$ 13,98",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/livelo"
-  },
-  {
-   "assinatura": "clube||Smiles||",
-   "categoria": "clube",
-   "origens": [],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 15.52,
-   "prazo": "",
-   "visto_em": "2026-12-02",
-   "titulo": "Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000",
-   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja/"
-  },
-  {
    "assinatura": "transferencia||LATAM Pass|25|",
    "categoria": "transferencia",
    "origens": [],
