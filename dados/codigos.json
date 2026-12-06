@@ -1,5 +1,5 @@
 {
- "ultimo": 454,
+ "ultimo": 455,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -6823,6 +6823,18 @@
     "trechos": [
      "RAO-BSB"
     ]
+   }
+  },
+  {
+   "codigo": "RT-0455",
+   "enviado_em": "2026-12-06T13:26:13.423016+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
    }
   }
  ]
