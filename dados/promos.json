@@ -113,6 +113,21 @@
    "visto_em": "2026-12-06",
    "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 22,68",
    "link": "https://www.livelo.com.br/clube"
+  },
+  {
+   "assinatura": "clube||Smiles||",
+   "categoria": "clube",
+   "origens": [],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 13.07,
+   "prazo": "",
+   "visto_em": "2026-12-06",
+   "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
+   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
   }
  ],
  "vitrine": {
@@ -390,7 +405,8 @@
   "passagem|LATAM Pass|380": "2026-12-05T08:26:55.372418+00:00",
   "passagem|Azul Fidelidade,LATAM Pass|259,61": "2026-12-05T08:26:56.668880+00:00",
   "passagem|Smiles|5,6.600": "2026-12-05T17:23:19.610088+00:00",
-  "passagem||2.800": "2026-12-05T23:22:38.466290+00:00"
+  "passagem||2.800": "2026-12-05T23:22:38.466290+00:00",
+  "passagem||7.120": "2026-12-06T21:25:02.461064+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
