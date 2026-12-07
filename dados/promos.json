@@ -27,21 +27,6 @@
    "link": ""
   },
   {
-   "assinatura": "transferencia||LATAM Pass|25|",
-   "categoria": "transferencia",
-   "origens": [],
-   "destinos": [
-    "LATAM Pass"
-   ],
-   "bonus": 25,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-06",
-   "visto_em": "2026-12-03",
-   "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
-   "link": "https://latampass.latam.com/br/pt/promocoes/picpay-milhas-extras"
-  },
-  {
    "assinatura": "compra|||120|",
    "categoria": "compra",
    "origens": [],
@@ -98,21 +83,6 @@
    "visto_em": "2026-12-05",
    "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
    "link": "http://www.voeazul.com.br/br/pt/ofertas/c6?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
-  },
-  {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 22.68,
-   "prazo": "2026-12-06",
-   "visto_em": "2026-12-06",
-   "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 22,68",
-   "link": "https://www.livelo.com.br/clube"
   },
   {
    "assinatura": "clube||Smiles||",
