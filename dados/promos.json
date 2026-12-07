@@ -68,23 +68,6 @@
    "link": "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
   },
   {
-   "assinatura": "transferencia|C6 Átomos|Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [
-    "C6 Átomos"
-   ],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-07",
-   "visto_em": "2026-12-05",
-   "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
-   "link": "http://www.voeazul.com.br/br/pt/ofertas/c6?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
-  },
-  {
    "assinatura": "clube||Smiles||",
    "categoria": "clube",
    "origens": [],
@@ -98,6 +81,40 @@
    "visto_em": "2026-12-06",
    "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
    "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
+  },
+  {
+   "assinatura": "transferencia|C6 Átomos|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "C6 Átomos"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-07",
+   "visto_em": "2026-12-07",
+   "titulo": "Acaba hoje! Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+   "link": "http://www.voeazul.com.br/br/pt/ofertas/c6?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
+  },
+  {
+   "assinatura": "transferencia|Inter Loop|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "Inter Loop"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-07",
+   "titulo": "Receba até 100% de bônus na transferência de pontos do Inter Loop para o Azul Fidelidade",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/inter?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
   }
  ],
  "vitrine": {
@@ -376,7 +393,8 @@
   "passagem|Azul Fidelidade,LATAM Pass|259,61": "2026-12-05T08:26:56.668880+00:00",
   "passagem|Smiles|5,6.600": "2026-12-05T17:23:19.610088+00:00",
   "passagem||2.800": "2026-12-05T23:22:38.466290+00:00",
-  "passagem||7.120": "2026-12-06T21:25:02.461064+00:00"
+  "passagem||7.120": "2026-12-06T21:25:02.461064+00:00",
+  "transferencia|Inter Loop|Azul Fidelidade|100|": "2026-12-07T12:10:56.831662+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
