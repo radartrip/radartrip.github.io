@@ -202,7 +202,13 @@
   "https://pontospravoar.com/?p=154132",
   "https://pontospravoar.com/?p=154103",
   "https://pontospravoar.com/?p=151484",
-  "https://pontospravoar.com/?p=153993"
+  "https://pontospravoar.com/?p=153993",
+  "https://passageirodeprimeira.com/?p=590062",
+  "https://passageirodeprimeira.com/?p=590037",
+  "https://passageirodeprimeira.com/?p=589954",
+  "https://pontospravoar.com/?p=154290",
+  "https://pontospravoar.com/?p=154211",
+  "https://pontospravoar.com/?p=154154"
  ],
  "resgates": [
   {
@@ -1215,6 +1221,75 @@
    "post": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas/",
    "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
    "visto_em": "2026-12-08T01:57:10.958019+00:00"
+  },
+  {
+   "origem": "GYN",
+   "destino": "MCZ",
+   "origem_nome": "Goiânia",
+   "destino_nome": "Maceió",
+   "milhas": 15000,
+   "milhas_clube": 10500,
+   "data": "2027-03-30",
+   "datas_texto": "30 de março",
+   "cia": "",
+   "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=GYN&c[0].as=MCZ&c[0].std=03/30/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&utm_term=aon-marca_pontospravoar",
+   "datas_mes": [
+    "Março/2027: 30"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": 816,
+   "preco_origem": "estimativa: metade do ida e volta",
+   "milheiro": 54.4,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade/",
+   "titulo": "Alerta PPV! Voos para Maceió a partir de 8.400 pontos Azul Fidelidade",
+   "visto_em": "2026-12-08T23:52:42.205420+00:00"
+  },
+  {
+   "origem": "GYN",
+   "destino": "MCZ",
+   "origem_nome": "Goiânia",
+   "destino_nome": "Maceió",
+   "milhas": 15000,
+   "milhas_clube": 10500,
+   "data": "2027-04-04",
+   "datas_texto": "4 de abril",
+   "cia": "",
+   "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=GYN&c[0].as=MCZ&c[0].std=05/04/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&utm_term=aon-marca_pontospravoar",
+   "datas_mes": [
+    "Abril/2027: 4"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": 816,
+   "preco_origem": "estimativa: metade do ida e volta",
+   "milheiro": 54.4,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade/",
+   "titulo": "Alerta PPV! Voos para Maceió a partir de 8.400 pontos Azul Fidelidade",
+   "visto_em": "2026-12-08T23:52:42.205435+00:00"
+  },
+  {
+   "origem": "GYN",
+   "destino": "CWB",
+   "origem_nome": "Goiânia",
+   "destino_nome": "Curitiba",
+   "milhas": 21600,
+   "milhas_clube": 20500,
+   "data": "2027-04-17",
+   "datas_texto": "17 de abril",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1807974000000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=GYN&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=CWB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Abril/2027: 17"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-viaje-pelo-brasil-a-partir-de-5-900-milhas-smiles/",
+   "titulo": "Alerta PPV! Viaje pelo Brasil a partir de 5.900 milhas Smiles",
+   "visto_em": "2026-12-08T23:52:43.562595+00:00"
   }
  ]
 }

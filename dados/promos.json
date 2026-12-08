@@ -89,23 +89,6 @@
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-sicredi-12-2026"
   },
   {
-   "assinatura": "transferencia|Itaú|Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [
-    "Itaú"
-   ],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-08",
-   "titulo": "Transfira pontos do Itaú para o Azul Fidelidade e ganhe até 100% de bônus",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/itau?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
-  },
-  {
    "assinatura": "compra|||45|",
    "categoria": "compra",
    "origens": [],
@@ -145,6 +128,38 @@
    "visto_em": "2026-12-08",
    "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 7 de dezembro de 2026",
    "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
+  },
+  {
+   "assinatura": "transferencia||Azul Fidelidade|120|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 120,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-15",
+   "visto_em": "2026-12-08",
+   "titulo": "Voltou! Azul Fidelidade oferece até 120% de bônus nas transferências do Premmia",
+   "link": "http://www.voeazul.com.br/br/pt/ofertas/premmia?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
+  },
+  {
+   "assinatura": "transferencia|Itaú|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "Itaú"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-08",
+   "visto_em": "2026-12-08",
+   "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Itaú",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/itau?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
   }
  ],
  "vitrine": {
@@ -176,7 +191,7 @@
   "passagem|Azul Fidelidade|4.200": "2026-12-01T18:40:32.818750+00:00",
   "passagem|Azul Fidelidade|15,189": "2026-11-05T19:50:26.755850+00:00",
   "passagem|Smiles|29.500": "2026-11-05T20:37:23.515167+00:00",
-  "transferencia||Azul Fidelidade|120|": "2026-11-23T19:54:11.684194+00:00",
+  "transferencia||Azul Fidelidade|120|": "2026-12-08T23:52:45.273801+00:00",
   "passagem|LATAM Pass|66": "2026-11-06T12:34:04.057089+00:00",
   "passagem|Azul Fidelidade|15,4": "2026-11-06T13:50:42.281550+00:00",
   "acumulo|XP||0|": "2026-11-06T13:50:43.168828+00:00",
@@ -428,7 +443,12 @@
   "transferencia|Sicredi|Smiles|70|": "2026-12-08T01:57:14.326762+00:00",
   "passagem|Smiles|35.500": "2026-12-08T01:57:16.566768+00:00",
   "passagem||4.000": "2026-12-08T01:57:17.921722+00:00",
-  "passagem|Smiles|77": "2026-12-08T01:57:19.020063+00:00"
+  "passagem|Smiles|77": "2026-12-08T01:57:19.020063+00:00",
+  "passagem|Smiles|5.900": "2026-12-08T23:52:44.223185+00:00",
+  "passagem|Azul Fidelidade|8.400": "2026-12-08T23:52:47.263007+00:00",
+  "passagem|LATAM Pass|4.152": "2026-12-08T23:52:48.267377+00:00",
+  "passagem|LATAM Pass|43": "2026-12-08T23:52:48.935682+00:00",
+  "passagem|Smiles|29,5": "2026-12-08T23:52:49.919493+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
