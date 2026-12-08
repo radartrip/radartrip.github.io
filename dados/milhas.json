@@ -197,7 +197,12 @@
   "https://passageirodeprimeira.com/?p=587979",
   "https://passageirodeprimeira.com/?p=589178",
   "https://pontospravoar.com/?p=153899",
-  "https://pontospravoar.com/?p=153950"
+  "https://pontospravoar.com/?p=153950",
+  "https://passageirodeprimeira.com/?p=589762",
+  "https://pontospravoar.com/?p=154132",
+  "https://pontospravoar.com/?p=154103",
+  "https://pontospravoar.com/?p=151484",
+  "https://pontospravoar.com/?p=153993"
  ],
  "resgates": [
   {
@@ -1141,6 +1146,75 @@
    "post": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
    "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
    "visto_em": "2026-12-05T23:22:37.902025+00:00"
+  },
+  {
+   "origem": "CGH",
+   "destino": "BSB",
+   "origem_nome": "São Paulo",
+   "destino_nome": "Brasília",
+   "milhas": 5000,
+   "milhas_clube": null,
+   "data": "2027-02-02",
+   "datas_texto": "2 de fevereiro",
+   "cia": "",
+   "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=CGH&c[0].as=BSB&c[0].std=02/02/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&emcid=F-mRZNMlrnF",
+   "datas_mes": [
+    "Fevereiro/2027: 2"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-passagens-brasil-2800-pontos-azul-fidelidade-taxas/",
+   "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 2.800 pontos Azul Fidelidade + taxas",
+   "visto_em": "2026-12-08T01:57:09.771623+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "PTY",
+   "origem_nome": "Brasília",
+   "destino_nome": "Cidade do Panamá",
+   "milhas": 52000,
+   "milhas_clube": 48700,
+   "data": "2027-08-28",
+   "datas_texto": "28 de agosto",
+   "cia": "COPA",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ALL&children=0&departureDate=1819465200000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=congenere&segments=1&tripType=2&originAirport=BSB&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=PTY&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Agosto/2027: 28"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas/",
+   "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
+   "visto_em": "2026-12-08T01:57:10.958003+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "MIA",
+   "origem_nome": "Brasília",
+   "destino_nome": "Miami",
+   "milhas": 90000,
+   "milhas_clube": 84900,
+   "data": "2027-09-21",
+   "datas_texto": "21 de setembro",
+   "cia": "Avianca",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1821538800000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=BSB&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=MIA&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Setembro/2027: 21"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas/",
+   "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
+   "visto_em": "2026-12-08T01:57:10.958019+00:00"
   }
  ]
 }
