@@ -160,6 +160,21 @@
    "visto_em": "2026-12-10",
    "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 9 de dezembro de 2026",
    "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
+  },
+  {
+   "assinatura": "transferencia||Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-10",
+   "titulo": "Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/banrisul"
   }
  ],
  "vitrine": {
@@ -455,7 +470,9 @@
   "passagem||3.655": "2026-12-10T00:02:57.787712+00:00",
   "passagem||1.901": "2026-12-10T00:02:58.669820+00:00",
   "passagem||1.620": "2026-12-10T00:03:00.654286+00:00",
-  "passagem|LATAM Pass|3.332": "2026-12-10T00:03:03.823852+00:00"
+  "passagem|LATAM Pass|3.332": "2026-12-10T00:03:03.823852+00:00",
+  "transferencia||Azul Fidelidade|100|": "2026-12-10T14:25:26.698865+00:00",
+  "acumulo|Livelo||10.0|O Boticário": "2026-12-10T14:25:28.413303+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -493,6 +510,8 @@
    16.0,
    25.0,
    18.0,
+   16.0,
+   16.0,
    16.0,
    16.0
   ],
@@ -552,6 +571,9 @@
   ],
   "Magalu>Livelo": [
    12.0
+  ],
+  "O Boticário>Livelo": [
+   10.0
   ]
  }
 }
