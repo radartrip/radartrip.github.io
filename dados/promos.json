@@ -83,23 +83,6 @@
    "link": "http://www.voeazul.com.br/br/pt/ofertas/premmia?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
   },
   {
-   "assinatura": "transferencia|Esfera|Smiles|80|",
-   "categoria": "transferencia",
-   "origens": [
-    "Esfera"
-   ],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 80,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-11",
-   "visto_em": "2026-12-10",
-   "titulo": "Smiles oferece até 80% de bônus na transferência de pontos de parceiros + 77,5% OFF na compra de milhas",
-   "link": "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
-  },
-  {
    "assinatura": "transferencia|Livelo|Smiles|80|",
    "categoria": "transferencia",
    "origens": [
@@ -117,23 +100,6 @@
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
   },
   {
-   "assinatura": "transferencia|Inter Loop|Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [
-    "Inter Loop"
-   ],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-10",
-   "visto_em": "2026-12-10",
-   "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/inter?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
-  },
-  {
    "assinatura": "clube|Livelo|||",
    "categoria": "clube",
    "origens": [
@@ -149,17 +115,36 @@
    "link": "https://www.livelo.com.br/clube"
   },
   {
-   "assinatura": "compra||||",
-   "categoria": "compra",
+   "assinatura": "transferencia||LATAM Pass|25|",
+   "categoria": "transferencia",
    "origens": [],
-   "destinos": [],
-   "bonus": 0,
+   "destinos": [
+    "LATAM Pass"
+   ],
+   "bonus": 25,
    "desconto": 0,
    "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-10",
-   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 9 de dezembro de 2026",
-   "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
+   "prazo": "2026-12-11",
+   "visto_em": "2026-12-11",
+   "titulo": "Só hoje! LATAM Pass oferece 25% de bônus nas transferências do Porto Bank",
+   "link": "https://latampass.latam.com/br/pt/promocoes/portobank-milhas-extras"
+  },
+  {
+   "assinatura": "transferencia|Esfera|Smiles|80|",
+   "categoria": "transferencia",
+   "origens": [
+    "Esfera"
+   ],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 80,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-11",
+   "visto_em": "2026-12-11",
+   "titulo": "Prorrogou! Smiles oferece até 80% de bônus nas transferências + 77,5% de desconto na compra de milhas",
+   "link": "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
   },
   {
    "assinatura": "transferencia||Azul Fidelidade|100|",
@@ -171,15 +156,28 @@
    "bonus": 100,
    "desconto": 0,
    "milheiro": null,
+   "prazo": "2026-12-12",
+   "visto_em": "2026-12-11",
+   "titulo": "Azul Fidelidade e Alloyal com até 100% de bônus na transferência de pontos",
+   "link": "http://www.voeazul.com.br/br/pt/ofertas/alloyal"
+  },
+  {
+   "assinatura": "compra||||",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": null,
    "prazo": "",
-   "visto_em": "2026-12-10",
-   "titulo": "Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/banrisul"
+   "visto_em": "2026-12-11",
+   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 10 de dezembro de 2026",
+   "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
   }
  ],
  "vitrine": {
   "transferencia|Livelo|Azul Fidelidade|130|": "2026-11-03T17:09:31.008585+00:00",
-  "transferencia||LATAM Pass|25|": "2026-11-25T11:50:44.344695+00:00",
+  "transferencia||LATAM Pass|25|": "2026-12-11T07:13:29.900441+00:00",
   "clube|Livelo|||": "2026-12-10T00:03:01.822108+00:00",
   "transferencia|Livelo|Azul Fidelidade|100|": "2026-12-02T13:51:08.130163+00:00",
   "compra|Livelo||56|": "2026-12-04T17:55:35.952749+00:00",
@@ -472,7 +470,13 @@
   "passagem||1.620": "2026-12-10T00:03:00.654286+00:00",
   "passagem|LATAM Pass|3.332": "2026-12-10T00:03:03.823852+00:00",
   "transferencia||Azul Fidelidade|100|": "2026-12-10T14:25:26.698865+00:00",
-  "acumulo|Livelo||10.0|O Boticário": "2026-12-10T14:25:28.413303+00:00"
+  "acumulo|Livelo||10.0|O Boticário": "2026-12-10T14:25:28.413303+00:00",
+  "passagem|Smiles|15,5.800": "2026-12-11T07:13:31.834170+00:00",
+  "passagem||2.579": "2026-12-11T07:13:33.816820+00:00",
+  "passagem|Smiles|15,47": "2026-12-11T07:13:34.890929+00:00",
+  "passagem|Smiles|100,6.500": "2026-12-11T07:13:36.014688+00:00",
+  "passagem|Azul Fidelidade|1.142": "2026-12-11T07:13:37.352293+00:00",
+  "passagem|Azul Fidelidade,LATAM Pass|320": "2026-12-11T07:13:38.658450+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",

@@ -213,7 +213,12 @@
   "https://pontospravoar.com/?p=154456",
   "https://pontospravoar.com/?p=147803",
   "https://pontospravoar.com/?p=154425",
-  "https://pontospravoar.com/?p=154334"
+  "https://pontospravoar.com/?p=154334",
+  "https://passageirodeprimeira.com/?p=590691",
+  "https://passageirodeprimeira.com/?p=590730",
+  "https://passageirodeprimeira.com/?p=590625",
+  "https://pontospravoar.com/?p=154639",
+  "https://pontospravoar.com/?p=154593"
  ],
  "resgates": [
   {
@@ -1318,6 +1323,75 @@
    "post": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-internacionais-a-partir-de-28-mil-milhas-smiles/",
    "titulo": "Alerta PPV! Confira oportunidades de emissões internacionais a partir de 28 mil milhas Smiles",
    "visto_em": "2026-12-10T00:02:43.769343+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "THE",
+   "origem_nome": "Brasília",
+   "destino_nome": "Teresina",
+   "milhas": 16700,
+   "milhas_clube": 16200,
+   "data": "2027-03-31",
+   "datas_texto": "31 de março",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1806505200000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=BSB&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=THE&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Março/2027: 31"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-confira-15-oportunidades-de-emissoes-nacionais-a-partir-de-5-800-milhas-smiles/",
+   "titulo": "Alerta PPV! Confira 15 oportunidades de emissões nacionais a partir de 5.800 milhas Smiles",
+   "visto_em": "2026-12-11T07:13:28.489370+00:00"
+  },
+  {
+   "origem": "CGH",
+   "destino": "GYN",
+   "origem_nome": "São Paulo",
+   "destino_nome": "Goiânia",
+   "milhas": 10700,
+   "milhas_clube": 10300,
+   "data": "2027-01-22",
+   "datas_texto": "22 de janeiro",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1800630000000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=CGH&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=GYN&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Janeiro/2027: 22"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": 507,
+   "preco_origem": "mesmo mês",
+   "milheiro": 47.38,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-confira-15-oportunidades-de-emissoes-nacionais-a-partir-de-5-800-milhas-smiles/",
+   "titulo": "Alerta PPV! Confira 15 oportunidades de emissões nacionais a partir de 5.800 milhas Smiles",
+   "visto_em": "2026-12-11T07:13:28.489389+00:00"
+  },
+  {
+   "origem": "CGB",
+   "destino": "GYN",
+   "origem_nome": "Cuiabá",
+   "destino_nome": "Goiânia",
+   "milhas": 15500,
+   "milhas_clube": 14800,
+   "data": "2027-04-29",
+   "datas_texto": "29 de abril",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1809010800000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=CGB&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=GYN&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Abril/2027: 29"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-confira-15-oportunidades-de-emissoes-nacionais-a-partir-de-5-800-milhas-smiles/",
+   "titulo": "Alerta PPV! Confira 15 oportunidades de emissões nacionais a partir de 5.800 milhas Smiles",
+   "visto_em": "2026-12-11T07:13:28.489392+00:00"
   }
  ]
 }
