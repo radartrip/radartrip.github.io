@@ -1,19 +1,6 @@
 {
  "ativas": [
   {
-   "assinatura": "compra|||100|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-11",
-   "visto_em": "2026-11-29",
-   "titulo": "IHG Rewards oferece até 100% de bônus na compra de pontos",
-   "link": ""
-  },
-  {
    "assinatura": "compra|||80|",
    "categoria": "compra",
    "origens": [],
@@ -53,21 +40,6 @@
    "link": ""
   },
   {
-   "assinatura": "compra||Smiles|350|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 350,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-08",
-   "titulo": "Smiles oferece até 350% de bônus na compra de milhas para assinantes do Clube",
-   "link": "https://www.smiles.com.br/portal/campanhas/comprademilhas-350-20261207"
-  },
-  {
    "assinatura": "transferencia||Azul Fidelidade|120|",
    "categoria": "transferencia",
    "origens": [],
@@ -100,53 +72,6 @@
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
   },
   {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 22.45,
-   "prazo": "",
-   "visto_em": "2026-12-10",
-   "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 22,45",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
-   "assinatura": "transferencia||LATAM Pass|25|",
-   "categoria": "transferencia",
-   "origens": [],
-   "destinos": [
-    "LATAM Pass"
-   ],
-   "bonus": 25,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-11",
-   "visto_em": "2026-12-11",
-   "titulo": "Só hoje! LATAM Pass oferece 25% de bônus nas transferências do Porto Bank",
-   "link": "https://latampass.latam.com/br/pt/promocoes/portobank-milhas-extras"
-  },
-  {
-   "assinatura": "transferencia|Esfera|Smiles|80|",
-   "categoria": "transferencia",
-   "origens": [
-    "Esfera"
-   ],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 80,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-11",
-   "visto_em": "2026-12-11",
-   "titulo": "Prorrogou! Smiles oferece até 80% de bônus nas transferências + 77,5% de desconto na compra de milhas",
-   "link": "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
-  },
-  {
    "assinatura": "transferencia||Azul Fidelidade|100|",
    "categoria": "transferencia",
    "origens": [],
@@ -162,6 +87,102 @@
    "link": "http://www.voeazul.com.br/br/pt/ofertas/alloyal"
   },
   {
+   "assinatura": "transferencia|Caixa|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "Caixa"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-12",
+   "titulo": "Transfira pontos do Uau Caixa com até 100% de bônus para o Azul Fidelidade",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/caixa"
+  },
+  {
+   "assinatura": "transferencia||LATAM Pass|50|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "LATAM Pass"
+   ],
+   "bonus": 50,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-12",
+   "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia – CPM a partir de R$ 25,67",
+   "link": "https://latampass.latam.com/br/pt/parceiros/premmia"
+  },
+  {
+   "assinatura": "transferencia|Caixa|Smiles|80|",
+   "categoria": "transferencia",
+   "origens": [
+    "Caixa"
+   ],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 80,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-13",
+   "visto_em": "2026-12-12",
+   "titulo": "Smiles oferece até 80% de bônus nas transferências do Uau CAIXA",
+   "link": "https://www.smiles.com.br/portal/campanhas/bancos-caixa-12-2026"
+  },
+  {
+   "assinatura": "transferencia|Esfera|Smiles|80|",
+   "categoria": "transferencia",
+   "origens": [
+    "Esfera"
+   ],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 80,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-12",
+   "visto_em": "2026-12-12",
+   "titulo": "Último dia! Smiles oferece até 80% de bônus nas transferências com parceiros",
+   "link": "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 22.45,
+   "prazo": "2026-12-12",
+   "visto_em": "2026-12-12",
+   "titulo": "Último dia para receber 24 mil pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 22,45",
+   "link": "https://www.livelo.com.br/clube"
+  },
+  {
+   "assinatura": "compra||Smiles|350|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 350,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-12",
+   "titulo": "Ganhe até 350% de bônus na compra de milhas Smiles",
+   "link": "https://www.smiles.com.br/portal/campanhas/comprademilhas-350-20261207"
+  },
+  {
    "assinatura": "compra||||",
    "categoria": "compra",
    "origens": [],
@@ -170,8 +191,8 @@
    "desconto": 0,
    "milheiro": null,
    "prazo": "",
-   "visto_em": "2026-12-11",
-   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 10 de dezembro de 2026",
+   "visto_em": "2026-12-12",
+   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 11 de dezembro de 2026",
    "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
   }
  ],
@@ -476,7 +497,18 @@
   "passagem|Smiles|15,47": "2026-12-11T07:13:34.890929+00:00",
   "passagem|Smiles|100,6.500": "2026-12-11T07:13:36.014688+00:00",
   "passagem|Azul Fidelidade|1.142": "2026-12-11T07:13:37.352293+00:00",
-  "passagem|Azul Fidelidade,LATAM Pass|320": "2026-12-11T07:13:38.658450+00:00"
+  "passagem|Azul Fidelidade,LATAM Pass|320": "2026-12-11T07:13:38.658450+00:00",
+  "transferencia|Caixa|Azul Fidelidade|100|": "2026-12-12T00:31:42.049413+00:00",
+  "transferencia||LATAM Pass|50|": "2026-12-12T00:31:43.716065+00:00",
+  "passagem|LATAM Pass|4.602": "2026-12-12T00:31:44.350733+00:00",
+  "transferencia|Caixa|Smiles|80|": "2026-12-12T00:31:45.506291+00:00",
+  "passagem|Smiles|27": "2026-12-12T00:31:46.155486+00:00",
+  "acumulo|||0|": "2026-12-12T00:31:48.554162+00:00",
+  "passagem|LATAM Pass|3.797": "2026-12-12T00:31:49.867990+00:00",
+  "passagem|Azul Fidelidade,LATAM Pass|12.12,293": "2026-12-12T00:31:51.899622+00:00",
+  "passagem|Azul Fidelidade|3.670": "2026-12-12T00:31:52.584896+00:00",
+  "passagem|Smiles|63": "2026-12-12T00:31:53.664205+00:00",
+  "passagem||707": "2026-12-12T00:31:55.078429+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -578,6 +610,9 @@
   ],
   "O Boticário>Livelo": [
    10.0
+  ],
+  "Shopee>LATAM Pass": [
+   2.0
   ]
  }
 }

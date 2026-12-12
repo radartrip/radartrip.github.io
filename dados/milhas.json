@@ -218,7 +218,12 @@
   "https://passageirodeprimeira.com/?p=590730",
   "https://passageirodeprimeira.com/?p=590625",
   "https://pontospravoar.com/?p=154639",
-  "https://pontospravoar.com/?p=154593"
+  "https://pontospravoar.com/?p=154593",
+  "https://passageirodeprimeira.com/?p=591112",
+  "https://passageirodeprimeira.com/?p=591031",
+  "https://pontospravoar.com/?p=154856",
+  "https://pontospravoar.com/?p=154817",
+  "https://pontospravoar.com/?p=154803"
  ],
  "resgates": [
   {
@@ -1392,6 +1397,51 @@
    "post": "https://pontospravoar.com/alerta-ppv-confira-15-oportunidades-de-emissoes-nacionais-a-partir-de-5-800-milhas-smiles/",
    "titulo": "Alerta PPV! Confira 15 oportunidades de emissões nacionais a partir de 5.800 milhas Smiles",
    "visto_em": "2026-12-11T07:13:28.489392+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "RAO",
+   "origem_nome": "Brasília",
+   "destino_nome": "Ribeirão Preto",
+   "milhas": 4602,
+   "milhas_clube": null,
+   "data": "",
+   "datas_texto": "",
+   "cia": "",
+   "reserva": "",
+   "ambos_sentidos": true,
+   "formato": "texto",
+   "programa": "LATAM Pass",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
+   "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
+   "visto_em": "2026-12-12T00:31:39.032640+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "AEP",
+   "origem_nome": "Brasília",
+   "destino_nome": "Buenos Aires",
+   "milhas": 39000,
+   "milhas_clube": 36500,
+   "data": "2026-12-27",
+   "datas_texto": "10 de janeiro",
+   "cia": "GOL",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ALL&children=0&departureDate=1798340400000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=FLN&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=EZE&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Janeiro/2027: 10"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": 1289,
+   "preco_origem": "mesmo mês",
+   "milheiro": 33.05,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles/",
+   "titulo": "Alerta PPV! Passagens para a Argentina a partir de 27 mil milhas Smiles",
+   "visto_em": "2026-12-12T00:31:39.876249+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ultimo": 505,
+ "ultimo": 518,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -7598,6 +7598,211 @@
    "ida": "2027-05-07",
    "volta": "2027-05-14",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20FLN%20on%202027-05-07%20through%202027-05-14"
+  },
+  {
+   "codigo": "RT-0506",
+   "enviado_em": "2026-12-12T00:31:42.044196+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
+   "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "Azul Fidelidade",
+     "Caixa"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0507",
+   "enviado_em": "2026-12-12T00:31:43.710982+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia – CPM a partir de R$ 25,67",
+   "link": "https://passageirodeprimeira.com/latam-pass-oferece-50-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2567/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0508",
+   "enviado_em": "2026-12-12T00:31:44.345661+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
+   "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": [
+     "BSB-RAO"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0509",
+   "enviado_em": "2026-12-12T00:31:45.501380+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "Smiles oferece até 80% de bônus nas transferências do Uau CAIXA",
+   "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "Caixa",
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0510",
+   "enviado_em": "2026-12-12T00:31:46.150515+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Passagens para a Argentina a partir de 27 mil milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": [
+     "BSB-AEP"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0511",
+   "enviado_em": "2026-12-12T00:31:48.549210+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Etihad Guest e World of Hyatt ampliam parceria com acúmulo duplo",
+   "link": "https://passageirodeprimeira.com/etihad-guest-e-world-of-hyatt-ampliam-parceria-com-acumulo-duplo/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0512",
+   "enviado_em": "2026-12-12T00:31:49.863011+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Europa com a Latam! Voos diretos para Lisboa, Madri, Roma e mais destinos a partir de R$ 3.797 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0513",
+   "enviado_em": "2026-12-12T00:31:51.894609+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Promo 12.12! Data dupla tem passagens nacionais a partir de R$ 293 ida e volta com Azul, Gol e Latam",
+   "link": "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0514",
+   "enviado_em": "2026-12-12T00:31:52.579831+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Azul Fidelidade tem voos para Porto Alegre a partir de 3.670 pontos",
+   "link": "https://pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0515",
+   "enviado_em": "2026-12-12T00:31:53.659194+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0516",
+   "enviado_em": "2026-12-12T00:31:55.073346+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Jeri bom demais! Voos diretos para Jericoacoara a partir de R$ 707 ida e volta saindo de várias cidades",
+   "link": "https://www.melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0517",
+   "enviado_em": "2026-12-12T00:31:56.527117+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Voe em dezembro! Cupom exclusivo de 10% OFF em voos na Gol – inclusive para semana de Natal e Ano Novo",
+   "link": "https://www.melhoresdestinos.com.br/promocao/desconto-voos-dezembro-gol-10-off-cupom",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "Passagem em dinheiro",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0518",
+   "enviado_em": "2026-12-12T00:32:18.944522+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
   }
  ]
 }
