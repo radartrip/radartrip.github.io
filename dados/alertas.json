@@ -1,5 +1,137 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=591122",
+  "titulo": "5 voos nacionais a partir de 5 mil milhas Smiles",
+  "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Pensando em viajar, mas ainda não conseguiu decidir um destino? Nesta matéria, sugerimos 5 opções de resgates de voos a partir de 5.100 milhas Smiles por trecho.",
+  "categorias": [
+   "Promoções",
+   "Passagens Aéreas"
+  ],
+  "data": "2026-12-12T12:00:19+00:00",
+  "nacional": true,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "Smiles"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem|Smiles|5",
+  "escopo": "nacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-12T15:05:45.637249+00:00",
+  "trechos_total": 0,
+  "resgates": [],
+  "link_oficial": "https://www.smiles.com.br/home",
+  "codigo": "RT-0519"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=591161",
+  "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
+  "link": "https://passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Neste sábado, a Livelo está oferecendo até 12 pontos por real gasto na Beleza na Web, Coffee++ e mais parceiros. As ofertas são válidas somente hoje (12). Confira!",
+  "categorias": [
+   "Promoções",
+   "Compre e pontue"
+  ],
+  "data": "2026-12-12T13:15:57+00:00",
+  "pontos_por_real": 12.0,
+  "parceiro": "",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [
+   "Livelo"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo|Livelo||12.0|",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-12T15:05:45.635616+00:00",
+  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=154879",
+  "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
+  "link": "https://pontospravoar.com/12-12-livelo-aproveite-ofertas-ate-30-pontos-real-lojas-parceiras/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "A Livelo está com novas oportunidades para quem deseja turbinar o saldo de pontos por meio das compras online. Desta vez, os clientes podem acumular até 30 pontos por real gasto em mais de 90 lojas parceiras. Confira a relação de estabelecimentos participantes, veja as condições de cada oferta e aproveite para ganhar pontos extras…",
+  "categorias": [
+   "Acumulando Milhas",
+   "Livelo",
+   "Programas de Fidelidade",
+   "Promoções",
+   "ACÚMULO DE PONTOS",
+   "livelo"
+  ],
+  "data": "2026-12-12T14:00:14+00:00",
+  "pontos_por_real": 30.0,
+  "parceiro": "",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [
+   "Livelo"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo|Livelo||30.0|",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-12T15:05:45.713600+00:00",
+  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=590955",
+  "titulo": "Último dia para ganhar até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
+  "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "O Itaú está oferecendo uma pontuação bônus turbinada na adesão do cartão dos cartões Azul Itaú Visa Infinite, Azul Itaú Mastercard Skyline ou Azul Itaú Platinum. Na oferta, que é válida até hoje (12), é possível ganhar até 80.000 pontos bônus ao cumprir a meta de gastos.",
+  "categorias": [
+   "Promoções",
+   "Bancos e Cartões"
+  ],
+  "data": "2026-12-12T14:30:42+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [
+   "Itaú"
+  ],
+  "programas_destino": [
+   "Azul Fidelidade"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-12",
+  "repostagem": true,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-12T15:05:45.632713+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=590967",
   "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
   "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/",
@@ -13142,163 +13274,5 @@
   "motivos": [],
   "visto_em": "2026-11-27T19:28:06.747026+00:00",
   "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=152239",
-  "titulo": "Alerta de pasagens PPV: Trechos internacionais a partir de 14.960 milhas LATAM Pass",
-  "link": "https://pontospravoar.com/alerta-pasagens-ppv-trechos-internacionais-14960-milhas-latam-pass/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Que tal aproveitar esta Black Friday para planejar sua próxima viagem internacional usando milhas LATAM Pass? O alerta de passagens PPV traz novas oportunidades pelo LATAM Pass, com passagens para diferentes destinos na América do Sul, Caribe e Estados Unidos, a partir de 14 mil milhas + taxas. Confira as opções selecionadas e aproveite para…",
-  "categorias": [
-   "Emissões com Pontos",
-   "LATAM Pass",
-   "Programas de Fidelidade",
-   "ALERTAS DE EMISSÕES",
-   "Emissão com Milhas"
-  ],
-  "data": "2026-11-27T17:30:31+00:00",
-  "nacional": false,
-  "categoria": "passagem",
-  "programas_origem": [],
-  "programas_destino": [
-   "LATAM Pass"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "passagem|LATAM Pass|14.960",
-  "escopo": "internacional",
-  "tipo": "Passagem com milhas",
-  "prioridade": "alta",
-  "motivos": [
-   "LATAM Pass de GYN/BSB",
-   "resgate de GYN/BSB"
-  ],
-  "visto_em": "2026-11-27T18:15:23.057317+00:00",
-  "trechos_total": 10,
-  "resgates": [
-   {
-    "origem": "BSB",
-    "destino": "MVD",
-    "origem_nome": "Brasília",
-    "destino_nome": "Montevidéu",
-    "milhas": 25930,
-    "milhas_clube": null,
-    "data": "2027-01-23",
-    "datas_texto": "23 de janeiro",
-    "cia": "",
-    "reserva": "https://www.latamairlines.com/br/pt/oferta-voos/?origin=BSB&outbound=2027-01-23&destination=MVD&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=true&sort=RECOMMENDED&utm_source=pontos-para-voar&utm_medium=affiliate&utm_campaign=br_ltm_pontos-para-voar_affiliate_tkt_aon_conv_lower&utm_content=aberta_articulo_20261126_latam-friday",
-    "datas_mes": [
-     "Janeiro/2027: 23"
-    ],
-    "programa": "LATAM Pass",
-    "preco_dinheiro": 854,
-    "preco_origem": "LATAM ao vivo",
-    "milheiro": 32.93,
-    "veredito": "milhas"
-   }
-  ],
-  "codigo": "RT-0320"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=586189",
-  "titulo": "Livelo oferece 30% de desconto no resgate de passagens em Classe Executiva",
-  "link": "https://passageirodeprimeira.com/livelo-oferece-30-de-desconto-no-resgate-de-passagens-em-classe-executiva-4/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A Livelo lançou uma promoção imperdível com até 30% de desconto no resgate de passagens em Classe Executiva para assinantes do Clube Livelo, válida até domingo (29). Utilize o código \"EXECUTIVA30\" para garantir o desconto e aproveite essa oportunidade de viajar com mais conforto. Lembre-se que as taxas são cobradas à parte e a oferta está sujeita à disponibilidade.",
-  "categorias": [
-   "Promoções",
-   "Passagens Aéreas"
-  ],
-  "data": "2026-11-27T17:37:24+00:00",
-  "nacional": false,
-  "categoria": "clube",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 30,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "clube|Livelo||30|",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-27T18:15:22.980473+00:00",
-  "fora_vitrine": "clube sem milheiro informado"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=581885",
-  "titulo": "Resgate produtos no Shopping Azul com até 80% de desconto",
-  "link": "https://passageirodeprimeira.com/resgate-produtos-shopping-azul-com-ate-80-desconto/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "O Azul Fidelidade está com uma no Shopping Azul, que oferece condições especiais para resgatar produtos usando pontos ou pontos + dinheiro. A promoção é válida até segunda (30) e conta com produtos chegando a 80% de desconto. Confira!",
-  "categorias": [
-   "Promoções",
-   "Compre e pontue"
-  ],
-  "data": "2026-11-27T17:57:20+00:00",
-  "pontos_por_real": 0,
-  "parceiro": "",
-  "acumulo_forte_texto": false,
-  "nacional": false,
-  "categoria": "acumulo",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 80,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "acumulo||Azul Fidelidade|80|",
-  "tipo": "Acúmulo de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-27T18:15:22.979683+00:00",
-  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
- },
- {
-  "id": "https://pontospravoar.com/?p=152070",
-  "titulo": "Azul Friday! Azul Fidelidade oferece até 14 pontos por real gasto no Magalu",
-  "link": "https://pontospravoar.com/azul-friday-azul-fidelidade-oferece-ate-14-pontos-real-gasto-magalu/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Está de olho em algum produto para comprar nesta Black Friday? Então vale a pena conferir a nova campanha do Azul Fidelidade, em parceria com o Magalu, que oferece até 14 pontos por real gasto em categorias selecionadas. A promoção é válida até 30 de novembro e é uma ótima oportunidade para turbinar seu saldo…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Azul Fidelidade",
-   "Black Friday",
-   "Programas de Fidelidade",
-   "Promoções",
-   "azul fidelidade",
-   "Azul Friday",
-   "MAGALU"
-  ],
-  "data": "2026-11-27T18:00:33+00:00",
-  "pontos_por_real": 14.0,
-  "parceiro": "Magalu",
-  "acumulo_forte_texto": false,
-  "nacional": false,
-  "categoria": "acumulo",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-11-30",
-  "repostagem": false,
-  "assinatura": "acumulo||Azul Fidelidade|14.0|Magalu",
-  "tipo": "Acúmulo de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-11-27T18:15:23.056317+00:00",
-  "fora_vitrine": "repetição de promoção já enviada"
  }
 ]

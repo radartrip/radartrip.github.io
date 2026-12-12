@@ -1,5 +1,5 @@
 {
- "ultimo": 518,
+ "ultimo": 521,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -7795,6 +7795,46 @@
   {
    "codigo": "RT-0518",
    "enviado_em": "2026-12-12T00:32:18.944522+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0519",
+   "enviado_em": "2026-12-12T15:05:47.682549+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "5 voos nacionais a partir de 5 mil milhas Smiles",
+   "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0520",
+   "enviado_em": "2026-12-12T15:06:09.319207+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-FOR",
+   "preco": 1264,
+   "media": 1523,
+   "ida": "2027-03-02",
+   "volta": "2027-03-09",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20FOR%20on%202027-03-02%20through%202027-03-09"
+  },
+  {
+   "codigo": "RT-0521",
+   "enviado_em": "2026-12-12T15:06:09.985037+00:00",
    "canal": true,
    "tipo": "Resumo diário",
    "titulo": "Radar do dia",
