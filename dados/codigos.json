@@ -1,5 +1,5 @@
 {
- "ultimo": 524,
+ "ultimo": 526,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -7889,6 +7889,30 @@
     "programas": [
      "LATAM Pass"
     ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0525",
+   "enviado_em": "2026-12-13T20:54:29.689900+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-FLN",
+   "preco": 437,
+   "media": 577,
+   "ida": "2027-05-07",
+   "volta": "2027-05-14",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20FLN%20on%202027-05-07%20through%202027-05-14"
+  },
+  {
+   "codigo": "RT-0526",
+   "enviado_em": "2026-12-13T20:54:30.210796+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
     "trechos": []
    }
   }

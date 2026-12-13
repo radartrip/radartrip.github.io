@@ -162,6 +162,21 @@
    "visto_em": "2026-12-13",
    "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium – CPM a partir de R$ 24,55",
    "link": "https://www.livelo.com.br/clube"
+  },
+  {
+   "assinatura": "transferencia||Azul Fidelidade|70|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 70,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-13",
+   "titulo": "Veja quatro promoções que terminam hoje no Azul Fidelidade",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/banrisul"
   }
  ],
  "vitrine": {
@@ -587,6 +602,7 @@
    2.0
   ],
   "Polishop>Smiles": [
+   17.0,
    17.0
   ]
  }
