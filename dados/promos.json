@@ -72,21 +72,6 @@
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
   },
   {
-   "assinatura": "transferencia||Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-12",
-   "visto_em": "2026-12-11",
-   "titulo": "Azul Fidelidade e Alloyal com até 100% de bônus na transferência de pontos",
-   "link": "http://www.voeazul.com.br/br/pt/ofertas/alloyal"
-  },
-  {
    "assinatura": "transferencia|Caixa|Azul Fidelidade|100|",
    "categoria": "transferencia",
    "origens": [
@@ -136,38 +121,6 @@
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-caixa-12-2026"
   },
   {
-   "assinatura": "transferencia|Esfera|Smiles|80|",
-   "categoria": "transferencia",
-   "origens": [
-    "Esfera"
-   ],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 80,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-12",
-   "visto_em": "2026-12-12",
-   "titulo": "Último dia! Smiles oferece até 80% de bônus nas transferências com parceiros",
-   "link": "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
-  },
-  {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 22.45,
-   "prazo": "2026-12-12",
-   "visto_em": "2026-12-12",
-   "titulo": "Último dia para receber 24 mil pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 22,45",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
    "assinatura": "compra||Smiles|350|",
    "categoria": "compra",
    "origens": [],
@@ -194,6 +147,21 @@
    "visto_em": "2026-12-12",
    "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 11 de dezembro de 2026",
    "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 24.55,
+   "prazo": "",
+   "visto_em": "2026-12-13",
+   "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium – CPM a partir de R$ 24,55",
+   "link": "https://www.livelo.com.br/clube"
   }
  ],
  "vitrine": {
@@ -509,7 +477,10 @@
   "passagem|Azul Fidelidade|3.670": "2026-12-12T00:31:52.584896+00:00",
   "passagem|Smiles|63": "2026-12-12T00:31:53.664205+00:00",
   "passagem||707": "2026-12-12T00:31:55.078429+00:00",
-  "passagem|Smiles|5": "2026-12-12T15:05:47.687656+00:00"
+  "passagem|Smiles|5": "2026-12-12T15:05:47.687656+00:00",
+  "acumulo||Smiles|17.0|Polishop": "2026-12-13T05:57:23.830324+00:00",
+  "passagem|LATAM Pass|12,6.383": "2026-12-13T05:57:25.302729+00:00",
+  "passagem|LATAM Pass|162": "2026-12-13T05:57:26.388462+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -614,6 +585,9 @@
   ],
   "Shopee>LATAM Pass": [
    2.0
+  ],
+  "Polishop>Smiles": [
+   17.0
   ]
  }
 }

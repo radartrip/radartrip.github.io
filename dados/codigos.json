@@ -1,5 +1,5 @@
 {
- "ultimo": 521,
+ "ultimo": 524,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -7841,6 +7841,54 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0522",
+   "enviado_em": "2026-12-13T05:57:23.825275+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "12.12! Ganhe até 17 milhas por real gasto no Shopping Smiles",
+   "link": "https://pontospravoar.com/12-12-ganhe-ate-17-milhas-real-gasto-shopping-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0523",
+   "enviado_em": "2026-12-13T05:57:25.297604+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
+   "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0524",
+   "enviado_em": "2026-12-13T05:57:26.383315+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de disponibilidade! Classe Executiva da Delta para o EUA a partir de 162 mil milhas LATAM Pass + taxas",
+   "link": "https://passageirodeprimeira.com/alerta-de-disponibilidade-classe-executiva-da-delta-para-o-eua-a-partir-de-162-mil-milhas-latam-pass-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
     "trechos": []
    }
   }
