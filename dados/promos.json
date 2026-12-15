@@ -102,34 +102,6 @@
    "link": "https://www.smiles.com.br/portal/campanhas/comprademilhas-350-20261207"
   },
   {
-   "assinatura": "compra||||",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-12",
-   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 11 de dezembro de 2026",
-   "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
-  },
-  {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 24.55,
-   "prazo": "",
-   "visto_em": "2026-12-13",
-   "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium – CPM a partir de R$ 24,55",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
    "assinatura": "transferencia||Azul Fidelidade|70|",
    "categoria": "transferencia",
    "origens": [],
@@ -143,6 +115,128 @@
    "visto_em": "2026-12-13",
    "titulo": "Veja quatro promoções que terminam hoje no Azul Fidelidade",
    "link": "https://www.voeazul.com.br/br/pt/ofertas/banrisul"
+  },
+  {
+   "assinatura": "transferencia||Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-15",
+   "titulo": "Novidade! Azul Fidelidade e PicPay anunciam parceria e estreiam com até 100% de bônus na transferência",
+   "link": "http://www.voeazul.com.br/br/pt/programa-fidelidade/bancos-e-cartoes/picpay"
+  },
+  {
+   "assinatura": "transferencia|Itaú|Smiles|80|",
+   "categoria": "transferencia",
+   "origens": [
+    "Itaú"
+   ],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 80,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-16",
+   "visto_em": "2026-12-15",
+   "titulo": "Smiles e Itaú com até 80% de bônus na transferência de pontos",
+   "link": "http://www.smiles.com.br/portal/campanhas/bancos-itau-12-2026"
+  },
+  {
+   "assinatura": "transferencia|Nubank|LATAM Pass|35|",
+   "categoria": "transferencia",
+   "origens": [
+    "Nubank"
+   ],
+   "destinos": [
+    "LATAM Pass"
+   ],
+   "bonus": 35,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-15",
+   "titulo": "É cliente Nubank Ultravioleta? Ative o Modo LATAM Pass e ganhe 35% de bônus na primeira transferência",
+   "link": "https://latampass.latam.com/br/pt/promocoes/modo-latam-pass-ativacao"
+  },
+  {
+   "assinatura": "compra|Livelo||10|",
+   "categoria": "compra",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 10,
+   "desconto": 55,
+   "milheiro": 28.06,
+   "prazo": "",
+   "visto_em": "2026-12-15",
+   "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus – milheiro a partir de R$ 28,06",
+   "link": "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 25.2,
+   "prazo": "",
+   "visto_em": "2026-12-15",
+   "titulo": "Receba até 90.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 25,20",
+   "link": "https://www.livelo.com.br/clube"
+  },
+  {
+   "assinatura": "clube||Azul Fidelidade|100|",
+   "categoria": "clube",
+   "origens": [],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": 15.48,
+   "prazo": "",
+   "visto_em": "2026-12-15",
+   "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul – Milheiro a partir de R$ 15,48",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/upgrade-clube"
+  },
+  {
+   "assinatura": "clube||Smiles||",
+   "categoria": "clube",
+   "origens": [],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 13.07,
+   "prazo": "2026-12-31",
+   "visto_em": "2026-12-15",
+   "titulo": "Milheiro Smiles a partir de R$ 13,07 assinando o Clube 1.000 por 6 meses",
+   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
+  },
+  {
+   "assinatura": "compra||||",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-15",
+   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 14 de dezembro de 2026",
+   "link": "https://www.livelo.com.br/juntar-pontos/parceiros/bradesco-consorcios/BCS"
   }
  ],
  "vitrine": {
@@ -159,7 +253,7 @@
   "passagem|Azul Fidelidade|3.520": "2026-11-04T16:04:10.852921+00:00",
   "passagem|Azul Fidelidade|77,918": "2026-11-04T16:04:11.473177+00:00",
   "passagem|Azul Fidelidade|17.800": "2026-11-04T17:32:58.040891+00:00",
-  "clube||Smiles||": "2026-11-27T15:13:19.627864+00:00",
+  "clube||Smiles||": "2026-12-15T06:54:03.849873+00:00",
   "passagem|Azul Fidelidade|10,130": "2026-11-04T18:32:11.910067+00:00",
   "passagem|Smiles|8.000": "2026-11-04T19:39:50.882966+00:00",
   "passagem||2.048,600": "2026-11-04T19:39:51.339410+00:00",
@@ -461,7 +555,15 @@
   "passagem|Smiles|5": "2026-12-12T15:05:47.687656+00:00",
   "acumulo||Smiles|17.0|Polishop": "2026-12-13T05:57:23.830324+00:00",
   "passagem|LATAM Pass|12,6.383": "2026-12-13T05:57:25.302729+00:00",
-  "passagem|LATAM Pass|162": "2026-12-13T05:57:26.388462+00:00"
+  "passagem|LATAM Pass|162": "2026-12-13T05:57:26.388462+00:00",
+  "transferencia|Itaú|Smiles|80|": "2026-12-15T06:53:53.169963+00:00",
+  "compra|Livelo||10|": "2026-12-15T06:53:54.461475+00:00",
+  "passagem|Smiles|6.700": "2026-12-15T06:53:55.107455+00:00",
+  "transferencia|Nubank|LATAM Pass|35|": "2026-12-15T06:53:58.237315+00:00",
+  "passagem|LATAM Pass|161": "2026-12-15T06:54:00.387103+00:00",
+  "acumulo||Azul Fidelidade|18.0|Natura": "2026-12-15T06:54:01.709772+00:00",
+  "clube||Azul Fidelidade|100|": "2026-12-15T06:54:02.792983+00:00",
+  "acumulo||Azul Fidelidade|22.0|Natura": "2026-12-15T06:54:04.948741+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -524,7 +626,9 @@
   "Natura>Azul Fidelidade": [
    24.0,
    24.0,
-   20.0
+   20.0,
+   18.0,
+   22.0
   ],
   "Renner>Azul Fidelidade": [
    12.0,

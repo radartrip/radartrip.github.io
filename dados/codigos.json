@@ -1,5 +1,5 @@
 {
- "ultimo": 527,
+ "ultimo": 537,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -7933,6 +7933,171 @@
     "trechos": [
      "GYN-RIO"
     ]
+   }
+  },
+  {
+   "codigo": "RT-0528",
+   "enviado_em": "2026-12-15T06:53:53.164511+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "Smiles e Itaú com até 80% de bônus na transferência de pontos",
+   "link": "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "Itaú",
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0529",
+   "enviado_em": "2026-12-15T06:53:54.456118+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Por poucas horas! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
+   "link": "https://pontospravoar.com/por-poucas-horas-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "compra",
+    "programas": [
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0530",
+   "enviado_em": "2026-12-15T06:53:55.102148+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta passagens PPV! Emissões na Smiles a partir de 6.700 milhas + taxas",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-emissoes-smiles-6700-milhas-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": [
+     "BSB-THE",
+     "CGH-GYN"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0531",
+   "enviado_em": "2026-12-15T06:53:57.097976+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "LATAM inicia venda de passagens para voos entre Brasília e Jericoacoara",
+   "link": "https://pontospravoar.com/latam-inicia-venda-de-passagens-para-voos-entre-brasilia-e-jericoacoara/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "Passagem em dinheiro",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0532",
+   "enviado_em": "2026-12-15T06:53:58.232079+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "É cliente Nubank Ultravioleta? Ative o Modo LATAM Pass e ganhe 35% de bônus na primeira transferência",
+   "link": "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "LATAM Pass",
+     "Nubank"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0533",
+   "enviado_em": "2026-12-15T06:54:00.382047+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Alerta de Passagens PPV: voos pelo Brasil a partir de R$ 161",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0534",
+   "enviado_em": "2026-12-15T06:54:01.704634+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Azul Fidelidade e Natura: receba até 18 pontos por real gasto",
+   "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-18-pontos-real-gasto/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0535",
+   "enviado_em": "2026-12-15T06:54:02.787908+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul – Milheiro a partir de R$ 15,48",
+   "link": "https://passageirodeprimeira.com/ganhe-ate-100-de-bonus-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1548/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "clube",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0536",
+   "enviado_em": "2026-12-15T06:54:03.844776+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Milheiro Smiles a partir de R$ 13,07 assinando o Clube 1.000 por 6 meses",
+   "link": "https://passageirodeprimeira.com/milheiro-smiles-a-partir-de-r-1307-assinando-o-clube-1-000-por-6-meses/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "clube",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0537",
+   "enviado_em": "2026-12-15T06:54:04.943576+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Azul Fidelidade oferece até 22 pontos por real gasto na Insider e Natura",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-22-pontos-por-real-gasto-insider-natura/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
    }
   }
  ]
