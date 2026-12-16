@@ -87,21 +87,6 @@
    "link": "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
   },
   {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 25.2,
-   "prazo": "",
-   "visto_em": "2026-12-15",
-   "titulo": "Receba até 90.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 25,20",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
    "assinatura": "clube||Azul Fidelidade|100|",
    "categoria": "clube",
    "origens": [],
@@ -130,21 +115,6 @@
    "visto_em": "2026-12-15",
    "titulo": "Milheiro Smiles a partir de R$ 13,07 assinando o Clube 1.000 por 6 meses",
    "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
-  },
-  {
-   "assinatura": "transferencia||Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-16",
-   "visto_em": "2026-12-16",
-   "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/porto"
   },
   {
    "assinatura": "transferencia|Nubank|LATAM Pass|35|",
@@ -190,6 +160,54 @@
    "visto_em": "2026-12-16",
    "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 15 de dezembro de 2026",
    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/bradesco-consorcios/BCS"
+  },
+  {
+   "assinatura": "transferencia|Esfera,Livelo|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "Livelo",
+    "Esfera"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-16",
+   "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
+   "link": "http://www.voeazul.com.br/br/pt/ofertas/bancos?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
+  },
+  {
+   "assinatura": "transferencia||Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-16",
+   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
+   "link": "https://www.voeazul.com.br/br/pt/ofertas/bancos"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 25.2,
+   "prazo": "2026-12-16",
+   "visto_em": "2026-12-16",
+   "titulo": "Último dia para receber até 90.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 25,20",
+   "link": "https://www.livelo.com.br/clube"
   }
  ],
  "vitrine": {
@@ -517,7 +535,8 @@
   "acumulo||Azul Fidelidade|18.0|Natura": "2026-12-15T06:54:01.709772+00:00",
   "clube||Azul Fidelidade|100|": "2026-12-15T06:54:02.792983+00:00",
   "acumulo||Azul Fidelidade|22.0|Natura": "2026-12-15T06:54:04.948741+00:00",
-  "passagem|Smiles|119": "2026-12-16T02:45:19.247607+00:00"
+  "passagem|Smiles|119": "2026-12-16T02:45:19.247607+00:00",
+  "transferencia|Esfera,Livelo|Azul Fidelidade|100|": "2026-12-16T13:53:28.601269+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -529,7 +548,9 @@
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|90|>>Azul Fidelidade": "2026-11-16T16:32:17.025438+00:00",
   "clube|Livelo|||>>transferencia|Livelo|Smiles|80|>>Smiles": "2026-11-27T03:04:42.819751+00:00",
   "compra|Livelo|||>>transferencia|Livelo|Smiles|80|>>Smiles": "2026-11-27T04:14:02.007569+00:00",
-  "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|70|>>Azul Fidelidade": "2026-12-02T16:05:26.155675+00:00"
+  "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|70|>>Azul Fidelidade": "2026-12-02T16:05:26.155675+00:00",
+  "compra|Livelo||10|>>transferencia|Esfera,Livelo|Azul Fidelidade|100|>>Azul Fidelidade": "2026-12-16T13:53:31.238487+00:00",
+  "clube|Livelo|||>>transferencia|Esfera,Livelo|Azul Fidelidade|100|>>Azul Fidelidade": "2026-12-16T13:53:31.818528+00:00"
  },
  "acumulo": {
   "Magalu>Azul Fidelidade": [
