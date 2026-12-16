@@ -1,5 +1,5 @@
 {
- "ultimo": 545,
+ "ultimo": 551,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8219,6 +8219,106 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0546",
+   "enviado_em": "2026-12-16T21:59:55.319714+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
+   "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "Esfera",
+     "Santander",
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0547",
+   "enviado_em": "2026-12-16T21:59:56.694022+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Azul tem passagens nacionais a partir de R$ 63 ou 4.750 pontos + taxas",
+   "link": "https://passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0548",
+   "enviado_em": "2026-12-16T21:59:57.137353+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de passagens PPV: viaje para o exterior a partir de 27.500 milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0549",
+   "enviado_em": "2026-12-16T21:59:57.979913+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Trecho para Miami a partir de 89 mil pontos Azul ou R$ 1.184 + taxas",
+   "link": "https://passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0550",
+   "enviado_em": "2026-12-16T21:59:58.431169+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
+   "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0551",
+   "enviado_em": "2026-12-16T22:00:02.570550+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas",
+   "link": "https://passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
     "trechos": []
    }
   }
