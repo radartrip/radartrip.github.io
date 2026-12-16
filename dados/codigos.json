@@ -1,5 +1,5 @@
 {
- "ultimo": 537,
+ "ultimo": 541,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8097,6 +8097,66 @@
     "programas": [
      "Azul Fidelidade"
     ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0538",
+   "enviado_em": "2026-12-16T02:45:17.730266+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "Smiles e BB Empresas: transfira pontos com até 70% de bônus",
+   "link": "https://pontospravoar.com/smiles-bb-empresas-transfira-pontos-ate-70-porcento-bonus/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0539",
+   "enviado_em": "2026-12-16T02:45:19.209908+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0540",
+   "enviado_em": "2026-12-16T02:45:19.928285+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Viaje pelo Brasil: passagens na Smiles a partir de 8.000 milhas + taxas",
+   "link": "https://pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0541",
+   "enviado_em": "2026-12-16T02:46:19.288613+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
     "trechos": []
    }
   }
