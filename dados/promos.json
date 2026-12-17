@@ -40,38 +40,6 @@
    "link": ""
   },
   {
-   "assinatura": "transferencia||Azul Fidelidade|70|",
-   "categoria": "transferencia",
-   "origens": [],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 70,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-13",
-   "titulo": "Veja quatro promoções que terminam hoje no Azul Fidelidade",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/banrisul"
-  },
-  {
-   "assinatura": "transferencia|Itaú|Smiles|80|",
-   "categoria": "transferencia",
-   "origens": [
-    "Itaú"
-   ],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 80,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-16",
-   "visto_em": "2026-12-15",
-   "titulo": "Smiles e Itaú com até 80% de bônus na transferência de pontos",
-   "link": "http://www.smiles.com.br/portal/campanhas/bancos-itau-12-2026"
-  },
-  {
    "assinatura": "compra|Livelo||10|",
    "categoria": "compra",
    "origens": [
@@ -195,21 +163,6 @@
    "link": "https://www.voeazul.com.br/br/pt/ofertas/bancos"
   },
   {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 25.2,
-   "prazo": "2026-12-16",
-   "visto_em": "2026-12-16",
-   "titulo": "Último dia para receber até 90.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 25,20",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
    "assinatura": "transferencia|Esfera,Santander|Smiles|80|",
    "categoria": "transferencia",
    "origens": [
@@ -226,23 +179,6 @@
    "visto_em": "2026-12-16",
    "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-esfera-12-2026"
-  },
-  {
-   "assinatura": "transferencia|Esfera|Smiles|80|",
-   "categoria": "transferencia",
-   "origens": [
-    "Esfera"
-   ],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 80,
-   "desconto": 0,
-   "milheiro": 15.04,
-   "prazo": "2026-12-16",
-   "visto_em": "2026-12-16",
-   "titulo": "Transfira pontos Esfera para a Smiles usando pontos + dinheiro – milheiro Smiles a partir de R$ 15,04",
-   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
   }
  ],
  "vitrine": {
