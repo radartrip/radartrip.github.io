@@ -1,5 +1,5 @@
 {
- "ultimo": 553,
+ "ultimo": 556,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8345,6 +8345,50 @@
    "ida": "2027-03-31",
    "volta": "2027-04-06",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BPS%20on%202027-03-31%20through%202027-04-06"
+  },
+  {
+   "codigo": "RT-0554",
+   "enviado_em": "2026-12-17T15:15:59.582256+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Voe para Madri por R$ 2.023,42 + taxas o trecho pela Livelo – confira o passo a passo",
+   "link": "https://passageirodeprimeira.com/ida-volta-para-madri-por-r-2-02342-taxas-trecho-pela-livelo-confira-passo-a-passo/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0555",
+   "enviado_em": "2026-12-17T15:16:00.622771+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu e Renner",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-11-pontos-por-real-gasto-magalu-renner/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0556",
+   "enviado_em": "2026-12-17T15:16:12.747487+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
   }
  ]
 }
