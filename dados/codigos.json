@@ -1,5 +1,5 @@
 {
- "ultimo": 559,
+ "ultimo": 561,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8435,6 +8435,36 @@
     "programas": [
      "Azul Fidelidade",
      "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0560",
+   "enviado_em": "2026-12-17T23:17:58.292991+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Muito bom! Qatar Airways tem passagens em Classe Executiva para Turquia a partir de R$ 6.773 o trecho",
+   "link": "https://passageirodeprimeira.com/muito-bom-qatar-airways-tem-passagens-em-classe-executiva-para-turquia-a-partir-de-r-6-773/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0561",
+   "enviado_em": "2026-12-17T23:17:58.956925+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de passagens PPV! Encontre voos nacionais a partir de 7.800 milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-encontre-voos-nacionais-7800-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
     ],
     "trechos": []
    }

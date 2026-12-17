@@ -117,19 +117,6 @@
    "link": "https://www.smiles.com.br/portal/campanhas/orangefriday-bancos-bbpj-11-2026"
   },
   {
-   "assinatura": "compra||||",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-16",
-   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 15 de dezembro de 2026",
-   "link": "https://www.livelo.com.br/juntar-pontos/parceiros/bradesco-consorcios/BCS"
-  },
-  {
    "assinatura": "transferencia|Esfera,Livelo|Azul Fidelidade|100|",
    "categoria": "transferencia",
    "origens": [
@@ -146,21 +133,6 @@
    "visto_em": "2026-12-16",
    "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
    "link": "http://www.voeazul.com.br/br/pt/ofertas/bancos?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
-  },
-  {
-   "assinatura": "transferencia||Azul Fidelidade|100|",
-   "categoria": "transferencia",
-   "origens": [],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-16",
-   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
-   "link": "https://www.voeazul.com.br/br/pt/ofertas/bancos"
   },
   {
    "assinatura": "transferencia|Esfera,Santander|Smiles|80|",
@@ -196,6 +168,49 @@
    "visto_em": "2026-12-17",
    "titulo": "Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-17-12-2026"
+  },
+  {
+   "assinatura": "transferencia||Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-17",
+   "visto_em": "2026-12-17",
+   "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos PicPay",
+   "link": "http://www.voeazul.com.br/br/pt/ofertas/picpay"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 21.55,
+   "prazo": "",
+   "visto_em": "2026-12-17",
+   "titulo": "Só até 23h59! Receba 25.000 pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 21,55",
+   "link": "https://www.livelo.com.br/clube"
+  },
+  {
+   "assinatura": "compra||||",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-17",
+   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 17 de dezembro de 2026",
+   "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
   }
  ],
  "vitrine": {
@@ -534,7 +549,9 @@
   "acumulo||Azul Fidelidade|11.0|Magalu": "2026-12-17T15:16:00.628347+00:00",
   "passagem|LATAM Pass|3.628": "2026-12-17T19:51:40.745515+00:00",
   "passagem|Smiles|44": "2026-12-17T19:51:41.692379+00:00",
-  "passagem|Azul Fidelidade|36,479": "2026-12-17T19:51:42.915237+00:00"
+  "passagem|Azul Fidelidade|36,479": "2026-12-17T19:51:42.915237+00:00",
+  "passagem||6.773": "2026-12-17T23:17:58.299452+00:00",
+  "passagem|Smiles|7.800": "2026-12-17T23:17:58.963551+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",

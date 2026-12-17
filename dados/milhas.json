@@ -239,7 +239,9 @@
   "https://pontospravoar.com/?p=155515",
   "https://passageirodeprimeira.com/?p=592851",
   "https://passageirodeprimeira.com/?p=592836",
-  "https://pontospravoar.com/?p=155725"
+  "https://pontospravoar.com/?p=155725",
+  "https://pontospravoar.com/?p=155892",
+  "https://pontospravoar.com/?p=155816"
  ],
  "resgates": [
   {
@@ -1504,6 +1506,29 @@
    "post": "https://pontospravoar.com/alerta-passagens-ppv-emissoes-smiles-6700-milhas-taxas/",
    "titulo": "Alerta passagens PPV! Emissões na Smiles a partir de 6.700 milhas + taxas",
    "visto_em": "2026-12-15T06:53:50.641591+00:00"
+  },
+  {
+   "origem": "CGH",
+   "destino": "BSB",
+   "origem_nome": "São Paulo",
+   "destino_nome": "Brasília",
+   "milhas": 6000,
+   "milhas_clube": 4200,
+   "data": "2027-02-16",
+   "datas_texto": "16 de fevereiro",
+   "cia": "",
+   "reserva": "http://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=CGH&c[0].as=BSB&c[0].std=02/16/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&emcid=F-mRZNMlrnF&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Fevereiro/2027: 16"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": 277,
+   "preco_origem": "mesmo mês",
+   "milheiro": 46.17,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-resgate-passagens-azul-fidelidade-2800-pontos-taxas/",
+   "titulo": "Alerta PPV! Resgate passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
+   "visto_em": "2026-12-17T23:17:55.662931+00:00"
   }
  ]
 }

@@ -1,5 +1,313 @@
 [
  {
+  "id": "https://pontospravoar.com/?p=155765",
+  "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos PicPay",
+  "link": "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Hoje é o último dia para aproveitar a promoção em comemoração ao lançamento da parceria entre o Azul Fidelidade e o PicPay, em que é possível receber até 100% de bônus na transferência de pontos. Abaixo, confira os principais detalhes. Azul Fidelidade e PicPay com até 100% de bônus Para esta campanha, a bonificação está…",
+  "categorias": [
+   "Acumulando Milhas",
+   "Azul Fidelidade",
+   "Programas de Fidelidade",
+   "Promoções",
+   "azul fidelidade",
+   "PicPay"
+  ],
+  "data": "2026-12-17T21:30:04+00:00",
+  "nacional": false,
+  "categoria": "transferencia",
+  "programas_origem": [],
+  "programas_destino": [
+   "Azul Fidelidade"
+  ],
+  "bonus": 100,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-17",
+  "repostagem": true,
+  "assinatura": "transferencia||Azul Fidelidade|100|",
+  "tipo": "Transferência bonificada",
+  "prioridade": "alta",
+  "motivos": [
+   "bônus de 100%"
+  ],
+  "visto_em": "2026-12-17T23:17:54.619266+00:00",
+  "link_oficial": "http://www.voeazul.com.br/br/pt/ofertas/picpay",
+  "fora_vitrine": "repetição de promoção já enviada"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=155892",
+  "titulo": "Alerta PPV! Resgate passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
+  "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-azul-fidelidade-2800-pontos-taxas/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Na última edição do alerta de passagens PPV de hoje, nossa equipe reuniu oportunidades de trechos nacionais a partir de apenas 2.800 pontos + taxas. Abaixo, veja as disponibilidades e aproveite! Passagens nacionais com pontos Azul Fidelidade Atenção: A busca dessas emissões foi realizada no momento da produção do artigo, podendo haver alteração no valor…",
+  "categorias": [
+   "Azul Fidelidade",
+   "Emissões com Pontos",
+   "Programas de Fidelidade",
+   "azul fidelidade"
+  ],
+  "data": "2026-12-17T22:00:57+00:00",
+  "nacional": true,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "Azul Fidelidade"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem|Azul Fidelidade|2.800",
+  "escopo": "nacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "alta",
+  "motivos": [
+   "resgate de GYN/BSB"
+  ],
+  "visto_em": "2026-12-17T23:17:54.618677+00:00",
+  "trechos_total": 10,
+  "resgates": [
+   {
+    "origem": "CGH",
+    "destino": "BSB",
+    "origem_nome": "São Paulo",
+    "destino_nome": "Brasília",
+    "milhas": 6000,
+    "milhas_clube": 4200,
+    "data": "2027-02-16",
+    "datas_texto": "16 de fevereiro",
+    "cia": "",
+    "reserva": "http://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=CGH&c[0].as=BSB&c[0].std=02/16/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&emcid=F-mRZNMlrnF&utm_source=pontos_pra_voar&utm_medium=cpa",
+    "datas_mes": [
+     "Fevereiro/2027: 16"
+    ],
+    "programa": "Azul Fidelidade",
+    "preco_dinheiro": 277,
+    "preco_origem": "mesmo mês",
+    "milheiro": 46.17,
+    "veredito": "milhas"
+   }
+  ],
+  "fora_vitrine": "repetição de promoção já enviada"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=592920",
+  "titulo": "Termina amanhã: Cartão LATAM Pass Itaú oferece anuidade grátis com meta de gastos reduzida e até 40 mil pontos bônus",
+  "link": "https://passageirodeprimeira.com/termina-amanha-cartao-latam-pass-itau-oferece-anuidade-gratis-por-1-ano-com-meta-de-gastos-reduzida-e-ate-40-mil-pontos-bonus-na-adesao/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Muito bom! O cartão LATAM Pass Itaú oferece anuidade grátis por 1 ano com meta de gastos reduzida e até 40 mil pontos bônus na adesão. A promoção é válida até amanhã, dia 18, e a meta mensal para isenção é de apenas 25% da meta padrão.",
+  "categorias": [
+   "Promoções",
+   "Bancos e Cartões"
+  ],
+  "data": "2026-12-17T20:45:12+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [
+   "Itaú"
+  ],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-18",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-17T23:17:54.507960+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=592968",
+  "titulo": "Muito bom! Qatar Airways tem passagens em Classe Executiva para Turquia a partir de R$ 6.773 o trecho",
+  "link": "https://passageirodeprimeira.com/muito-bom-qatar-airways-tem-passagens-em-classe-executiva-para-turquia-a-partir-de-r-6-773/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Alerta de oportunidade! 🚨A Qatar Airways está oferecendo voos em Classe Executiva para Bodrum, na Turquia, a partir de R$ 6.773,21 o trecho.",
+  "categorias": [
+   "Promoções",
+   "Passagens Aéreas"
+  ],
+  "data": "2026-12-17T21:00:21+00:00",
+  "nacional": true,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem||6.773",
+  "escopo": "nacional",
+  "tipo": "Passagem em dinheiro",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-17T23:17:54.507385+00:00",
+  "link_oficial": "",
+  "codigo": "RT-0560"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=155816",
+  "titulo": "Alerta de passagens PPV! Encontre voos nacionais a partir de 7.800 milhas Smiles",
+  "link": "https://pontospravoar.com/alerta-passagens-ppv-encontre-voos-nacionais-7800-milhas-smiles/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "A quinta-feira chega com novas oportunidades para quem deseja viajar pelo Brasil usando milhas! No alerta de passagens PPV de hoje, nossa equipe encontrou emissões nacionais a partir de 7.800 milhas Smiles + taxas. Confira os destinos, consulte as datas disponíveis e aproveite para planejar sua próxima viagem! Passagens nacionais com milhas Smiles Atenção: A…",
+  "categorias": [
+   "Emissões com Pontos",
+   "Programas de Fidelidade",
+   "Publicidade",
+   "Smiles",
+   "PUBLICIDADE"
+  ],
+  "data": "2026-12-17T21:00:27+00:00",
+  "nacional": true,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [
+   "Smiles"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem|Smiles|7.800",
+  "escopo": "nacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-17T23:17:54.620052+00:00",
+  "trechos_total": 10,
+  "resgates": [],
+  "link_oficial": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ALL&children=0&departureDate=1799895600000&infants=0&isElegible=false&isFlexibleDateChecked=true&returnDate=1800586799000&searchType=g3&segments=1&tripType=1&originAirport=CGH&destinationAirport=RAO&novo-resultado-voos=true",
+  "codigo": "RT-0561"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=592989",
+  "titulo": "Só até 23h59! Receba 25.000 pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 21,55",
+  "link": "https://passageirodeprimeira.com/so-ate-23h59-receba-25-000-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2155/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Oportunidade para quem ainda não é assinante do Clube Livelo 💳 Em uma nova oferta, o programa está oferecendo até 13.000 pontos bônus em novas assinaturas do Clube Essencial. Ao todo serão creditados 25.000 pontos no decorrer de 12 meses, gerando um milheiro a partir de R$ 21,55 - o que é bom! A campanha é válida até 23h59 de hoje (17) e contempla assinaturas mensais e anuais.",
+  "categorias": [
+   "Promoções",
+   "Clube de pontos"
+  ],
+  "data": "2026-12-17T21:20:24+00:00",
+  "nacional": false,
+  "categoria": "clube",
+  "programas_origem": [
+   "Livelo"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": 21.55,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "clube|Livelo|||",
+  "tipo": "Clube / compra de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-17T23:17:54.505618+00:00",
+  "link_oficial": "https://www.livelo.com.br/clube",
+  "fora_vitrine": "repetição de promoção já enviada"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=592917",
+  "titulo": "Até amanhã! Cartão Azul Itaú reduz meta de gastos para zerar anuidade e oferece até 40 mil pontos em novas adesões",
+  "link": "https://passageirodeprimeira.com/ate-amanha-cartao-azul-itau-reduz-meta-de-gastos-para-zerar-anuidade-e-oferece-ate-40-mil-pontos-em-novas-adesoes/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "[Oferta] Muito bom! O cartão Azul Itaú está com uma super promoção: isenção de anuidade por 1 ano com gastos a partir de R$ 1.000 mensais e até 40.000 pontos bônus para novas adesões. A oferta é válida até amanhã (18), então não perca!",
+  "categorias": [
+   "Promoções",
+   "Bancos e Cartões"
+  ],
+  "data": "2026-12-17T21:40:10+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [
+   "Itaú"
+  ],
+  "programas_destino": [
+   "Azul Fidelidade"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "2026-12-18",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-17T23:17:54.504227+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=155845",
+  "titulo": "Encontre ofertas com mais praticidade no Grupo de Promoções PPV",
+  "link": "https://pontospravoar.com/encontre-ofertas-mais-praticidade-grupo-promocoes-ppv/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Economizar pode ser mais simples quando as oportunidades chegam até você! No Grupo de Promoções PPV, nossa equipe seleciona ofertas de produtos, cupons e promoções para acumular milhas e envia tudo diretamente para o seu celular. O plano anual custa o equivalente a R$ 19,62 por mês. Confira os detalhes! Grupo de promoções Nos grupos…",
+  "categorias": [
+   "Grupos de WhatsApp",
+   "GRUPO DE PROMOÇÕES"
+  ],
+  "data": "2026-12-17T22:30:45+00:00",
+  "pontos_por_real": 0,
+  "parceiro": "",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo|||0|",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-17T23:17:54.617729+00:00",
+  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=155419",
+  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 17 de dezembro de 2026",
+  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-17-dezembro-2026/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Mais um dia de oportunidades para quem quer viajar pagando menos! Nossa equipe reuniu as principais novidades sobre pontos, milhas e viagens para você acompanhar tudo em mais um Radar PPV. Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Compra de pontos com desconto Compra de pontos com bônus…",
+  "categorias": [
+   "Radar PPV",
+   "RADAR PPV"
+  ],
+  "data": "2026-12-17T23:00:48+00:00",
+  "nacional": false,
+  "categoria": "compra",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "compra||||",
+  "tipo": "Clube / compra de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-17T23:17:54.614729+00:00",
+  "link_oficial": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB",
+  "fora_vitrine": "compra sem desconto/milheiro forte"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=592164",
   "titulo": "Qatar Airways lança serviço de bolos comemorativos para passageiros durante voos",
   "link": "https://passageirodeprimeira.com/qatar-airways-lanca-servico-de-bolos-comemorativos-para-passageiros-durante-voos/",
@@ -12839,299 +13147,5 @@
   "motivos": [],
   "visto_em": "2026-12-02T16:05:16.456669+00:00",
   "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=153205",
-  "titulo": "Voltou! Livelo oferece até 25 mil pontos na adesão ao Clube Essencial",
-  "link": "https://pontospravoar.com/voltou-livelo-oferece-ate-25-mil-pontos-adesao-clube-essencial/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Perdeu a última oferta? A Livelo está novamente com uma promoção de adesão ao Clube Essencial, permitindo que novos assinantes acumulem 25 mil pontos na modalidade anual ou 24 mil pontos na mensal. A campanha é válida somente até amanhã, 3 de dezembro. Confira os valores, as condições da oferta e nossa análise para saber se…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Livelo",
-   "Programas de Fidelidade",
-   "Promoções",
-   "Assinatura de Clube",
-   "CLUBE LIVELO",
-   "Clube Livelo Essencial",
-   "livelo"
-  ],
-  "data": "2026-12-02T15:00:27+00:00",
-  "nacional": false,
-  "categoria": "clube",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-12-03",
-  "repostagem": true,
-  "assinatura": "clube|Livelo|||",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-02T16:05:16.527916+00:00",
-  "fora_vitrine": "clube sem milheiro informado"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=586844",
-  "titulo": "Conheça os cartões de crédito e instituições financeiras vencedores do Prêmio Passageiro de Primeira 2026",
-  "link": "https://passageirodeprimeira.com/premio-2026-cartoes-de-credito-e-bancos/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "Saiu o resultado dos cartões de crédito e instituições financeiras do Prêmio Passageiro de Primeira 2026! Centurion, Azul Itaú, Sicredi Visa Infinite, Visa e Itaú repetiram a vitória, enquanto CAIXA Ícone, C6 Carbon, Nubank Ultravioleta e Revolut levaram troféus nesta edição.",
-  "categorias": [
-   "Notícias",
-   "Outros"
-  ],
-  "data": "2026-12-02T15:20:34+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [
-   "C6 Átomos",
-   "Itaú",
-   "Caixa",
-   "Nubank",
-   "Sicredi"
-  ],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Passagem em dinheiro",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-02T16:05:16.455848+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=587275",
-  "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
-  "link": "https://passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "O Natal está chegando e a Livelo oferece várias oportunidades para acumular pontos enquanto você faz suas compras. Aproveite as ofertas em lojas parceiras e considere usar um cartão de crédito que acumule pontos na Livelo para maximizar seus ganhos. Além disso, quem assinar o Clube Livelo pode receber até 300% de bônus, garantindo um acúmulo ainda mais vantajoso.",
-  "categorias": [
-   "Notícias",
-   "Publicidade"
-  ],
-  "data": "2026-12-02T16:00:40+00:00",
-  "nacional": false,
-  "categoria": "clube",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [],
-  "bonus": 300,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "clube|Livelo||300|",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-02T16:05:16.454570+00:00",
-  "fora_vitrine": "clube sem milheiro informado"
- },
- {
-  "id": "https://pontospravoar.com/?p=153186",
-  "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-  "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "O Azul Fidelidade lançou uma nova promoção em parceria com a Livelo, oferecendo até 100% de bônus nas transferências de pontos. A campanha é válida até o dia 4 de dezembro e é uma oportunidade para turbinar seu saldo de pontos e economizar nas próximas emissões de passagens aéreas. Confira as condições e saiba como…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Azul Fidelidade",
-   "Livelo",
-   "Programas de Fidelidade",
-   "Promoções",
-   "azul fidelidade",
-   "BÔNUS NA TRANSFERÊNCIA DE PONTOS",
-   "livelo"
-  ],
-  "data": "2026-12-02T12:01:27+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 100,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-12-04",
-  "repostagem": false,
-  "assinatura": "transferencia|Livelo|Azul Fidelidade|100|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "alta",
-  "motivos": [
-   "bônus de 100%"
-  ],
-  "visto_em": "2026-12-02T13:51:06.914237+00:00",
-  "link_oficial": "https://www.voeazul.com.br/br/pt/ofertas/livelo?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo",
-  "codigo": "RT-0412"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=588119",
-  "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "O Azul Fidelidade está oferecendo até 70% de bônus nas transferências da Livelo + até 30% por tempo de Clube. Para receber a bonificação máxima, é necessário ser assinante do Clube Azul com uma conta ativa.",
-  "categorias": [
-   "Promoções",
-   "Transferência de pontos"
-  ],
-  "data": "2026-12-02T12:16:17+00:00",
-  "nacional": false,
-  "categoria": "transferencia",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 100,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "transferencia|Livelo|Azul Fidelidade|100|",
-  "tipo": "Transferência bonificada",
-  "prioridade": "alta",
-  "motivos": [
-   "bônus de 100%"
-  ],
-  "visto_em": "2026-12-02T13:51:06.813882+00:00",
-  "link_oficial": "https://www.voeazul.com.br/br/pt/ofertas/livelo",
-  "fora_vitrine": "repetição de promoção já enviada"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=588071",
-  "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 21,55",
-  "link": "https://passageirodeprimeira.com/receba-ate-25-000-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2155/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "[Oferta] Muito bom! O Clube Livelo Essencial está oferecendo até 13.000 pontos bônus em novas assinaturas, totalizando até 25.000 pontos ao longo de 12 meses, com milheiro a partir de R$ 21,55. A promoção é válida até amanhã (3) e abrange planos mensais e anuais.",
-  "categorias": [
-   "Promoções",
-   "Clube de pontos"
-  ],
-  "data": "2026-12-02T12:00:55+00:00",
-  "nacional": false,
-  "categoria": "clube",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": 21.55,
-  "prazo": "2026-12-03",
-  "repostagem": false,
-  "assinatura": "clube|Livelo|||",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-02T13:51:06.814507+00:00",
-  "link_oficial": "https://www.livelo.com.br/clube",
-  "fora_vitrine": "repetição de promoção já enviada"
- },
- {
-  "id": "https://pontospravoar.com/?p=152954",
-  "titulo": "Aeroméxico lança stopover na Cidade do México",
-  "link": "https://pontospravoar.com/%e2%81%a0aeromexico-lanca-stopover-na-cidade-do-mexico/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "A Aeroméxico lançou o stopover na Cidade do México, que permite aos passageiros da companhia permanecer na capital por até sete dias antes de seguir viagem para outro destino. O produto já está à venda para voos internacionais, mas o benefício depende da tarifa e da classe de emissão das passagens. Aeroméxico passa permitir stopover…",
-  "categorias": [
-   "Aeromexico",
-   "Notícias",
-   "empresas aéreas",
-   "ROTAS INTERNACIONAIS",
-   "STOPOVER"
-  ],
-  "data": "2026-12-02T12:30:29+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-02T13:51:06.913701+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=588060",
-  "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
-  "link": "https://passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A Livelo está com uma promoção imperdível, oferecendo até 10 pontos por real gasto em parceiros como L’Occitane e Renner. As ofertas são válidas até dezembro de 2026, e você ainda pode ganhar até 300% de bônus ao assinar o Clube Livelo com o cupom 'PPCLUBE'. Não perca a chance de acumular muitos pontos!",
-  "categorias": [
-   "Promoções",
-   "Compre e pontue"
-  ],
-  "data": "2026-12-02T11:00:03+00:00",
-  "pontos_por_real": 10.0,
-  "parceiro": "Renner",
-  "acumulo_forte_texto": false,
-  "nacional": false,
-  "categoria": "acumulo",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [],
-  "bonus": 300,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "acumulo|Livelo||300|Renner",
-  "tipo": "Acúmulo de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-02T11:56:02.831562+00:00",
-  "link_oficial": "https://www.livelo.com.br/ofertas-clube",
-  "codigo": "RT-0410"
- },
- {
-  "id": "https://pontospravoar.com/?p=153183",
-  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 1º de dezembro de 2026",
-  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-primeiro-dezembro-2026/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Bem-vindo à primeira edição do Radar PPV do mês de dezembro. A seguir, veja todas as ofertas disponíveis no mundo dos pontos e milhas de hoje. Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Compra de pontos com desconto Compra de pontos com bônus Promoções de adesão de clubes…",
-  "categorias": [
-   "Radar PPV",
-   "RADAR PPV"
-  ],
-  "data": "2026-12-01T23:03:59+00:00",
-  "nacional": false,
-  "categoria": "compra",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "compra||||",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-02T00:16:22.768892+00:00",
-  "link_oficial": "https://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB",
-  "fora_vitrine": "compra sem desconto/milheiro forte"
  }
 ]
