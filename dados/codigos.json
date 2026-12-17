@@ -1,5 +1,5 @@
 {
- "ultimo": 556,
+ "ultimo": 559,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8387,6 +8387,55 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0557",
+   "enviado_em": "2026-12-17T19:51:40.740826+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "LATAM Pass: encontre passagens nacionais a partir de 3.628 milhas + taxas",
+   "link": "https://pontospravoar.com/latam-pass-encontre-passagens-nacionais-3628-milhas-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0558",
+   "enviado_em": "2026-12-17T19:51:41.687532+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Voe para Mendoza a partir de 44 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/voe-para-mendoza-a-partir-de-44-mil-milhas-smiles-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0559",
+   "enviado_em": "2026-12-17T19:51:42.910258+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Trecho para Santiago a partir de R$ 479 ou 36 mil pontos Azul + taxas",
+   "link": "https://passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "Livelo"
+    ],
     "trechos": []
    }
   }
