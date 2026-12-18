@@ -1,5 +1,5 @@
 {
- "ultimo": 577,
+ "ultimo": 579,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8704,6 +8704,38 @@
    "etiquetas": {
     "categoria": "passagem",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0578",
+   "enviado_em": "2026-12-18T23:41:04.218311+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Presente de Natal com pontos: ganhe até 15 pontos por real na Livelo",
+   "link": "https://pontospravoar.com/presente-natal-pontos-ganhe-ate-15-pontos-por-real-livelo/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0579",
+   "enviado_em": "2026-12-18T23:41:04.919678+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
     "trechos": []
    }
   }
