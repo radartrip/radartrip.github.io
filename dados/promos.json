@@ -211,6 +211,40 @@
    "visto_em": "2026-12-18",
    "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium – Milheiro a partir de R$ 24,55",
    "link": "https://www.livelo.com.br/clube"
+  },
+  {
+   "assinatura": "transferencia|Esfera|Azul Fidelidade|100|",
+   "categoria": "transferencia",
+   "origens": [
+    "Esfera"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 100,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-18",
+   "visto_em": "2026-12-18",
+   "titulo": "Acaba hoje! Azul Fidelidade oferece até 100% de bônus na transferência de parceiros",
+   "link": "http://www.voeazul.com.br/br/pt/ofertas/bancos?s_afili=afiliados_brv_azf_ppv_conteudo_uf_programas-fid_pass_afiliado_cpvnd_rspnsv_lp_pontospravoar_responsivo"
+  },
+  {
+   "assinatura": "transferencia|Livelo|Azul Fidelidade|70|",
+   "categoria": "transferencia",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [
+    "Azul Fidelidade"
+   ],
+   "bonus": 70,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-18",
+   "titulo": "Hotel da Universal em Orlando com diárias a partir de R$ 711 ou 53 mil pontos Azul",
+   "link": "https://www.livelo.com.br/clube"
   }
  ],
  "vitrine": {
@@ -555,7 +589,14 @@
   "passagem||6.525": "2026-12-18T15:32:41.011225+00:00",
   "passagem||1.829,3.029": "2026-12-18T15:32:42.252708+00:00",
   "passagem||3.565": "2026-12-18T15:32:43.503565+00:00",
-  "acumulo||Azul Fidelidade|11.0|Renner": "2026-12-18T15:32:45.189913+00:00"
+  "acumulo||Azul Fidelidade|11.0|Renner": "2026-12-18T15:32:45.189913+00:00",
+  "transferencia|Esfera|Azul Fidelidade|100|": "2026-12-18T20:03:16.213120+00:00",
+  "passagem|Smiles|43.800": "2026-12-18T20:03:18.859954+00:00",
+  "passagem||1.850": "2026-12-18T20:03:20.007686+00:00",
+  "passagem||2.061": "2026-12-18T20:03:22.027264+00:00",
+  "passagem|LATAM Pass|173": "2026-12-18T20:03:23.195982+00:00",
+  "passagem||3.451": "2026-12-18T20:03:26.721780+00:00",
+  "passagem||2027,366": "2026-12-18T20:03:28.967811+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",

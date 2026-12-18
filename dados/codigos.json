@@ -1,5 +1,5 @@
 {
- "ultimo": 568,
+ "ultimo": 577,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8564,6 +8564,145 @@
    "titulo": "Radar do dia",
    "etiquetas": {
     "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0569",
+   "enviado_em": "2026-12-18T20:03:16.206655+00:00",
+   "canal": true,
+   "tipo": "Transferência bonificada",
+   "titulo": "Acaba hoje! Azul Fidelidade oferece até 100% de bônus na transferência de parceiros",
+   "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "transferencia",
+    "programas": [
+     "Azul Fidelidade",
+     "Esfera"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0570",
+   "enviado_em": "2026-12-18T20:03:18.318206+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Prepare o bolso! TAP diz que passagens internacionais podem ficar até 12% mais caras com reforma tributária",
+   "link": "https://www.melhoresdestinos.com.br/tap-reforma-tributaria.html",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "Passagem em dinheiro",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0571",
+   "enviado_em": "2026-12-18T20:03:18.853206+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43.800 milhas Smiles + taxas",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": [
+     "GYN-MIA",
+     "BSB-MIA"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0572",
+   "enviado_em": "2026-12-18T20:03:20.000981+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Caribe barato e na melhor época! Voos diretos para São Paulo para Punta Cana a partir de R$ 1.850 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/caribe-barato-voos-diretos-sao-paulo-punta-cana-1850",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0573",
+   "enviado_em": "2026-12-18T20:03:22.016080+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Vila Galé com desconto! Pacotes de viagem com voos mais resort no Nordeste a partir de R$ 2.061 por pessoa",
+   "link": "https://www.melhoresdestinos.com.br/promocao/vila-gale-com-desconto-pacotes-18dez26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0574",
+   "enviado_em": "2026-12-18T20:03:23.189194+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Alerta de passagens PPV: oportunidades de voos nacionais a partir de R$ 173",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0575",
+   "enviado_em": "2026-12-18T20:03:24.429817+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Azul oferece até 20% de desconto no resgate de passagens para portadores do cartão Azul Itaú",
+   "link": "https://passageirodeprimeira.com/azul-oferece-ate-20-de-desconto-no-resgate-de-passagens-para-portadores-do-cartao-azul-itau-5/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "Passagem com milhas",
+    "programas": [
+     "Azul Fidelidade",
+     "Itaú"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0576",
+   "enviado_em": "2026-12-18T20:03:26.715092+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Espanha 🇪🇸 Passagens aéreas para Madri ou Barcelona a partir de R$ 3.451 ida e volta, com bagagem!",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-espanha-madri-barcelona-18-12-26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0577",
+   "enviado_em": "2026-12-18T20:03:28.960606+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Viaje no Carnaval 2027! Voos para a semana de folia a partir de R$ 366 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/carnaval-2027-voos-semana-folia-366",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
     "programas": [],
     "trechos": []
    }
