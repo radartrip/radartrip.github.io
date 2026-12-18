@@ -1,5 +1,5 @@
 {
- "ultimo": 561,
+ "ultimo": 568,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8466,6 +8466,105 @@
     "programas": [
      "Smiles"
     ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0562",
+   "enviado_em": "2026-12-18T15:32:41.005552+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Espanha + China! Combine promos e viaje para Madri e Pequim desde R$ 6.525 ida e volta saindo de SP",
+   "link": "https://www.melhoresdestinos.com.br/promocao/espanha-china-madri-pequim-6525",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0563",
+   "enviado_em": "2026-12-18T15:32:42.247286+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Miami 🦩 Voos a partir de R$ 1.829 ida e volta saindo de Manaus ou R$ 3.029 de São Paulo e mais cidades!",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-miami-16-12-26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0564",
+   "enviado_em": "2026-12-18T15:32:43.498123+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Itália 🇮🇹 Passagens aéreas para Milão, Roma e outras cidades a partir de R$ 3.565 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-italia-16-12-26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0565",
+   "enviado_em": "2026-12-18T15:32:45.184411+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real gasto",
+   "link": "https://pontospravoar.com/azul-fidelidade-renner-ganhe-ate-11-pontos-real-gasto/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0566",
+   "enviado_em": "2026-12-18T15:32:47.308715+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Azul 18 anos! Resgate passagens nacionais com até 20% de desconto",
+   "link": "https://pontospravoar.com/azul-18-anos-resgate-passagens-nacionais-ate-20-porcento-desconto/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "Passagem com milhas",
+    "programas": [
+     "Azul Fidelidade",
+     "Itaú"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0567",
+   "enviado_em": "2026-12-18T15:33:07.681054+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-AJU",
+   "preco": 1031,
+   "media": 1256,
+   "ida": "2027-01-29",
+   "volta": "2027-02-15",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20AJU%20on%202027-01-29%20through%202027-02-15"
+  },
+  {
+   "codigo": "RT-0568",
+   "enviado_em": "2026-12-18T15:33:08.377643+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
     "trechos": []
    }
   }
