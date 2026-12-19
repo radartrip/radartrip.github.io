@@ -1,5 +1,5 @@
 {
- "ultimo": 579,
+ "ultimo": 580,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8738,6 +8738,18 @@
     ],
     "trechos": []
    }
+  },
+  {
+   "codigo": "RT-0580",
+   "enviado_em": "2026-12-19T08:36:32.831034+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-NAT",
+   "preco": 865,
+   "media": 1036,
+   "ida": "2027-06-13",
+   "volta": "2027-06-16",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20NAT%20on%202027-06-13%20through%202027-06-16"
   }
  ]
 }
