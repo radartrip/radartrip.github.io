@@ -1,5 +1,5 @@
 {
- "ultimo": 581,
+ "ultimo": 582,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8759,6 +8759,20 @@
    "titulo": "Radar do dia",
    "etiquetas": {
     "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0582",
+   "enviado_em": "2026-12-19T21:49:39.647970+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 2.800 pontos + taxas",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
     "programas": [],
     "trechos": []
    }
