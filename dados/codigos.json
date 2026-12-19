@@ -1,5 +1,5 @@
 {
- "ultimo": 580,
+ "ultimo": 581,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8750,6 +8750,18 @@
    "ida": "2027-06-13",
    "volta": "2027-06-16",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20NAT%20on%202027-06-13%20through%202027-06-16"
+  },
+  {
+   "codigo": "RT-0581",
+   "enviado_em": "2026-12-19T14:39:33.859054+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
   }
  ]
 }
