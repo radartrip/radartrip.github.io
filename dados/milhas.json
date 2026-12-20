@@ -246,7 +246,10 @@
   "https://passageirodeprimeira.com/?p=593197",
   "https://pontospravoar.com/?p=156021",
   "https://pontospravoar.com/?p=156074",
-  "https://pontospravoar.com/?p=156143"
+  "https://pontospravoar.com/?p=156143",
+  "https://passageirodeprimeira.com/?p=593413",
+  "https://pontospravoar.com/?p=156179",
+  "https://pontospravoar.com/?p=152914"
  ],
  "resgates": [
   {
@@ -1580,6 +1583,29 @@
    "post": "https://pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas/",
    "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43.800 milhas Smiles + taxas",
    "visto_em": "2026-12-18T20:03:15.028688+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "MIA",
+   "origem_nome": "Brasília",
+   "destino_nome": "Miami",
+   "milhas": 71000,
+   "milhas_clube": 67400,
+   "data": "2027-09-21",
+   "datas_texto": "21 de setembro",
+   "cia": "",
+   "reserva": "http://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1821538800000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=BSB&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=MIA&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Setembro/2027: 21"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-taxas/",
+   "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos + taxas",
+   "visto_em": "2026-12-20T16:06:48.723490+00:00"
   }
  ]
 }

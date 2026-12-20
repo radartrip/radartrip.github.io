@@ -100,21 +100,6 @@
    "link": "https://www.livelo.com.br"
   },
   {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 24.55,
-   "prazo": "",
-   "visto_em": "2026-12-18",
-   "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium – Milheiro a partir de R$ 24,55",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
    "assinatura": "transferencia|Livelo|Azul Fidelidade|70|",
    "categoria": "transferencia",
    "origens": [
@@ -147,12 +132,27 @@
    "visto_em": "2026-12-19",
    "titulo": "Prorrogou! Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-17-12-2026"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 24.55,
+   "prazo": "2026-12-20",
+   "visto_em": "2026-12-20",
+   "titulo": "Último dia! Receba até 382.000 pontos ao assinar o Clube Livelo Premium – Milheiro a partir de R$ 24,55",
+   "link": "https://www.livelo.com.br/clube"
   }
  ],
  "vitrine": {
   "transferencia|Livelo|Azul Fidelidade|130|": "2026-11-03T17:09:31.008585+00:00",
   "transferencia||LATAM Pass|25|": "2026-12-11T07:13:29.900441+00:00",
-  "clube|Livelo|||": "2026-12-10T00:03:01.822108+00:00",
+  "clube|Livelo|||": "2026-12-20T16:06:51.180183+00:00",
   "transferencia|Livelo|Azul Fidelidade|100|": "2026-12-02T13:51:08.130163+00:00",
   "compra|Livelo||56|": "2026-12-04T17:55:35.952749+00:00",
   "transferencia|Caixa|Azul Fidelidade|120|": "2026-11-30T12:40:08.165784+00:00",
@@ -425,13 +425,13 @@
   "passagem|Azul Fidelidade,LATAM Pass|259,61": "2026-12-05T08:26:56.668880+00:00",
   "passagem|Smiles|5,6.600": "2026-12-05T17:23:19.610088+00:00",
   "passagem||2.800": "2026-12-19T21:49:39.656318+00:00",
-  "passagem||7.120": "2026-12-06T21:25:02.461064+00:00",
+  "passagem||7.120": "2026-12-20T16:06:50.011519+00:00",
   "transferencia|Inter Loop|Azul Fidelidade|100|": "2026-12-07T12:10:56.831662+00:00",
   "transferencia|Sicredi|Smiles|70|": "2026-12-08T01:57:14.326762+00:00",
   "passagem|Smiles|35.500": "2026-12-08T01:57:16.566768+00:00",
   "passagem||4.000": "2026-12-08T01:57:17.921722+00:00",
   "passagem|Smiles|77": "2026-12-08T01:57:19.020063+00:00",
-  "passagem|Smiles|5.900": "2026-12-08T23:52:44.223185+00:00",
+  "passagem|Smiles|5.900": "2026-12-20T16:06:52.628014+00:00",
   "passagem|Azul Fidelidade|8.400": "2026-12-08T23:52:47.263007+00:00",
   "passagem|LATAM Pass|4.152": "2026-12-08T23:52:48.267377+00:00",
   "passagem|LATAM Pass|43": "2026-12-08T23:52:48.935682+00:00",

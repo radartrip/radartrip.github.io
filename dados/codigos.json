@@ -1,5 +1,5 @@
 {
- "ultimo": 583,
+ "ultimo": 586,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8786,6 +8786,54 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0584",
+   "enviado_em": "2026-12-20T16:06:50.002636+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos + taxas",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": [
+     "BSB-MIA"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0585",
+   "enviado_em": "2026-12-20T16:06:51.171234+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Último dia! Receba até 382.000 pontos ao assinar o Clube Livelo Premium – Milheiro a partir de R$ 24,55",
+   "link": "https://passageirodeprimeira.com/ultimo-dia-receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "clube",
+    "programas": [
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0586",
+   "enviado_em": "2026-12-20T16:06:52.619081+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Smiles tem passagens aéreas a partir de 5.900 milhas + taxas",
+   "link": "https://passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
     "trechos": []
    }
   }
