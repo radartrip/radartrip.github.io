@@ -1,5 +1,5 @@
 {
- "ultimo": 582,
+ "ultimo": 583,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8773,6 +8773,18 @@
    "fonte": "Pontos pra Voar",
    "etiquetas": {
     "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0583",
+   "enviado_em": "2026-12-20T11:01:14.216815+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
     "programas": [],
     "trechos": []
    }
