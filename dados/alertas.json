@@ -1,5 +1,37 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=592117",
+  "titulo": "American Airlines faz parceria com DoorDash e permite acumular milhas AAdvantage em pedidos de delivery",
+  "link": "https://passageirodeprimeira.com/american-airlines-faz-parceria-com-doordash-e-permite-acumular-milhas-aadvantage-em-pedidos-de-delivery/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "A American Airlines anunciou uma parceria com o DoorDash que permite acumular milhas AAdvantage em pedidos de delivery. Membros elegíveis nos Estados Unidos ganham 1 milha e 1 Loyalty Point para cada dólar gasto, além de um bônus de 2.000 milhas para novos usuários que realizarem um pedido mínimo de US$ 20. A vinculação das contas pode ser feita pelo site ou aplicativo da companhia.",
+  "categorias": [
+   "Notícias",
+   "Programas de Fidelidade"
+  ],
+  "data": "2026-12-19T22:00:49+00:00",
+  "pontos_por_real": 0,
+  "parceiro": "",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [],
+  "programas_destino": [
+   "AAdvantage"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo||AAdvantage|0|",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-20T00:21:19.983897+00:00",
+  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
+ },
+ {
   "id": "https://pontospravoar.com/?p=156143",
   "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 2.800 pontos + taxas",
   "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas/",
@@ -13087,32 +13119,5 @@
   "resgates": [],
   "link_oficial": "https://www.voeazul.com.br/br/pt/ofertas/livelo",
   "codigo": "RT-0430"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=588832",
-  "titulo": "Ganhe 3.000 pontos na Revolut com apenas R$ 150 em compras",
-  "link": "https://passageirodeprimeira.com/ganhe-3-000-pontos-na-revolut-com-apenas-r-150-em-compras/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "A Revolut está oferecendo 3.000 RevPoints para novos clientes que abrirem uma Conta Global e realizarem R$ 150 em compras com o cartão. A promoção é válida por 60 dias após a abertura da conta e os pontos podem ser transferidos para diversos programas de fidelidade de companhias aéreas. Aproveite essa oportunidade para acumular pontos para suas próximas viagens!",
-  "categorias": [
-   "Promoções",
-   "Publicidade"
-  ],
-  "data": "2026-12-03T19:30:42+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-04T09:00:20.141665+00:00",
-  "fora_vitrine": "sem critério de vitrine"
  }
 ]
