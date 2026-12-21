@@ -1,5 +1,5 @@
 {
- "ultimo": 586,
+ "ultimo": 592,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8834,6 +8834,98 @@
     "programas": [
      "Smiles"
     ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0587",
+   "enviado_em": "2026-12-21T19:27:40.436309+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Livelo oferece 55% de desconto na compra de pontos – milheiro a partir de R$ 29,93",
+   "link": "https://passageirodeprimeira.com/livelo-oferece-55-de-desconto-na-compra-de-pontos-milheiro-a-partir-de-r-2993/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "compra",
+    "programas": [
+     "Livelo"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0588",
+   "enviado_em": "2026-12-21T19:27:41.543312+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Azul Fidelidade oferece até 25% de desconto em passagens nacionais",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-em-passagens-nacionais/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "Passagem com milhas",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0589",
+   "enviado_em": "2026-12-21T19:27:42.595768+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
+   "link": "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "compra",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0590",
+   "enviado_em": "2026-12-21T19:27:59.769419+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Trecho para Punta Cana a partir de 75 mil pontos Azul + taxas",
+   "link": "https://passageirodeprimeira.com/trecho-para-punta-cana-a-partir-de-75-mil-pontos-azul-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0591",
+   "enviado_em": "2026-12-21T19:28:00.369603+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 9.800 milhas Smiles + taxas",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0592",
+   "enviado_em": "2026-12-21T19:28:26.987737+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
     "trechos": []
    }
   }
