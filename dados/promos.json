@@ -55,23 +55,6 @@
    "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
   },
   {
-   "assinatura": "transferencia|Nubank|LATAM Pass|35|",
-   "categoria": "transferencia",
-   "origens": [
-    "Nubank"
-   ],
-   "destinos": [
-    "LATAM Pass"
-   ],
-   "bonus": 35,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-20",
-   "visto_em": "2026-12-16",
-   "titulo": "Ative o Modo LATAM Pass no Nubank Ultravioleta e ganhe 35% de bônus na 1ª transferência",
-   "link": "https://latampass.latam.com/br/pt/promocoes/modo-latam-pass-ativacao"
-  },
-  {
    "assinatura": "compra||||",
    "categoria": "compra",
    "origens": [],
@@ -83,21 +66,6 @@
    "visto_em": "2026-12-18",
    "titulo": "Comprar milhas ou transferir pontos com bônus: o que vale mais a pena?",
    "link": ""
-  },
-  {
-   "assinatura": "transferencia||Livelo|10|",
-   "categoria": "transferencia",
-   "origens": [],
-   "destinos": [
-    "Livelo"
-   ],
-   "bonus": 10,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-20",
-   "visto_em": "2026-12-18",
-   "titulo": "Nova parceria! Livelo oferece 10% de bônus na transferência de pontos Premmia",
-   "link": "https://www.livelo.com.br"
   },
   {
    "assinatura": "transferencia|Livelo|Azul Fidelidade|70|",
@@ -114,38 +82,6 @@
    "prazo": "",
    "visto_em": "2026-12-18",
    "titulo": "Hotel da Universal em Orlando com diárias a partir de R$ 711 ou 53 mil pontos Azul",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
-   "assinatura": "transferencia|Esfera|Smiles|80|",
-   "categoria": "transferencia",
-   "origens": [
-    "Esfera"
-   ],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 80,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-20",
-   "visto_em": "2026-12-19",
-   "titulo": "Prorrogou! Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
-   "link": "https://www.smiles.com.br/portal/campanhas/bancos-17-12-2026"
-  },
-  {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 24.55,
-   "prazo": "2026-12-20",
-   "visto_em": "2026-12-20",
-   "titulo": "Último dia! Receba até 382.000 pontos ao assinar o Clube Livelo Premium – Milheiro a partir de R$ 24,55",
    "link": "https://www.livelo.com.br/clube"
   }
  ],
