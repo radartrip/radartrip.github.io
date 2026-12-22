@@ -40,21 +40,6 @@
    "link": ""
   },
   {
-   "assinatura": "clube||Smiles||",
-   "categoria": "clube",
-   "origens": [],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 13.07,
-   "prazo": "2026-12-31",
-   "visto_em": "2026-12-15",
-   "titulo": "Milheiro Smiles a partir de R$ 13,07 assinando o Clube 1.000 por 6 meses",
-   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
-  },
-  {
    "assinatura": "compra||Smiles|80|",
    "categoria": "compra",
    "origens": [],
@@ -94,8 +79,73 @@
    "milheiro": null,
    "prazo": "",
    "visto_em": "2026-12-22",
-   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 21 de dezembro de 2026",
-   "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
+   "titulo": "Como aproveitar promoções de compra de milhas para emitir passagens?",
+   "link": ""
+  },
+  {
+   "assinatura": "compra||Smiles||",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-22",
+   "titulo": "Gift Milhas: Smiles oferece 77,5% de desconto na compra de milhas para presentear",
+   "link": "https://www.smiles.com.br/portal/campanhas/gift-milhas-79-20261207"
+  },
+  {
+   "assinatura": "compra||LATAM Pass|60|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [
+    "LATAM Pass"
+   ],
+   "bonus": 60,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-22",
+   "titulo": "Lufthansa oferece 60% de bônus na compra de milhas: emita a Executiva LATAM pelo Miles&More",
+   "link": "https://latampass.latam.com"
+  },
+  {
+   "assinatura": "clube||Smiles||",
+   "categoria": "clube",
+   "origens": [],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 12.42,
+   "prazo": "",
+   "visto_em": "2026-12-22",
+   "titulo": "Assine o Clube 1.000 da Smiles com cupom e receba 15 mil milhas na hora",
+   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
+  },
+  {
+   "assinatura": "compra|Esfera,Livelo|Azul Fidelidade,LATAM Pass,Smiles||",
+   "categoria": "compra",
+   "origens": [
+    "Livelo",
+    "Esfera"
+   ],
+   "destinos": [
+    "Smiles",
+    "LATAM Pass",
+    "Azul Fidelidade"
+   ],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-22",
+   "titulo": "Retrospectiva 2026! As melhores promoções de compra de pontos e milhas",
+   "link": "https://www.smiles.com.br"
   }
  ],
  "vitrine": {

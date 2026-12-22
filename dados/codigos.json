@@ -1,5 +1,5 @@
 {
- "ultimo": 596,
+ "ultimo": 599,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -8990,6 +8990,46 @@
     "programas": [
      "Smiles"
     ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0597",
+   "enviado_em": "2026-12-22T15:40:55.879670+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Azul Fidelidade oferece até 25% de desconto no resgate de passagens",
+   "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-25-porcento-desconto-resgate-passagens/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "Passagem com milhas",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0598",
+   "enviado_em": "2026-12-22T15:41:13.355412+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-FLN",
+   "preco": 601,
+   "media": 821,
+   "ida": "2027-03-02",
+   "volta": "2027-03-08",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20FLN%20on%202027-03-02%20through%202027-03-08"
+  },
+  {
+   "codigo": "RT-0599",
+   "enviado_em": "2026-12-22T15:41:13.808787+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
     "trechos": []
    }
   }
