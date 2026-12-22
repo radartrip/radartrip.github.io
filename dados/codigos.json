@@ -1,5 +1,5 @@
 {
- "ultimo": 599,
+ "ultimo": 602,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9032,6 +9032,54 @@
     "programas": [],
     "trechos": []
    }
+  },
+  {
+   "codigo": "RT-0600",
+   "enviado_em": "2026-12-22T21:02:42.308768+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Passagens internacionais a partir de 29.000 milhas Smiles + taxas",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-29000-milhas-smiles-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": [
+     "GYN-MIA",
+     "BSB-MIA"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0601",
+   "enviado_em": "2026-12-22T21:02:43.475986+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Cartão LATAM Pass Itaú oferece o dobro de milhas para compras internacionais",
+   "link": "https://passageirodeprimeira.com/cartao-latam-pass-itau-oferece-o-dobro-de-milhas-para-compras-internacionais/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Itaú",
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0602",
+   "enviado_em": "2026-12-22T21:03:07.066831+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-RIO",
+   "preco": 487,
+   "media": 576,
+   "ida": "2027-03-16",
+   "volta": "2027-03-24",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20RIO%20on%202027-03-16%20through%202027-03-24"
   }
  ]
 }
