@@ -55,36 +55,6 @@
    "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
   },
   {
-   "assinatura": "compra||||",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-18",
-   "titulo": "Comprar milhas ou transferir pontos com bônus: o que vale mais a pena?",
-   "link": ""
-  },
-  {
-   "assinatura": "transferencia|Livelo|Azul Fidelidade|70|",
-   "categoria": "transferencia",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [
-    "Azul Fidelidade"
-   ],
-   "bonus": 70,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-18",
-   "titulo": "Hotel da Universal em Orlando com diárias a partir de R$ 711 ou 53 mil pontos Azul",
-   "link": "https://www.livelo.com.br/clube"
-  },
-  {
    "assinatura": "compra||Smiles|80|",
    "categoria": "compra",
    "origens": [],
@@ -113,6 +83,19 @@
    "visto_em": "2026-12-21",
    "titulo": "Compre pontos Livelo com 55% de desconto na compra de pontos + 5 extra no Pix",
    "link": "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos?skuId=LIVSKUCompraDePontos"
+  },
+  {
+   "assinatura": "compra||||",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-22",
+   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 21 de dezembro de 2026",
+   "link": "http://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
   }
  ],
  "vitrine": {
@@ -468,7 +451,10 @@
   "compra|Livelo||55|": "2026-12-21T19:27:40.445087+00:00",
   "compra||Smiles|80|": "2026-12-21T19:27:42.604429+00:00",
   "passagem|Azul Fidelidade|75": "2026-12-21T19:27:59.778345+00:00",
-  "passagem|Smiles|9.800": "2026-12-21T19:28:00.378487+00:00"
+  "passagem|Smiles|9.800": "2026-12-21T19:28:00.378487+00:00",
+  "passagem||5.300": "2026-12-22T01:44:21.418550+00:00",
+  "passagem|Azul Fidelidade|3.500": "2026-12-22T01:44:29.651268+00:00",
+  "passagem|Smiles|89": "2026-12-22T01:44:30.943363+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
