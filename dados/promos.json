@@ -508,7 +508,9 @@
   "passagem|Azul Fidelidade|3.500": "2026-12-22T01:44:29.651268+00:00",
   "passagem|Smiles|89": "2026-12-22T01:44:30.943363+00:00",
   "passagem|Smiles|29.000": "2026-12-22T21:02:42.317375+00:00",
-  "acumulo|Itaú|LATAM Pass|0|": "2026-12-22T21:02:43.484700+00:00"
+  "acumulo|Itaú|LATAM Pass|0|": "2026-12-22T21:02:43.484700+00:00",
+  "acumulo||LATAM Pass|10.0|Magalu": "2026-12-23T15:12:11.359200+00:00",
+  "passagem|Smiles|73": "2026-12-23T15:12:12.382524+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -597,7 +599,8 @@
   ],
   "Magalu>LATAM Pass": [
    12.0,
-   12.0
+   12.0,
+   10.0
   ],
   "Casas Bahia>LATAM Pass": [
    10.0

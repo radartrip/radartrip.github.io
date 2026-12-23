@@ -1,5 +1,5 @@
 {
- "ultimo": 602,
+ "ultimo": 605,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9080,6 +9080,50 @@
    "ida": "2027-03-16",
    "volta": "2027-03-24",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20RIO%20on%202027-03-16%20through%202027-03-24"
+  },
+  {
+   "codigo": "RT-0603",
+   "enviado_em": "2026-12-23T15:12:11.350888+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Shopping LATAM Pass: acumule até 10 milhas por real gasto no Magalu",
+   "link": "https://pontospravoar.com/shopping-latam-pass-acumule-ate-10-milhas-por-real-gasto-no-magalu/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0604",
+   "enviado_em": "2026-12-23T15:12:12.373885+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Muito barato! Voe para a Cidade do Cabo a partir de 73 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/muito-barato-voe-para-a-cidade-do-cabo-a-partir-de-73-mil-milhas-smiles-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0605",
+   "enviado_em": "2026-12-23T15:12:22.587365+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
   }
  ]
 }
