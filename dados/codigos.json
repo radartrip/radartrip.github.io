@@ -1,5 +1,5 @@
 {
- "ultimo": 605,
+ "ultimo": 612,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9122,6 +9122,120 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0606",
+   "enviado_em": "2026-12-23T20:41:25.732286+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Confira oportunidades de emissões nacionais a partir de 7.200 milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-nacionais-a-partir-de-7-200-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": [
+     "GYN-CGB",
+     "BSB-REC",
+     "REC-BSB",
+     "CGB-GYN"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0607",
+   "enviado_em": "2026-12-23T20:41:26.367902+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! 15 opções de voos para o Nordeste a partir de 7 mil pontos Azul Fidelidade",
+   "link": "https://pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": [
+     "BSB-REC"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0608",
+   "enviado_em": "2026-12-23T20:41:28.064460+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Chile 🇨🇱 Passagens aéreas para Santiago a partir de R$ 1.271 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-chile-santiago-23-12-26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0609",
+   "enviado_em": "2026-12-23T20:41:29.358498+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Costa do Sauipe All Inclusive! Pacotes com voos + resorts à beira-mar a partir de R$ 3.885 por pessoa com cupom",
+   "link": "https://www.melhoresdestinos.com.br/promocao/pacote-viagem-costa-sauipe-all-inclusive-23-12-26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0610",
+   "enviado_em": "2026-12-23T20:41:30.813231+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Férias na Disney 🎢 Passagens aéreas para Orlando ou Tampa a partir de R$ 2.756 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-orlando-23-12-26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0611",
+   "enviado_em": "2026-12-23T20:41:31.884995+00:00",
+   "canal": true,
+   "tipo": "Acúmulo de pontos",
+   "titulo": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
+   "link": "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "acumulo",
+    "programas": [
+     "Itaú",
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0612",
+   "enviado_em": "2026-12-23T20:41:33.281440+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Delícia de Natal! Latam repete ação e dará 50 mil fatias de panetone aos passageiros amanhã e sexta",
+   "link": "https://www.melhoresdestinos.com.br/latam-panetone-a-bordo.html",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "Passagem em dinheiro",
+    "programas": [
+     "LATAM Pass"
+    ],
     "trechos": []
    }
   }

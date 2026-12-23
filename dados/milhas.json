@@ -261,7 +261,9 @@
   "https://pontospravoar.com/?p=156487",
   "https://passageirodeprimeira.com/?p=593984",
   "https://pontospravoar.com/?p=156596",
-  "https://passageirodeprimeira.com/?p=594557"
+  "https://passageirodeprimeira.com/?p=594557",
+  "https://pontospravoar.com/?p=156721",
+  "https://pontospravoar.com/?p=156710"
  ],
  "resgates": [
   {
@@ -1664,6 +1666,119 @@
    "post": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-29000-milhas-smiles-taxas/",
    "titulo": "Alerta PPV! Passagens internacionais a partir de 29.000 milhas Smiles + taxas",
    "visto_em": "2026-12-22T21:02:41.246005+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "REC",
+   "origem_nome": "Brasília",
+   "destino_nome": "Recife",
+   "milhas": 24000,
+   "milhas_clube": 23280,
+   "data": "2027-02-12",
+   "datas_texto": "12 de fevereiro",
+   "cia": "",
+   "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=BSB&c[0].as=REC&c[0].std=02/12/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&emcid=T-B95Px9ZJj&s_kwcid=buscapaga_brv_azf_ppv_conteudo_uf_aon-marca_insti_afiliado_cpc_rspnsv_lp_pontospravoar_responsivo&utm_source=ppv&utm_medium=cpc&utm_campaign=brv_azf_ppv_conteudo_uf_aon-marca_insti&utm_term=aon-marca_pontospravoar",
+   "datas_mes": [
+    "Fevereiro/2027: 12"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": 336,
+   "preco_origem": "estimativa: metade do ida e volta",
+   "milheiro": 14.0,
+   "veredito": "dinheiro",
+   "post": "https://pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade/",
+   "titulo": "Alerta PPV! 15 opções de voos para o Nordeste a partir de 7 mil pontos Azul Fidelidade",
+   "visto_em": "2026-12-23T20:41:23.040573+00:00"
+  },
+  {
+   "origem": "GYN",
+   "destino": "CGB",
+   "origem_nome": "Goiânia",
+   "destino_nome": "Cuiabá",
+   "milhas": 13900,
+   "milhas_clube": 13200,
+   "data": "2027-02-12",
+   "datas_texto": "12 de fevereiro",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1802444400000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=GYN&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=CGB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Fevereiro/2027: 12"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-nacionais-a-partir-de-7-200-milhas-smiles/",
+   "titulo": "Alerta PPV! Confira oportunidades de emissões nacionais a partir de 7.200 milhas Smiles",
+   "visto_em": "2026-12-23T20:41:24.835470+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "REC",
+   "origem_nome": "Brasília",
+   "destino_nome": "Recife",
+   "milhas": 16200,
+   "milhas_clube": 15800,
+   "data": "2027-06-11",
+   "datas_texto": "11 de junho",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1812726000000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=BSB&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=REC&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Junho/2027: 11"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": 336,
+   "preco_origem": "estimativa: metade do ida e volta",
+   "milheiro": 20.74,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-nacionais-a-partir-de-7-200-milhas-smiles/",
+   "titulo": "Alerta PPV! Confira oportunidades de emissões nacionais a partir de 7.200 milhas Smiles",
+   "visto_em": "2026-12-23T20:41:24.835485+00:00"
+  },
+  {
+   "origem": "REC",
+   "destino": "BSB",
+   "origem_nome": "Recife",
+   "destino_nome": "Brasília",
+   "milhas": 16200,
+   "milhas_clube": 15800,
+   "data": "2027-06-09",
+   "datas_texto": "8 de junho",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1812553200000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=REC&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=BSB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Junho/2027: 8"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-nacionais-a-partir-de-7-200-milhas-smiles/",
+   "titulo": "Alerta PPV! Confira oportunidades de emissões nacionais a partir de 7.200 milhas Smiles",
+   "visto_em": "2026-12-23T20:41:24.835488+00:00"
+  },
+  {
+   "origem": "CGB",
+   "destino": "GYN",
+   "origem_nome": "Cuiabá",
+   "destino_nome": "Goiânia",
+   "milhas": 18500,
+   "milhas_clube": 17600,
+   "data": "2027-02-01",
+   "datas_texto": "1° de fevereiro",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1801494000000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=CGB&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=GYN&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [],
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-nacionais-a-partir-de-7-200-milhas-smiles/",
+   "titulo": "Alerta PPV! Confira oportunidades de emissões nacionais a partir de 7.200 milhas Smiles",
+   "visto_em": "2026-12-23T20:41:24.835489+00:00"
   }
  ]
 }
