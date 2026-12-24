@@ -1,5 +1,5 @@
 {
- "ultimo": 624,
+ "ultimo": 626,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9411,6 +9411,38 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0625",
+   "enviado_em": "2026-12-24T20:15:49.718937+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Confira 15 trechos internacionais a partir de 30 mil milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-ppv-confira-15-trechos-internacionais-a-partir-de-30-mil-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0626",
+   "enviado_em": "2026-12-24T20:15:50.484181+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas",
+   "link": "https://passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
     "trechos": []
    }
   }
