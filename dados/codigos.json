@@ -1,5 +1,5 @@
 {
- "ultimo": 621,
+ "ultimo": 624,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9367,6 +9367,51 @@
     "trechos": [
      "GYN-FLN"
     ]
+   }
+  },
+  {
+   "codigo": "RT-0622",
+   "enviado_em": "2026-12-24T14:41:19.376828+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Última chamada! Mais de 300 mil voos nacionais da Azul, Gol e Latam a partir de R$ 304 ida e volta!",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0623",
+   "enviado_em": "2026-12-24T14:41:20.041544+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Azul pelo Mundo tem voos para Buenos Aires a partir de 18.500 pontos",
+   "link": "https://pontospravoar.com/alerta-ppv-azul-pelo-mundo-tem-voos-para-buenos-aires-a-partir-de-18-500-pontos/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0624",
+   "enviado_em": "2026-12-24T14:41:38.493127+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
    }
   }
  ]

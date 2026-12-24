@@ -163,6 +163,19 @@
    "visto_em": "2026-12-23",
    "titulo": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 – Ganhe 25 mil pontos em 1 ano!",
    "link": "https://www.livelo.com.br/clube"
+  },
+  {
+   "assinatura": "compra|||60|",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 60,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-24",
+   "titulo": "Oportunidade para emitir a Primeira Classe da Lufthansa comprando milhas no Miles&More",
+   "link": ""
   }
  ],
  "vitrine": {
@@ -533,7 +546,9 @@
   "passagem||2.756": "2026-12-23T20:41:30.819103+00:00",
   "acumulo|Itaú|LATAM Pass|10.0|Magalu": "2026-12-23T20:41:31.891087+00:00",
   "passagem|LATAM Pass|35": "2026-12-24T00:50:31.497462+00:00",
-  "passagem|LATAM Pass|3.613": "2026-12-24T00:50:32.573899+00:00"
+  "passagem|LATAM Pass|3.613": "2026-12-24T00:50:32.573899+00:00",
+  "passagem|Azul Fidelidade,LATAM Pass|300,304": "2026-12-24T14:41:19.386532+00:00",
+  "passagem|Azul Fidelidade|18.500": "2026-12-24T14:41:20.051311+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
