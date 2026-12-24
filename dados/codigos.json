@@ -1,5 +1,5 @@
 {
- "ultimo": 612,
+ "ultimo": 616,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9237,6 +9237,69 @@
      "LATAM Pass"
     ],
     "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0613",
+   "enviado_em": "2026-12-24T00:50:31.489682+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 35 mil milhas LATAM Pass",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0614",
+   "enviado_em": "2026-12-24T00:50:32.565874+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Emita passagens nacionais na LATAM a partir de 3.613 milhas + taxas",
+   "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0615",
+   "enviado_em": "2026-12-24T00:51:13.496061+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-SAO",
+   "preco": 321,
+   "media": 390,
+   "ida": "2027-05-11",
+   "volta": "2027-05-25",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20SAO%20on%202027-05-11%20through%202027-05-25"
+  },
+  {
+   "codigo": "RT-0616",
+   "enviado_em": "2026-12-24T00:51:13.946271+00:00",
+   "canal": true,
+   "tipo": "Praia no fim de semana",
+   "rota": "GYN-RIO",
+   "preco": 916,
+   "normal": 1109,
+   "ida": "2027-03-26",
+   "volta": "2027-03-28",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20RIO%20on%202027-03-26%20through%202027-03-28",
+   "etiquetas": {
+    "categoria": "praia_fim_de_semana",
+    "programas": [],
+    "trechos": [
+     "GYN-RIO"
+    ]
    }
   }
  ]
