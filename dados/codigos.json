@@ -1,5 +1,5 @@
 {
- "ultimo": 630,
+ "ultimo": 632,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9505,6 +9505,34 @@
     "programas": [],
     "trechos": []
    }
+  },
+  {
+   "codigo": "RT-0631",
+   "enviado_em": "2026-12-25T20:01:31.741586+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
+   "link": "https://pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "clube",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0632",
+   "enviado_em": "2026-12-25T20:01:49.751740+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-RIO",
+   "preco": 458,
+   "media": 541,
+   "ida": "2027-02-26",
+   "volta": "2027-03-03",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20RIO%20on%202027-02-26%20through%202027-03-03"
   }
  ]
 }

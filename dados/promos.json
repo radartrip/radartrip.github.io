@@ -70,21 +70,6 @@
    "link": "https://latampass.latam.com"
   },
   {
-   "assinatura": "clube||Smiles||",
-   "categoria": "clube",
-   "origens": [],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 12.42,
-   "prazo": "",
-   "visto_em": "2026-12-22",
-   "titulo": "Assine o Clube 1.000 da Smiles com cupom e receba 15 mil milhas na hora",
-   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
-  },
-  {
    "assinatura": "compra|Esfera,Livelo|Azul Fidelidade,LATAM Pass,Smiles||",
    "categoria": "compra",
    "origens": [
@@ -161,6 +146,21 @@
    "visto_em": "2026-12-25",
    "titulo": "Retrospectiva 2026! Os melhores paranauês do PP",
    "link": ""
+  },
+  {
+   "assinatura": "clube||Smiles||",
+   "categoria": "clube",
+   "origens": [],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 12.42,
+   "prazo": "",
+   "visto_em": "2026-12-25",
+   "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
+   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
   }
  ],
  "vitrine": {
@@ -177,7 +177,7 @@
   "passagem|Azul Fidelidade|3.520": "2026-11-04T16:04:10.852921+00:00",
   "passagem|Azul Fidelidade|77,918": "2026-11-04T16:04:11.473177+00:00",
   "passagem|Azul Fidelidade|17.800": "2026-11-04T17:32:58.040891+00:00",
-  "clube||Smiles||": "2026-12-15T06:54:03.849873+00:00",
+  "clube||Smiles||": "2026-12-25T20:01:31.748063+00:00",
   "passagem|Azul Fidelidade|10,130": "2026-11-04T18:32:11.910067+00:00",
   "passagem|Smiles|8.000": "2026-12-16T02:45:19.935360+00:00",
   "passagem||2.048,600": "2026-11-04T19:39:51.339410+00:00",
