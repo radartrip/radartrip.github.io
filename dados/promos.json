@@ -40,34 +40,6 @@
    "link": ""
   },
   {
-   "assinatura": "compra||Smiles|80|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 0,
-   "desconto": 80,
-   "milheiro": 16.0,
-   "prazo": "",
-   "visto_em": "2026-12-21",
-   "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
-   "link": "https://www.smiles.com.br/home"
-  },
-  {
-   "assinatura": "compra||||",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "",
-   "visto_em": "2026-12-22",
-   "titulo": "Como aproveitar promoções de compra de milhas para emitir passagens?",
-   "link": ""
-  },
-  {
    "assinatura": "compra||Smiles||",
    "categoria": "compra",
    "origens": [],
@@ -175,6 +147,19 @@
    "prazo": "",
    "visto_em": "2026-12-24",
    "titulo": "Oportunidade para emitir a Primeira Classe da Lufthansa comprando milhas no Miles&More",
+   "link": ""
+  },
+  {
+   "assinatura": "compra||||",
+   "categoria": "compra",
+   "origens": [],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "",
+   "visto_em": "2026-12-25",
+   "titulo": "Retrospectiva 2026! Os melhores paranauês do PP",
    "link": ""
   }
  ],
@@ -550,7 +535,9 @@
   "passagem|Azul Fidelidade,LATAM Pass|300,304": "2026-12-24T14:41:19.386532+00:00",
   "passagem|Azul Fidelidade|18.500": "2026-12-24T14:41:20.051311+00:00",
   "passagem|Smiles|15,30": "2026-12-24T20:15:49.727948+00:00",
-  "passagem|Azul Fidelidade|42": "2026-12-24T20:15:50.493035+00:00"
+  "passagem|Azul Fidelidade|42": "2026-12-24T20:15:50.493035+00:00",
+  "passagem|LATAM Pass|3.472": "2026-12-25T00:29:36.691012+00:00",
+  "passagem|Smiles|71": "2026-12-25T00:29:37.818762+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",

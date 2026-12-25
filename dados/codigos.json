@@ -1,5 +1,5 @@
 {
- "ultimo": 626,
+ "ultimo": 628,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9442,6 +9442,38 @@
     "categoria": "passagem",
     "programas": [
      "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0627",
+   "enviado_em": "2026-12-25T00:29:36.681881+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Véspera de Natal: encontre passagens nacionais a partir de 3.472 milhas LATAM Pass",
+   "link": "https://pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0628",
+   "enviado_em": "2026-12-25T00:29:37.810606+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
+   "link": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
     ],
     "trechos": []
    }
