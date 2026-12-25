@@ -1,5 +1,32 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=593949",
+  "titulo": "Emirates inaugura lounge próprio no Aeroporto de Casablanca no Marrocos",
+  "link": "https://passageirodeprimeira.com/emirates-inaugura-lounge-proprio-no-aeroporto-de-casablanca-no-marrocos/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "A Emirates inaugurou um lounge próprio no Aeroporto Internacional Mohammed V, em Casablanca, com 832 m² e capacidade para 146 passageiros. O espaço é exclusivo para clientes da Primeira Classe, Classe Executiva e membros elegíveis do Emirates Skywards, oferecendo comodidades como área de alimentação com pratos marroquinos e internacionais, Wi-Fi gratuito e chuveiros. Além disso, os passageiros da ",
+  "categorias": [
+   "Notícias",
+   "Companhias Aéreas"
+  ],
+  "data": "2026-12-25T21:00:41+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-25T23:57:29.296375+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=591683",
   "titulo": "10 formas de ganhar mais pontos Esfera sem mudar sua rotina",
   "link": "https://passageirodeprimeira.com/10-formas-ganhar-mais-pontos-esfera-sem-mudar-rotina/",
@@ -12990,38 +13017,5 @@
   "visto_em": "2026-12-10T00:02:39.006916+00:00",
   "link_oficial": "https://www.voeazul.com.br",
   "codigo": "RT-0491"
- },
- {
-  "id": "https://pontospravoar.com/?p=154413",
-  "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
-  "link": "https://pontospravoar.com/livelo-volta-a-oferecer-24-mil-pontos-na-adesao-ao-clube-essencial/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Voltou a oferta de adesão ao Clube Livelo Essencial! Até o dia 11 de dezembro, novos assinantes podem acumular 24 mil pontos Livelo, tanto na modalidade mensal quanto na anual. Confira os valores de cada modalidade, o custo do milheiro e veja se vale a pena aproveitar a campanha! Clube Livelo Essencial Esta promoção de…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Livelo",
-   "Programas de Fidelidade",
-   "Promoções",
-   "Assinatura de Clube",
-   "Clube Livelo Essencial"
-  ],
-  "data": "2026-12-09T18:00:30+00:00",
-  "nacional": false,
-  "categoria": "clube",
-  "programas_origem": [
-   "Livelo"
-  ],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-12-11",
-  "repostagem": true,
-  "assinatura": "clube|Livelo|||",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-10T00:02:39.005563+00:00",
-  "fora_vitrine": "clube sem milheiro informado"
  }
 ]
