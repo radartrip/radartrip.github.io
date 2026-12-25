@@ -1,5 +1,5 @@
 {
- "ultimo": 628,
+ "ultimo": 630,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9475,6 +9475,34 @@
     "programas": [
      "Smiles"
     ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0629",
+   "enviado_em": "2026-12-25T14:28:34.152609+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "5 voos nacionais a partir de 7 mil milhas Smiles",
+   "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0630",
+   "enviado_em": "2026-12-25T14:28:56.516885+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
     "trechos": []
    }
   }
