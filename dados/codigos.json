@@ -1,5 +1,5 @@
 {
- "ultimo": 636,
+ "ultimo": 640,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9581,6 +9581,60 @@
     "programas": [],
     "trechos": []
    }
+  },
+  {
+   "codigo": "RT-0637",
+   "enviado_em": "2026-12-26T16:56:04.306072+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": [
+     "GYN-CGB",
+     "BSB-CGH",
+     "REC-BSB"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0638",
+   "enviado_em": "2026-12-26T16:56:44.867936+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-REC",
+   "preco": 1147,
+   "media": 1388,
+   "ida": "2027-02-01",
+   "volta": "2027-02-08",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20REC%20on%202027-02-01%20through%202027-02-08"
+  },
+  {
+   "codigo": "RT-0639",
+   "enviado_em": "2026-12-26T16:56:45.637304+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-MCZ",
+   "preco": 1230,
+   "media": 1987,
+   "ida": "2027-02-01",
+   "volta": "2027-02-08",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20MCZ%20on%202027-02-01%20through%202027-02-08"
+  },
+  {
+   "codigo": "RT-0640",
+   "enviado_em": "2026-12-26T16:56:46.298086+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-NAT",
+   "preco": 1028,
+   "media": 3426,
+   "ida": "2027-02-01",
+   "volta": "2027-02-08",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20NAT%20on%202027-02-01%20through%202027-02-08"
   }
  ]
 }

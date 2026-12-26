@@ -273,7 +273,9 @@
   "https://passageirodeprimeira.com/?p=594982",
   "https://pontospravoar.com/?p=156853",
   "https://passageirodeprimeira.com/?p=594940",
-  "https://passageirodeprimeira.com/?p=594162"
+  "https://passageirodeprimeira.com/?p=594162",
+  "https://pontospravoar.com/?p=157036",
+  "https://pontospravoar.com/?p=156787"
  ],
  "resgates": [
   {
@@ -1789,6 +1791,75 @@
    "post": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-nacionais-a-partir-de-7-200-milhas-smiles/",
    "titulo": "Alerta PPV! Confira oportunidades de emissões nacionais a partir de 7.200 milhas Smiles",
    "visto_em": "2026-12-23T20:41:24.835489+00:00"
+  },
+  {
+   "origem": "GYN",
+   "destino": "CGB",
+   "origem_nome": "Goiânia",
+   "destino_nome": "Cuiabá",
+   "milhas": 17100,
+   "milhas_clube": 16300,
+   "data": "2027-02-26",
+   "datas_texto": "26 de janeiro",
+   "cia": "",
+   "reserva": "http://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1803654000000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=GYN&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=CGB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Janeiro/2027: 26"
+   ],
+   "programa": "",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
+   "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
+   "visto_em": "2026-12-26T16:56:02.877615+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "CGH",
+   "origem_nome": "Brasília",
+   "destino_nome": "São Paulo",
+   "milhas": 6000,
+   "milhas_clube": 4200,
+   "data": "2027-02-16",
+   "datas_texto": "16 de fevereiro",
+   "cia": "",
+   "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=BSB&c[0].as=CGH&c[0].std=02/16/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&emcid=F-mRZNMlrnF",
+   "datas_mes": [
+    "Fevereiro/2027: 16"
+   ],
+   "programa": "",
+   "preco_dinheiro": 237,
+   "preco_origem": "mesmo mês",
+   "milheiro": 39.5,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
+   "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
+   "visto_em": "2026-12-26T16:56:02.877635+00:00"
+  },
+  {
+   "origem": "REC",
+   "destino": "BSB",
+   "origem_nome": "Recife",
+   "destino_nome": "Brasília",
+   "milhas": 16200,
+   "milhas_clube": 15700,
+   "data": "2027-06-12",
+   "datas_texto": "12 de junho",
+   "cia": "",
+   "reserva": "http://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1812812400000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=REC&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=BSB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Junho/2027: 12"
+   ],
+   "programa": "",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
+   "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
+   "visto_em": "2026-12-26T16:56:02.877637+00:00"
   }
  ]
 }
