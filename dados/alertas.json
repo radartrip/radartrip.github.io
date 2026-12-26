@@ -1,5 +1,35 @@
 [
  {
+  "id": "https://passageirodeprimeira.com/?p=594294",
+  "titulo": "Os melhores cartões de crédito para quem gasta até R$ 5 mil por mês",
+  "link": "https://passageirodeprimeira.com/os-melhores-cartoes-de-credito-para-quem-gasta-ate-r-5-mil-por-mes/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Quer saber quais são os melhores cartões de crédito para quem gasta até R$ 5 mil por mês? Neste guia, reunimos opções que oferecem acúmulo de pontos, cashback e isenção de anuidade, tudo para maximizar seus benefícios sem comprometer o orçamento. Descubra como escolher o cartão ideal para o seu perfil e aproveite as vantagens disponíveis.",
+  "categorias": [
+   "Quadros",
+   "Dicas e Tutoriais"
+  ],
+  "data": "2026-12-26T11:00:06+00:00",
+  "pontos_por_real": 0,
+  "parceiro": "",
+  "acumulo_forte_texto": false,
+  "nacional": false,
+  "categoria": "acumulo",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "acumulo|||0|",
+  "tipo": "Acúmulo de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2026-12-26T11:24:10.908879+00:00",
+  "fora_vitrine": "acúmulo genérico (fica nos bastidores)"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=593949",
   "titulo": "Emirates inaugura lounge próprio no Aeroporto de Casablanca no Marrocos",
   "link": "https://passageirodeprimeira.com/emirates-inaugura-lounge-proprio-no-aeroporto-de-casablanca-no-marrocos/",
@@ -12981,41 +13011,5 @@
   "motivos": [],
   "visto_em": "2026-12-10T00:02:38.886276+00:00",
   "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://pontospravoar.com/?p=154368",
-  "titulo": "Ganhe até 12 pontos Azul Fidelidade por real gasto na Renner",
-  "link": "https://pontospravoar.com/ganhe-ate-12-pontos-azul-fidelidade-por-real-gasto-na-renner/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Que tal aproveitar as compras de Natal para turbinar seu saldo de pontos? Até o dia 13 de dezembro, o Azul Fidelidade, em parceria com a Renner, está oferecendo até 12 pontos por real gasto. Uma oportunidade para renovar o guarda-roupa, garantir os presentes de fim de ano e ainda acumular pontos para suas próximas…",
-  "categorias": [
-   "Acumulando Milhas",
-   "Azul Fidelidade",
-   "Programas de Fidelidade",
-   "azul fidelidade",
-   "RENNER"
-  ],
-  "data": "2026-12-09T17:00:02+00:00",
-  "pontos_por_real": 12.0,
-  "parceiro": "Renner",
-  "acumulo_forte_texto": false,
-  "nacional": false,
-  "categoria": "acumulo",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-12-13",
-  "repostagem": false,
-  "assinatura": "acumulo||Azul Fidelidade|12.0|Renner",
-  "tipo": "Acúmulo de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-10T00:02:39.006916+00:00",
-  "link_oficial": "https://www.voeazul.com.br",
-  "codigo": "RT-0491"
  }
 ]
