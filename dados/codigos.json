@@ -1,5 +1,5 @@
 {
- "ultimo": 640,
+ "ultimo": 641,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9635,6 +9635,18 @@
    "ida": "2027-02-01",
    "volta": "2027-02-08",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20NAT%20on%202027-02-01%20through%202027-02-08"
+  },
+  {
+   "codigo": "RT-0641",
+   "enviado_em": "2026-12-26T20:38:13.753063+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-BUE",
+   "preco": 1734,
+   "media": 2090,
+   "ida": "2027-05-15",
+   "volta": "2027-05-20",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BUE%20on%202027-05-15%20through%202027-05-20"
   }
  ]
 }
