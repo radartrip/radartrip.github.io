@@ -1,5 +1,5 @@
 {
- "ultimo": 641,
+ "ultimo": 642,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9647,6 +9647,18 @@
    "ida": "2027-05-15",
    "volta": "2027-05-20",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20BUE%20on%202027-05-15%20through%202027-05-20"
+  },
+  {
+   "codigo": "RT-0642",
+   "enviado_em": "2026-12-27T12:09:42.218874+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
   }
  ]
 }
