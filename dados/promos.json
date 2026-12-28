@@ -66,6 +66,23 @@
    "visto_em": "2026-12-25",
    "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
    "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
+  },
+  {
+   "assinatura": "transferencia|Esfera|Smiles|80|",
+   "categoria": "transferencia",
+   "origens": [
+    "Esfera"
+   ],
+   "destinos": [
+    "Smiles"
+   ],
+   "bonus": 80,
+   "desconto": 0,
+   "milheiro": null,
+   "prazo": "2026-12-29",
+   "visto_em": "2026-12-28",
+   "titulo": "Última chance do ano! Smiles oferece até 80% de bônus nas transferências de parceiros",
+   "link": "https://www.smiles.com.br/portal/campanhas/bancos-28-12-2026"
   }
  ],
  "vitrine": {
@@ -190,7 +207,7 @@
   "clube||Azul Fidelidade||": "2026-11-17T15:44:22.090453+00:00",
   "passagem|LATAM Pass|1.190,49": "2026-11-17T15:44:23.182827+00:00",
   "passagem|Azul Fidelidade|15,198": "2026-11-17T17:44:45.349766+00:00",
-  "transferencia|Esfera|Smiles|80|": "2026-12-10T00:02:51.710375+00:00",
+  "transferencia|Esfera|Smiles|80|": "2026-12-28T20:22:31.747137+00:00",
   "passagem|LATAM Pass|104,4.403": "2026-11-17T19:44:11.208262+00:00",
   "passagem|Azul Fidelidade|4.500": "2026-11-17T19:44:11.926949+00:00",
   "passagem|LATAM Pass|55": "2026-11-17T21:32:10.222330+00:00",
@@ -321,7 +338,7 @@
   "passagem|Smiles|34.500": "2026-12-03T16:34:42.446085+00:00",
   "passagem||480": "2026-12-04T09:00:47.147246+00:00",
   "passagem|LATAM Pass|3.273": "2026-12-04T09:00:47.739042+00:00",
-  "passagem|Azul Fidelidade|4.700": "2026-12-04T09:00:48.244591+00:00",
+  "passagem|Azul Fidelidade|4.700": "2026-12-28T20:22:31.155263+00:00",
   "passagem||2.691": "2026-12-04T09:00:49.756043+00:00",
   "passagem|LATAM Pass|3.787": "2026-12-04T09:00:51.230619+00:00",
   "passagem||2.266": "2026-12-04T09:00:52.247710+00:00",
@@ -379,7 +396,7 @@
   "passagem|LATAM Pass|3.797": "2026-12-12T00:31:49.867990+00:00",
   "passagem|Azul Fidelidade,LATAM Pass|12.12,293": "2026-12-12T00:31:51.899622+00:00",
   "passagem|Azul Fidelidade|3.670": "2026-12-12T00:31:52.584896+00:00",
-  "passagem|Smiles|63": "2026-12-12T00:31:53.664205+00:00",
+  "passagem|Smiles|63": "2026-12-28T20:22:33.064973+00:00",
   "passagem||707": "2026-12-12T00:31:55.078429+00:00",
   "passagem|Smiles|5": "2026-12-12T15:05:47.687656+00:00",
   "acumulo||Smiles|17.0|Polishop": "2026-12-27T18:01:50.304214+00:00",
@@ -444,7 +461,10 @@
   "passagem|LATAM Pass|3.472": "2026-12-25T00:29:36.691012+00:00",
   "passagem|Smiles|71": "2026-12-25T00:29:37.818762+00:00",
   "passagem|Smiles|5,7": "2026-12-25T14:28:34.157572+00:00",
-  "passagem||3.472": "2026-12-26T16:56:04.312410+00:00"
+  "passagem||3.472": "2026-12-26T16:56:04.312410+00:00",
+  "passagem|Smiles|30": "2026-12-28T20:22:32.195699+00:00",
+  "passagem|LATAM Pass|3.803": "2026-12-28T20:22:33.612774+00:00",
+  "passagem|LATAM Pass|69": "2026-12-28T20:22:37.546934+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",

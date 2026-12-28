@@ -277,7 +277,12 @@
   "https://pontospravoar.com/?p=157036",
   "https://pontospravoar.com/?p=156787",
   "https://pontospravoar.com/?p=156920",
-  "https://pontospravoar.com/?p=157099"
+  "https://pontospravoar.com/?p=157099",
+  "https://passageirodeprimeira.com/?p=595206",
+  "https://passageirodeprimeira.com/?p=595183",
+  "https://pontospravoar.com/?p=157237",
+  "https://pontospravoar.com/?p=157216",
+  "https://pontospravoar.com/?p=157169"
  ],
  "resgates": [
   {
@@ -1862,6 +1867,52 @@
    "post": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
    "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
    "visto_em": "2026-12-26T16:56:02.877637+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "AEP",
+   "origem_nome": "Brasília",
+   "destino_nome": "Buenos Aires",
+   "milhas": 50000,
+   "milhas_clube": 47000,
+   "data": "2027-02-20",
+   "datas_texto": "20 de fevereiro",
+   "cia": "GOL",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ALL&children=0&departureDate=1803135600000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=BSB&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=AEP&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Fevereiro/2027: 20"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": 867,
+   "preco_origem": "estimativa: metade do ida e volta",
+   "milheiro": 17.34,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-confira-passagens-buenos-aires-30-mil-milhas-smiles/",
+   "titulo": "Alerta PPV! Confira passagens para Buenos Aires a partir de 30 mil milhas Smiles",
+   "visto_em": "2026-12-28T20:22:29.088901+00:00"
+  },
+  {
+   "origem": "CGH",
+   "destino": "BSB",
+   "origem_nome": "São Paulo",
+   "destino_nome": "Brasília",
+   "milhas": 6000,
+   "milhas_clube": 5640,
+   "data": "2027-01-26",
+   "datas_texto": "26 de janeiro",
+   "cia": "",
+   "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=CGH&c[0].as=BSB&c[0].std=01/26/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&emcid=T-B95Px9ZJj&s_kwcid=buscapaga_brv_azf_ppv_conteudo_uf_aon-marca_insti_afiliado_cpc_rspnsv_lp_pontospravoar_responsivo&utm_source=ppv&utm_medium=cpc&utm_campaign=brv_azf_ppv_conteudo_uf_aon-marca_insti&utm_term=aon-marca_pontospravoar",
+   "datas_mes": [
+    "Janeiro/2027: 26"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": 563,
+   "preco_origem": "mesmo dia",
+   "milheiro": 93.83,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade/",
+   "titulo": "Alerta de passagens PPV! Viaje pelo Brasil a partir de 4.700 pontos Azul Fidelidade",
+   "visto_em": "2026-12-28T20:22:30.495837+00:00"
   }
  ]
 }
