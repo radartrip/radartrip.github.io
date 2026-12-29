@@ -450,7 +450,11 @@
   "passagem|Smiles|30": "2026-12-28T20:22:32.195699+00:00",
   "passagem|LATAM Pass|3.803": "2026-12-28T20:22:33.612774+00:00",
   "passagem|LATAM Pass|69": "2026-12-28T20:22:37.546934+00:00",
-  "passagem|Smiles|30,5": "2026-12-29T18:28:21.317973+00:00"
+  "passagem|Smiles|30,5": "2026-12-29T18:28:21.317973+00:00",
+  "passagem|Smiles|26": "2026-12-29T23:52:40.363026+00:00",
+  "passagem|LATAM Pass|3.455": "2026-12-29T23:52:41.420566+00:00",
+  "passagem|LATAM Pass|62": "2026-12-29T23:52:42.225826+00:00",
+  "passagem|LATAM Pass|165": "2026-12-29T23:52:43.227733+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
@@ -514,7 +518,8 @@
   "Magalu>Smiles": [
    6.0,
    6.0,
-   27.0
+   27.0,
+   1.0
   ],
   "Natura>Azul Fidelidade": [
    24.0,

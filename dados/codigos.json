@@ -1,5 +1,5 @@
 {
- "ultimo": 661,
+ "ultimo": 665,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9933,6 +9933,70 @@
     "categoria": "passagem",
     "programas": [
      "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0662",
+   "enviado_em": "2026-12-29T23:52:40.353643+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Selecionamos voos internacionais a partir de 26 mil milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0663",
+   "enviado_em": "2026-12-29T23:52:41.411280+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Emita passagens nacionais na LATAM a partir de 3.455 milhas + taxas",
+   "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0664",
+   "enviado_em": "2026-12-29T23:52:42.216391+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Trecho para Amsterdam a partir de 62 mil milhas LATAM Pass + taxas",
+   "link": "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0665",
+   "enviado_em": "2026-12-29T23:52:43.218310+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
+   "link": "https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
     ],
     "trechos": []
    }
