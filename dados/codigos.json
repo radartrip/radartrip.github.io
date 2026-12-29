@@ -1,5 +1,5 @@
 {
- "ultimo": 657,
+ "ultimo": 661,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9872,6 +9872,68 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0658",
+   "enviado_em": "2026-12-29T18:28:18.411965+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Aeroporto do Recife supera 10 milhões de passageiros pela primeira vez na história",
+   "link": "https://pontospravoar.com/aeroporto-do-recife-supera-10-milhoes-passageiros-2026/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "Passagem em dinheiro",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0659",
+   "enviado_em": "2026-12-29T18:28:19.047825+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Passagens para destinos de praia a partir de 5 mil pontos Azul Fidelidade",
+   "link": "https://pontospravoar.com/alerta-ppv-passagens-destinos-praia-5-mil-pontos-azul-fidelidade/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0660",
+   "enviado_em": "2026-12-29T18:28:20.112272+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "LATAM oferece flexibilidade para voos da Delta aos Estados Unidos devido à tempestade",
+   "link": "https://passageirodeprimeira.com/latam-oferece-flexibilidade-voos-estados-unidos-devido-tempestade/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "Passagem em dinheiro",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0661",
+   "enviado_em": "2026-12-29T18:28:21.307142+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "5 sugestões de voos internacionais a partir de 30 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
     "trechos": []
    }
   }
