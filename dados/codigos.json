@@ -1,5 +1,5 @@
 {
- "ultimo": 666,
+ "ultimo": 670,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -10010,6 +10010,76 @@
    "etiquetas": {
     "categoria": "resumo_diario",
     "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0667",
+   "enviado_em": "2026-12-30T19:49:24.430835+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Viaje pelo Brasil em 2027 a partir de 5.900 milhas Smiles",
+   "link": "https://pontospravoar.com/alerta-ppv-viaje-brasil-2027-5900-milhas-smiles/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": [
+     "BSB-GIG",
+     "GIG-BSB"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0668",
+   "enviado_em": "2026-12-30T19:49:24.927233+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Reta final! Encontre voos nacionais a partir de 3.546 milhas LATAM Pass",
+   "link": "https://pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": [
+     "BSB-VIX",
+     "VIX-BSB"
+    ]
+   }
+  },
+  {
+   "codigo": "RT-0669",
+   "enviado_em": "2026-12-30T19:49:26.171450+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Voe para Bruxelas a partir de 55 mil milhas LATAM Pass",
+   "link": "https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0670",
+   "enviado_em": "2026-12-30T19:49:27.316916+00:00",
+   "canal": true,
+   "tipo": "Clube / compra de pontos",
+   "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 23,43",
+   "link": "https://passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "clube",
+    "programas": [
+     "Livelo"
+    ],
     "trechos": []
    }
   }

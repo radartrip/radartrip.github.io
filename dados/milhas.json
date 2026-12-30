@@ -291,7 +291,10 @@
   "https://passageirodeprimeira.com/?p=595583",
   "https://passageirodeprimeira.com/?p=595609",
   "https://passageirodeprimeira.com/?p=595528",
-  "https://pontospravoar.com/?p=157333"
+  "https://pontospravoar.com/?p=157333",
+  "https://passageirodeprimeira.com/?p=595790",
+  "https://pontospravoar.com/?p=157496",
+  "https://pontospravoar.com/?p=157493"
  ],
  "resgates": [
   {
@@ -1922,6 +1925,96 @@
    "post": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade/",
    "titulo": "Alerta de passagens PPV! Viaje pelo Brasil a partir de 4.700 pontos Azul Fidelidade",
    "visto_em": "2026-12-28T20:22:30.495837+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "VIX",
+   "origem_nome": "Brasília",
+   "destino_nome": "Vitória",
+   "milhas": 3955,
+   "milhas_clube": null,
+   "data": "2027-03-07",
+   "datas_texto": "7 de março",
+   "cia": "",
+   "reserva": "https://www.latamairlines.com/br/pt/oferta-voos?origin=BSB&destination=VIX&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=true&outbound=2027-03-07T00%3A00%3A00.000Z&inbound=null&sort=PRICE%2Casc&exp_id=b0ba46b5-065a-4bfb-8b61-9377d3f4c82cutm_source=pontos-para-voar&utm_medium=affiliate&utm_campaign=br_ltm_pontos-para-voar_affiliate_tkt_aon_conv_lower&utm_content=aberta_display_20260407",
+   "datas_mes": [
+    "Março/2027: 7"
+   ],
+   "programa": "LATAM Pass",
+   "preco_dinheiro": 177,
+   "preco_origem": "LATAM ao vivo",
+   "milheiro": 44.75,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass/",
+   "titulo": "Reta final! Encontre voos nacionais a partir de 3.546 milhas LATAM Pass",
+   "visto_em": "2026-12-30T19:49:22.971613+00:00"
+  },
+  {
+   "origem": "VIX",
+   "destino": "BSB",
+   "origem_nome": "Vitória",
+   "destino_nome": "Brasília",
+   "milhas": 3546,
+   "milhas_clube": null,
+   "data": "2027-03-03",
+   "datas_texto": "3 de março",
+   "cia": "",
+   "reserva": "https://www.latamairlines.com/br/pt/oferta-voos?origin=VIX&destination=BSB&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=true&outbound=2027-03-03T00%3A00%3A00.000Z&inbound=null&sort=PRICE%2Casc&exp_id=b0ba46b5-065a-4bfb-8b61-9377d3f4c82cutm_source=pontos-para-voar&utm_medium=affiliate&utm_campaign=br_ltm_pontos-para-voar_affiliate_tkt_aon_conv_lower&utm_content=aberta_display_20260407",
+   "datas_mes": [
+    "Março/2027: 3"
+   ],
+   "programa": "LATAM Pass",
+   "preco_dinheiro": 200,
+   "preco_origem": "LATAM ao vivo",
+   "milheiro": 56.4,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass/",
+   "titulo": "Reta final! Encontre voos nacionais a partir de 3.546 milhas LATAM Pass",
+   "visto_em": "2026-12-30T19:49:22.971627+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "GIG",
+   "origem_nome": "Brasília",
+   "destino_nome": "Rio de Janeiro",
+   "milhas": 11200,
+   "milhas_clube": 10600,
+   "data": "2027-03-01",
+   "datas_texto": "1° de março",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ALL&children=0&departureDate=1803870000000&infants=0&isElegible=false&isFlexibleDateChecked=true&returnDate=1804561199000&searchType=g3&segments=1&tripType=1&originAirport=BSB&destinationAirport=SDU&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [],
+   "programa": "Smiles",
+   "preco_dinheiro": 252,
+   "preco_origem": "estimativa: metade do ida e volta",
+   "milheiro": 22.5,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-viaje-brasil-2027-5900-milhas-smiles/",
+   "titulo": "Alerta PPV! Viaje pelo Brasil em 2027 a partir de 5.900 milhas Smiles",
+   "visto_em": "2026-12-30T19:49:23.910404+00:00"
+  },
+  {
+   "origem": "GIG",
+   "destino": "BSB",
+   "origem_nome": "Rio de Janeiro",
+   "destino_nome": "Brasília",
+   "milhas": 12500,
+   "milhas_clube": 11800,
+   "data": "2027-05-14",
+   "datas_texto": "14 de maio",
+   "cia": "",
+   "reserva": "https://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ALL&children=0&departureDate=1810263600000&infants=0&isElegible=false&isFlexibleDateChecked=true&returnDate=1810954799000&searchType=g3&segments=1&tripType=1&originAirport=GIG&destinationAirport=BSB&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Maio/2027: 14"
+   ],
+   "programa": "Smiles",
+   "preco_dinheiro": 285,
+   "preco_origem": "mesmo mês",
+   "milheiro": 22.8,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-ppv-viaje-brasil-2027-5900-milhas-smiles/",
+   "titulo": "Alerta PPV! Viaje pelo Brasil em 2027 a partir de 5.900 milhas Smiles",
+   "visto_em": "2026-12-30T19:49:23.910417+00:00"
   }
  ]
 }

@@ -68,12 +68,27 @@
    "visto_em": "2026-12-30",
    "titulo": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-28-12-2026"
+  },
+  {
+   "assinatura": "clube|Livelo|||",
+   "categoria": "clube",
+   "origens": [
+    "Livelo"
+   ],
+   "destinos": [],
+   "bonus": 0,
+   "desconto": 0,
+   "milheiro": 23.43,
+   "prazo": "2026-12-30",
+   "visto_em": "2026-12-30",
+   "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 23,43",
+   "link": "https://www.livelo.com.br/clube"
   }
  ],
  "vitrine": {
   "transferencia|Livelo|Azul Fidelidade|130|": "2026-11-03T17:09:31.008585+00:00",
   "transferencia||LATAM Pass|25|": "2026-12-11T07:13:29.900441+00:00",
-  "clube|Livelo|||": "2026-12-20T16:06:51.180183+00:00",
+  "clube|Livelo|||": "2026-12-30T19:49:27.325279+00:00",
   "transferencia|Livelo|Azul Fidelidade|100|": "2026-12-02T13:51:08.130163+00:00",
   "compra|Livelo||56|": "2026-12-04T17:55:35.952749+00:00",
   "transferencia|Caixa|Azul Fidelidade|120|": "2026-11-30T12:40:08.165784+00:00",
@@ -195,7 +210,7 @@
   "transferencia|Esfera|Smiles|80|": "2026-12-28T20:22:31.747137+00:00",
   "passagem|LATAM Pass|104,4.403": "2026-11-17T19:44:11.208262+00:00",
   "passagem|Azul Fidelidade|4.500": "2026-11-17T19:44:11.926949+00:00",
-  "passagem|LATAM Pass|55": "2026-11-17T21:32:10.222330+00:00",
+  "passagem|LATAM Pass|55": "2026-12-30T19:49:26.180053+00:00",
   "passagem||1,2,4.802": "2026-11-18T09:50:30.532502+00:00",
   "passagem||3.797,42": "2026-11-18T09:50:31.635015+00:00",
   "passagem||2.297": "2026-11-18T09:50:33.278696+00:00",
@@ -454,7 +469,9 @@
   "passagem|Smiles|26": "2026-12-29T23:52:40.363026+00:00",
   "passagem|LATAM Pass|3.455": "2026-12-29T23:52:41.420566+00:00",
   "passagem|LATAM Pass|62": "2026-12-29T23:52:42.225826+00:00",
-  "passagem|LATAM Pass|165": "2026-12-29T23:52:43.227733+00:00"
+  "passagem|LATAM Pass|165": "2026-12-29T23:52:43.227733+00:00",
+  "passagem|Smiles|2027,5.900": "2026-12-30T19:49:24.439255+00:00",
+  "passagem|LATAM Pass|3.546": "2026-12-30T19:49:24.935623+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
