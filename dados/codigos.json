@@ -1,5 +1,5 @@
 {
- "ultimo": 665,
+ "ultimo": 666,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -9998,6 +9998,18 @@
     "programas": [
      "LATAM Pass"
     ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0666",
+   "enviado_em": "2026-12-30T12:18:35.552102+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
     "trechos": []
    }
   }
