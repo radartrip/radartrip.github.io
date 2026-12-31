@@ -300,7 +300,10 @@
   "https://pontospravoar.com/?p=157471",
   "https://pontospravoar.com/?p=147896",
   "https://passageirodeprimeira.com/?p=596100",
-  "https://passageirodeprimeira.com/?p=596068"
+  "https://passageirodeprimeira.com/?p=596068",
+  "https://passageirodeprimeira.com/?p=595973",
+  "https://pontospravoar.com/?p=157628",
+  "https://pontospravoar.com/?p=157596"
  ],
  "resgates": [
   {
@@ -2021,6 +2024,51 @@
    "post": "https://pontospravoar.com/alerta-ppv-viaje-brasil-2027-5900-milhas-smiles/",
    "titulo": "Alerta PPV! Viaje pelo Brasil em 2027 a partir de 5.900 milhas Smiles",
    "visto_em": "2026-12-30T19:49:23.910417+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "CUN",
+   "origem_nome": "Brasília",
+   "destino_nome": "Cancún",
+   "milhas": 69900,
+   "milhas_clube": null,
+   "data": "",
+   "datas_texto": "",
+   "cia": "",
+   "reserva": "",
+   "ambos_sentidos": true,
+   "formato": "texto",
+   "programa": "Smiles",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/",
+   "titulo": "Trecho para Cancún a partir de 69 mil milhas Smiles + taxas",
+   "visto_em": "2026-12-31T21:34:12.222277+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "CGH",
+   "origem_nome": "Brasília",
+   "destino_nome": "São Paulo",
+   "milhas": 7000,
+   "milhas_clube": 6580,
+   "data": "2027-02-09",
+   "datas_texto": "9 de fevereiro",
+   "cia": "",
+   "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=BSB&c[0].as=CGH&c[0].std=02/09/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&emcid=F-mRZNMlrnF",
+   "datas_mes": [
+    "Fevereiro/2027: 9"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": 360,
+   "preco_origem": "mesmo mês",
+   "milheiro": 51.43,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade/",
+   "titulo": "Alerta de passagens PPV! Voos pelo Brasil a partir de 2.820 pontos Azul Fidelidade",
+   "visto_em": "2026-12-31T21:34:13.041604+00:00"
   }
  ]
 }
