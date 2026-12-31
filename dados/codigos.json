@@ -1,5 +1,5 @@
 {
- "ultimo": 677,
+ "ultimo": 684,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -10176,6 +10176,112 @@
    "ida": "2027-04-15",
    "volta": "2027-04-20",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20JPA%20on%202027-04-15%20through%202027-04-20"
+  },
+  {
+   "codigo": "RT-0678",
+   "enviado_em": "2026-12-31T15:45:09.634863+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Caribe amazônico! Voos para Alter do Chão (Santarém) a partir de R$ 809 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/caribe-amazonico-voos-santarem-809",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0679",
+   "enviado_em": "2026-12-31T15:45:12.048703+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "África do Sul com bom preço! Voos diretos para Cidade do Cabo a partir de R$ 3.058 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/africa-do-sul-bom-preco-cape-town-3058",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0680",
+   "enviado_em": "2026-12-31T15:45:13.756963+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Última hora! CVC tem voos nacionais exclusivos para janeiro a partir de R$ 505 ida e volta com bagagem despachada",
+   "link": "https://www.melhoresdestinos.com.br/promocao/ultima-hora-cvc-voos-nacionais-janeiro-505",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0681",
+   "enviado_em": "2026-12-31T15:45:15.902127+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Últimas ofertas de 2026! Seleção de voos nacionais a partir de R$ 260 ida e volta com Azul, Gol e Latam",
+   "link": "https://www.melhoresdestinos.com.br/promocao/ultimas-ofertas-de-2026-selecao-de-voos-nacionais-a-partir-de-r-260-ida-e-volta-com-azul-gol-e-latam",
+   "fonte": "Melhores Destinos",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade",
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0682",
+   "enviado_em": "2026-12-31T15:45:19.515421+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Voe de Fortaleza para Paris a partir de 87 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/voe-fortaleza-paris-a-partir-87-mil-milhas-smiles-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Smiles"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0683",
+   "enviado_em": "2026-12-31T15:45:20.740512+00:00",
+   "canal": true,
+   "tipo": "Passagem em dinheiro",
+   "titulo": "Véspera de Ano Novo! LATAM oferece passagens nacionais a partir de R$ 138",
+   "link": "https://pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0684",
+   "enviado_em": "2026-12-31T15:45:31.818893+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
   }
  ]
 }
