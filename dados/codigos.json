@@ -1,5 +1,5 @@
 {
- "ultimo": 676,
+ "ultimo": 677,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -10164,6 +10164,18 @@
    "ida": "2027-02-02",
    "volta": "2027-02-06",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20BPS%20on%202027-02-02%20through%202027-02-06"
+  },
+  {
+   "codigo": "RT-0677",
+   "enviado_em": "2026-12-31T07:37:34.984802+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-JPA",
+   "preco": 761,
+   "media": 1208,
+   "ida": "2027-04-15",
+   "volta": "2027-04-20",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20JPA%20on%202027-04-15%20through%202027-04-20"
   }
  ]
 }
