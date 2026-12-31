@@ -1,5 +1,5 @@
 {
- "ultimo": 670,
+ "ultimo": 676,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -10082,6 +10082,88 @@
     ],
     "trechos": []
    }
+  },
+  {
+   "codigo": "RT-0671",
+   "enviado_em": "2026-12-31T00:49:27.427075+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Voe em Executiva para Frankfurt a partir de 199 mil milhas LATAM Pass + taxas",
+   "link": "https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/",
+   "fonte": "Passageiro de Primeira",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "LATAM Pass"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0672",
+   "enviado_em": "2026-12-31T00:49:27.926518+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta PPV! Azul Fidelidade tem passagens internacionais a partir de 18.200 pontos",
+   "link": "https://pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [
+     "Azul Fidelidade"
+    ],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0673",
+   "enviado_em": "2026-12-31T00:49:28.449633+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Quer viajar com milhas? Conheça o grupo de emissões do PPV",
+   "link": "https://pontospravoar.com/quer-viajar-milhas-conheca-grupo-emissoes-ppv/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "Passagem com milhas",
+    "programas": [],
+    "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0674",
+   "enviado_em": "2026-12-31T00:49:35.714800+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-MCZ",
+   "preco": 1216,
+   "media": 1524,
+   "ida": "2027-02-01",
+   "volta": "2027-02-08",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20MCZ%20on%202027-02-01%20through%202027-02-08"
+  },
+  {
+   "codigo": "RT-0675",
+   "enviado_em": "2026-12-31T00:49:36.167681+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-NAT",
+   "preco": 1028,
+   "media": 1970,
+   "ida": "2027-02-01",
+   "volta": "2027-02-08",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20NAT%20on%202027-02-01%20through%202027-02-08"
+  },
+  {
+   "codigo": "RT-0676",
+   "enviado_em": "2026-12-31T00:49:36.604625+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-BPS",
+   "preco": 1313,
+   "media": 1719,
+   "ida": "2027-02-02",
+   "volta": "2027-02-06",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20BPS%20on%202027-02-02%20through%202027-02-06"
   }
  ]
 }

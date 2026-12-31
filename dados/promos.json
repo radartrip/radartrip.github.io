@@ -68,21 +68,6 @@
    "visto_em": "2026-12-30",
    "titulo": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-28-12-2026"
-  },
-  {
-   "assinatura": "clube|Livelo|||",
-   "categoria": "clube",
-   "origens": [
-    "Livelo"
-   ],
-   "destinos": [],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 23.43,
-   "prazo": "2026-12-30",
-   "visto_em": "2026-12-30",
-   "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 23,43",
-   "link": "https://www.livelo.com.br/clube"
   }
  ],
  "vitrine": {
@@ -471,7 +456,9 @@
   "passagem|LATAM Pass|62": "2026-12-29T23:52:42.225826+00:00",
   "passagem|LATAM Pass|165": "2026-12-29T23:52:43.227733+00:00",
   "passagem|Smiles|2027,5.900": "2026-12-30T19:49:24.439255+00:00",
-  "passagem|LATAM Pass|3.546": "2026-12-30T19:49:24.935623+00:00"
+  "passagem|LATAM Pass|3.546": "2026-12-30T19:49:24.935623+00:00",
+  "passagem|LATAM Pass|199": "2026-12-31T00:49:27.436519+00:00",
+  "passagem|Azul Fidelidade|18.200": "2026-12-31T00:49:27.935898+00:00"
  },
  "combos": {
   "clube|Livelo|||>>transferencia|Livelo|Azul Fidelidade|130|>>Azul Fidelidade": "2026-11-03T17:09:37.275952+00:00",
