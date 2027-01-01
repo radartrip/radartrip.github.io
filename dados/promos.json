@@ -1,32 +1,6 @@
 {
  "ativas": [
   {
-   "assinatura": "compra|||80|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 80,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-31",
-   "visto_em": "2026-12-01",
-   "titulo": "Virgin Atlantic oferece até 80% de bônus na compra de pontos",
-   "link": ""
-  },
-  {
-   "assinatura": "compra|||120|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 120,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-31",
-   "visto_em": "2026-12-04",
-   "titulo": "Hilton Honors oferece 120% de bônus na compra de pontos",
-   "link": ""
-  },
-  {
    "assinatura": "compra|||45|",
    "categoria": "compra",
    "origens": [],
@@ -68,34 +42,6 @@
    "visto_em": "2026-12-30",
    "titulo": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
    "link": "https://www.smiles.com.br/portal/campanhas/bancos-28-12-2026"
-  },
-  {
-   "assinatura": "clube||Smiles||",
-   "categoria": "clube",
-   "origens": [],
-   "destinos": [
-    "Smiles"
-   ],
-   "bonus": 0,
-   "desconto": 0,
-   "milheiro": 13.07,
-   "prazo": "2026-12-31",
-   "visto_em": "2026-12-31",
-   "titulo": "Último dia para assinar o Clube Smiles 1.000 e ganhar até 14 mil milhas na hora",
-   "link": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
-  },
-  {
-   "assinatura": "compra|||100|",
-   "categoria": "compra",
-   "origens": [],
-   "destinos": [],
-   "bonus": 100,
-   "desconto": 0,
-   "milheiro": null,
-   "prazo": "2026-12-31",
-   "visto_em": "2026-12-31",
-   "titulo": "Último dia! Wyndham Rewards oferece até 100% de bônus na compra de pontos",
-   "link": ""
   }
  ],
  "vitrine": {
