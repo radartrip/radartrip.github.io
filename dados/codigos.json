@@ -1,5 +1,5 @@
 {
- "ultimo": 692,
+ "ultimo": 693,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -10393,6 +10393,25 @@
     "categoria": "resumo_diario",
     "programas": [],
     "trechos": []
+   }
+  },
+  {
+   "codigo": "RT-0693",
+   "enviado_em": "2027-01-02T16:59:10.992898+00:00",
+   "canal": true,
+   "tipo": "Passagem com milhas",
+   "titulo": "Alerta de passagens PPV! Viaje pelo Brasil gastando a partir de 2.820 pontos + taxas",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-gastando-2820-pontos-taxas/",
+   "fonte": "Pontos pra Voar",
+   "etiquetas": {
+    "categoria": "passagem",
+    "programas": [],
+    "trechos": [
+     "GYN-CGB",
+     "BSB-VIX",
+     "BSB-CGH",
+     "REC-BSB"
+    ]
    }
   }
  ]

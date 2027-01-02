@@ -303,7 +303,8 @@
   "https://passageirodeprimeira.com/?p=596068",
   "https://passageirodeprimeira.com/?p=595973",
   "https://pontospravoar.com/?p=157628",
-  "https://pontospravoar.com/?p=157596"
+  "https://pontospravoar.com/?p=157596",
+  "https://pontospravoar.com/?p=157711"
  ],
  "resgates": [
   {
@@ -2069,6 +2070,98 @@
    "post": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade/",
    "titulo": "Alerta de passagens PPV! Voos pelo Brasil a partir de 2.820 pontos Azul Fidelidade",
    "visto_em": "2026-12-31T21:34:13.041604+00:00"
+  },
+  {
+   "origem": "GYN",
+   "destino": "CGB",
+   "origem_nome": "Goiânia",
+   "destino_nome": "Cuiabá",
+   "milhas": 14500,
+   "milhas_clube": 13800,
+   "data": "2027-02-26",
+   "datas_texto": "26 de janeiro",
+   "cia": "",
+   "reserva": "http://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1803654000000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=GYN&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=CGB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Janeiro/2027: 26"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-gastando-2820-pontos-taxas/",
+   "titulo": "Alerta de passagens PPV! Viaje pelo Brasil gastando a partir de 2.820 pontos + taxas",
+   "visto_em": "2027-01-02T16:59:10.397913+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "VIX",
+   "origem_nome": "Brasília",
+   "destino_nome": "Vitória",
+   "milhas": 3955,
+   "milhas_clube": null,
+   "data": "2027-03-06",
+   "datas_texto": "6 de março",
+   "cia": "",
+   "reserva": "http://www.latamairlines.com/br/pt/oferta-voos?origin=BSB&destination=VIX&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=true&outbound=2027-03-06T00%3A00%3A00.000Z&inbound=null&sort=PRICE%2Casc&exp_id=b085bd7c-e846-4351-8f3b-653cd4cfd5fd&utm_source=pontos-para-voar&utm_medium=affiliate&utm_campaign=br_ltm_pontos-para-voar_affiliate_tkt_aon_conv_lower&utm_content=aberta_display_20260407",
+   "datas_mes": [
+    "Março/2027: 6"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-gastando-2820-pontos-taxas/",
+   "titulo": "Alerta de passagens PPV! Viaje pelo Brasil gastando a partir de 2.820 pontos + taxas",
+   "visto_em": "2027-01-02T16:59:10.397932+00:00"
+  },
+  {
+   "origem": "BSB",
+   "destino": "CGH",
+   "origem_nome": "Brasília",
+   "destino_nome": "São Paulo",
+   "milhas": 7000,
+   "milhas_clube": 6580,
+   "data": "2027-02-09",
+   "datas_texto": "9 de fevereiro",
+   "cia": "",
+   "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=BSB&c[0].as=CGH&c[0].std=02/09/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&emcid=F-mRZNMlrnF",
+   "datas_mes": [
+    "Fevereiro/2027: 9"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": 360,
+   "preco_origem": "mesmo mês",
+   "milheiro": 51.43,
+   "veredito": "milhas",
+   "post": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-gastando-2820-pontos-taxas/",
+   "titulo": "Alerta de passagens PPV! Viaje pelo Brasil gastando a partir de 2.820 pontos + taxas",
+   "visto_em": "2027-01-02T16:59:10.397935+00:00"
+  },
+  {
+   "origem": "REC",
+   "destino": "BSB",
+   "origem_nome": "Recife",
+   "destino_nome": "Brasília",
+   "milhas": 13800,
+   "milhas_clube": 13400,
+   "data": "2027-06-12",
+   "datas_texto": "12 de junho",
+   "cia": "",
+   "reserva": "http://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1812812400000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=REC&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=BSB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+   "datas_mes": [
+    "Junho/2027: 12"
+   ],
+   "programa": "Azul Fidelidade",
+   "preco_dinheiro": null,
+   "preco_origem": "",
+   "milheiro": null,
+   "veredito": "",
+   "post": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-gastando-2820-pontos-taxas/",
+   "titulo": "Alerta de passagens PPV! Viaje pelo Brasil gastando a partir de 2.820 pontos + taxas",
+   "visto_em": "2027-01-02T16:59:10.397936+00:00"
   }
  ]
 }

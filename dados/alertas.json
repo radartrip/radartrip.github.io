@@ -1,5 +1,215 @@
 [
  {
+  "id": "https://pontospravoar.com/?p=157711",
+  "titulo": "Alerta de passagens PPV! Viaje pelo Brasil gastando a partir de 2.820 pontos + taxas",
+  "link": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-gastando-2820-pontos-taxas/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Pensando em começar o ano aproveitando para garantir suas próximas viagens? Na edição do alerta de passagens deste sábado, nossa equipe reuniu 15 opções de trechos pelo Brasil para você emitir, gastando a partir de 2.820 pontos + taxas. Passagens nacionais com pontos e milhas Na tabela a seguir, mesclamos algumas emissões dos três programas…",
+  "categorias": [
+   "Azul Fidelidade",
+   "Emissões com Pontos",
+   "LATAM Pass",
+   "Programas de Fidelidade",
+   "Publicidade",
+   "Smiles",
+   "azul fidelidade"
+  ],
+  "data": "2027-01-02T16:00:09+00:00",
+  "nacional": true,
+  "categoria": "passagem",
+  "programas_origem": [],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "passagem||2.820",
+  "escopo": "nacional",
+  "tipo": "Passagem com milhas",
+  "prioridade": "alta",
+  "motivos": [
+   "resgate de GYN/BSB"
+  ],
+  "visto_em": "2027-01-02T16:59:08.973127+00:00",
+  "trechos_total": 15,
+  "resgates": [
+   {
+    "origem": "GYN",
+    "destino": "CGB",
+    "origem_nome": "Goiânia",
+    "destino_nome": "Cuiabá",
+    "milhas": 14500,
+    "milhas_clube": 13800,
+    "data": "2027-02-26",
+    "datas_texto": "26 de janeiro",
+    "cia": "",
+    "reserva": "http://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1803654000000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=GYN&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=CGB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+    "datas_mes": [
+     "Janeiro/2027: 26"
+    ],
+    "programa": "Azul Fidelidade",
+    "preco_dinheiro": null,
+    "preco_origem": "",
+    "milheiro": null,
+    "veredito": ""
+   },
+   {
+    "origem": "BSB",
+    "destino": "VIX",
+    "origem_nome": "Brasília",
+    "destino_nome": "Vitória",
+    "milhas": 3955,
+    "milhas_clube": null,
+    "data": "2027-03-06",
+    "datas_texto": "6 de março",
+    "cia": "",
+    "reserva": "http://www.latamairlines.com/br/pt/oferta-voos?origin=BSB&destination=VIX&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=true&outbound=2027-03-06T00%3A00%3A00.000Z&inbound=null&sort=PRICE%2Casc&exp_id=b085bd7c-e846-4351-8f3b-653cd4cfd5fd&utm_source=pontos-para-voar&utm_medium=affiliate&utm_campaign=br_ltm_pontos-para-voar_affiliate_tkt_aon_conv_lower&utm_content=aberta_display_20260407",
+    "datas_mes": [
+     "Março/2027: 6"
+    ],
+    "programa": "Azul Fidelidade",
+    "preco_dinheiro": null,
+    "preco_origem": "",
+    "milheiro": null,
+    "veredito": ""
+   },
+   {
+    "origem": "BSB",
+    "destino": "CGH",
+    "origem_nome": "Brasília",
+    "destino_nome": "São Paulo",
+    "milhas": 7000,
+    "milhas_clube": 6580,
+    "data": "2027-02-09",
+    "datas_texto": "9 de fevereiro",
+    "cia": "",
+    "reserva": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=BSB&c[0].as=CGH&c[0].std=02/09/2027&p[0].t=ADT&p[0].c=1&p[0].cp=false&cc=PTS&f.dl=3&f.dr=3&utm_linkcategory=everymundo&emcid=F-mRZNMlrnF",
+    "datas_mes": [
+     "Fevereiro/2027: 9"
+    ],
+    "programa": "Azul Fidelidade",
+    "preco_dinheiro": 360,
+    "preco_origem": "mesmo mês",
+    "milheiro": 51.43,
+    "veredito": "milhas"
+   },
+   {
+    "origem": "REC",
+    "destino": "BSB",
+    "origem_nome": "Recife",
+    "destino_nome": "Brasília",
+    "milhas": 13800,
+    "milhas_clube": 13400,
+    "data": "2027-06-12",
+    "datas_texto": "12 de junho",
+    "cia": "",
+    "reserva": "http://www.smiles.com.br/mfe/emissao-passagem/?adults=1&cabin=ECONOMIC&children=0&departureDate=1812812400000&infants=0&isElegible=false&isFlexibleDateChecked=false&returnDate=&searchType=g3&segments=1&tripType=2&originAirport=REC&originCity=&originCountry=&originAirportIsAny=false&destinationAirport=BSB&destinCity=&destinCountry=&destinAirportIsAny=false&novo-resultado-voos=true&utm_source=pontos_pra_voar&utm_medium=cpa",
+    "datas_mes": [
+     "Junho/2027: 12"
+    ],
+    "programa": "Azul Fidelidade",
+    "preco_dinheiro": null,
+    "preco_origem": "",
+    "milheiro": null,
+    "veredito": ""
+   }
+  ],
+  "codigo": "RT-0693"
+ },
+ {
+  "id": "https://pontospravoar.com/?p=157609",
+  "titulo": "Livelo lança nova oferta para multiplicar pontos em até 15x no Turbo Livelo",
+  "link": "https://pontospravoar.com/livelo-lanca-nova-oferta-multiplicar-pontos-ate-15x-turbo-livelo/",
+  "fonte": "Pontos pra Voar",
+  "resumo": "Que tal dar um impulso no seu saldo Livelo? A nova campanha do Turbo Livelo permite multiplicar os pontos em até 15x, com a possibilidade de economizar ainda mais ao escolher o pagamento via Pix. Veja os detalhes da promoção e confira as opções disponíveis! Turbo Livelo Nesta oferta, a Livelo oferece a seus clientes…",
+  "categorias": [
+   "Acumulando Milhas",
+   "Livelo",
+   "Programas de Fidelidade",
+   "Promoções",
+   "livelo",
+   "turbo livelo"
+  ],
+  "data": "2027-01-02T11:00:59+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [
+   "Livelo"
+  ],
+  "programas_destino": [],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2027-01-02T16:59:08.973854+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=595364",
+  "titulo": "Comprar milhas LATAM Pass vale a pena? Veja como calcular",
+  "link": "https://passageirodeprimeira.com/comprar-milhas-latam-pass-vale-a-pena-veja-como-calcular/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Comprar milhas LATAM Pass pode ser vantajoso, mas depende do preço que você pagará e do valor da passagem que deseja emitir. O custo de referência é de R$ 70 por 1.000 milhas, mas pode ser menor com promoções e condições especiais. Aprenda a calcular se vale a pena investir nas milhas e compare com o preço da passagem em dinheiro.",
+  "categorias": [
+   "Quadros",
+   "Dicas e Tutoriais"
+  ],
+  "data": "2027-01-02T12:07:44+00:00",
+  "nacional": false,
+  "categoria": "compra",
+  "programas_origem": [],
+  "programas_destino": [
+   "LATAM Pass"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "compra||LATAM Pass||",
+  "tipo": "Clube / compra de pontos",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2027-01-02T16:59:08.850687+00:00",
+  "link_oficial": "https://latampass.com/facilidades/compra-milhas/lp?pt=pp%3Futm_source%3Dpassageiro-de-primeira",
+  "fora_vitrine": "compra sem desconto/milheiro forte"
+ },
+ {
+  "id": "https://passageirodeprimeira.com/?p=595837",
+  "titulo": "Classe Executiva para Joanesburgo a partir de 220 mil milhas Smiles + taxas",
+  "link": "https://passageirodeprimeira.com/classe-executiva-joanesburgo-a-partir-220-mil-milhas-smiles-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes em Classe Executiva entre São Paulo (GRU) e Joanesburgo (JNB). Os voos são operados pela South African Airways e a emissão pode ser feita a partir de 220.300 milhas Smiles + taxas o trecho. Confira!",
+  "categorias": [
+   "Promoções",
+   "Passagens Aéreas"
+  ],
+  "data": "2027-01-02T15:08:57+00:00",
+  "nacional": false,
+  "categoria": "",
+  "programas_origem": [],
+  "programas_destino": [
+   "Smiles"
+  ],
+  "bonus": 0,
+  "desconto": 0,
+  "milheiro_citado": null,
+  "prazo": "",
+  "repostagem": false,
+  "assinatura": "",
+  "tipo": "Notícia / outros",
+  "prioridade": "normal",
+  "motivos": [],
+  "visto_em": "2027-01-02T16:59:08.850238+00:00",
+  "fora_vitrine": "sem critério de vitrine"
+ },
+ {
   "id": "https://passageirodeprimeira.com/?p=595613",
   "titulo": "ExpoMilhas 2027! Comece o ano com seu ingresso garantido",
   "link": "https://passageirodeprimeira.com/expomilhas-2027-garanta-ingresso/",
@@ -13021,125 +13231,5 @@
   "visto_em": "2026-12-15T06:53:48.317144+00:00",
   "link_oficial": "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja",
   "codigo": "RT-0536"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=591472",
-  "titulo": "Azul Fidelidade oferece até 22 pontos por real gasto na Insider e Natura",
-  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-22-pontos-por-real-gasto-insider-natura/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "Oportunidade para quem está pensando em realizar compras 🛍️ O Azul Fidelidade está oferecendo até 22 pontos por real gasto na Insider e Natura. As ofertas possuem validades diferentes. Confira!",
-  "categorias": [
-   "Promoções",
-   "Compre e pontue"
-  ],
-  "data": "2026-12-14T19:11:21+00:00",
-  "pontos_por_real": 22.0,
-  "parceiro": "Natura",
-  "acumulo_forte_texto": false,
-  "nacional": false,
-  "categoria": "acumulo",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "acumulo||Azul Fidelidade|22.0|Natura",
-  "tipo": "Acúmulo de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-15T06:53:48.316622+00:00",
-  "link_oficial": "https://www.voeazul.com.br/br/pt/ofertas/pontos",
-  "codigo": "RT-0537"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=591680",
-  "titulo": "LATAM Pass lança novo Clube com quatro planos e mudanças nos benefícios",
-  "link": "https://passageirodeprimeira.com/latam-pass-lanca-novo-clube-com-quatro-planos-e-mudancas-nos-beneficios/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "O LATAM Pass lançou uma nova versão do seu Clube de assinatura, com mudanças na estrutura dos planos, na quantidade de milhas acumuladas mensalmente e nos benefícios oferecidos aos participantes. A reformulação substitui o antigo modelo de assinatura Base com pacotes adicionais por quatro opções: Start, Plus, Pro e Max.",
-  "categorias": [
-   "Notícias",
-   "Programas de Fidelidade"
-  ],
-  "data": "2026-12-14T19:44:08+00:00",
-  "nacional": false,
-  "categoria": "clube",
-  "programas_origem": [],
-  "programas_destino": [
-   "LATAM Pass"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "clube||LATAM Pass||",
-  "tipo": "Clube / compra de pontos",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-15T06:53:48.315004+00:00",
-  "fora_vitrine": "clube sem milheiro informado"
- },
- {
-  "id": "https://pontospravoar.com/?p=154929",
-  "titulo": "Turismo mundial mantém crescimento em 2026 e revela novas tendências de viagem",
-  "link": "https://pontospravoar.com/tendencias-de-viagem-2026-turismo-mundial/",
-  "fonte": "Pontos pra Voar",
-  "resumo": "Mesmo diante de conflitos internacionais, instabilidade econômica e aumento dos custos das passagens aéreas, viajar continua entre as prioridades dos consumidores. Um relatório apresentado durante a WTM London aponta que o turismo mundial mantém uma trajetória de crescimento em 2026, com recordes esperados nas chegadas internacionais, nos pernoites e nos gastos dos viajantes. A expectativa…",
-  "categorias": [
-   "Notícias",
-   "Turismo Internacional"
-  ],
-  "data": "2026-12-14T21:00:10+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Notícia / outros",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-15T06:53:48.404538+00:00",
-  "fora_vitrine": "sem critério de vitrine"
- },
- {
-  "id": "https://passageirodeprimeira.com/?p=591435",
-  "titulo": "5 sugestões de voos para emitir a Passagem Cortesia da Azul",
-  "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-para-emitir-a-passagem-cortesia-da-azul/",
-  "fonte": "Passageiro de Primeira",
-  "resumo": "Conforme já publicamos, estamos no último mês para que você, que alcançou o status Diamante ou Diamante Unique no Azul Fidelidade por pontos ou trechos qualificáveis, utilize o benefício da \"Passagem Cortesia\" para um acompanhante. É necessário concluir a emissão das passagens até o dia 31 de dezembro, e nesta matéria vamos te mostrar 5 sugestões de voos para aproveitar o benefício.",
-  "categorias": [
-   "Promoções",
-   "Passagens Aéreas"
-  ],
-  "data": "2026-12-14T21:40:25+00:00",
-  "nacional": false,
-  "categoria": "",
-  "programas_origem": [],
-  "programas_destino": [
-   "Azul Fidelidade"
-  ],
-  "bonus": 0,
-  "desconto": 0,
-  "milheiro_citado": null,
-  "prazo": "2026-12-31",
-  "repostagem": false,
-  "assinatura": "",
-  "tipo": "Passagem com milhas",
-  "prioridade": "normal",
-  "motivos": [],
-  "visto_em": "2026-12-15T06:53:48.313869+00:00",
-  "trechos_total": 0,
-  "resgates": [],
-  "fora_vitrine": "sem critério de vitrine"
  }
 ]
