@@ -1,5 +1,5 @@
 {
- "ultimo": 689,
+ "ultimo": 691,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -10358,6 +10358,30 @@
     "programas": [],
     "trechos": []
    }
+  },
+  {
+   "codigo": "RT-0690",
+   "enviado_em": "2027-01-02T03:04:13.533092+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "GYN-BPS",
+   "preco": 1313,
+   "media": 1546,
+   "ida": "2027-02-02",
+   "volta": "2027-02-06",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20GYN%20to%20BPS%20on%202027-02-02%20through%202027-02-06"
+  },
+  {
+   "codigo": "RT-0691",
+   "enviado_em": "2027-01-02T03:04:14.061507+00:00",
+   "canal": true,
+   "tipo": "Preço em queda",
+   "rota": "BSB-AJU",
+   "preco": 1098,
+   "media": 1508,
+   "ida": "2027-02-27",
+   "volta": "2027-02-28",
+   "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20AJU%20on%202027-02-27%20through%202027-02-28"
   }
  ]
 }
