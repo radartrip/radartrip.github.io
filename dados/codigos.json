@@ -1,5 +1,5 @@
 {
- "ultimo": 691,
+ "ultimo": 692,
  "alertas": [
   {
    "codigo": "RT-0001",
@@ -10382,6 +10382,18 @@
    "ida": "2027-02-27",
    "volta": "2027-02-28",
    "link": "https://www.google.com/travel/flights?hl=pt-BR&gl=BR&curr=BRL&q=Flights%20from%20BSB%20to%20AJU%20on%202027-02-27%20through%202027-02-28"
+  },
+  {
+   "codigo": "RT-0692",
+   "enviado_em": "2027-01-02T10:19:40.140297+00:00",
+   "canal": true,
+   "tipo": "Resumo diário",
+   "titulo": "Radar do dia",
+   "etiquetas": {
+    "categoria": "resumo_diario",
+    "programas": [],
+    "trechos": []
+   }
   }
  ]
 }
